@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  10 AUG 2023 10:28
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  10 AUG 2023 14:53
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -644,7 +644,7 @@ italian.ldf    or specify a font with command \CaporaliFrom
 italian.ldf    See the documentation concerning the babel-italian typesetting 
 italian.ldf    on input line 33.
 
-(02_pagina_iniziale/pagina_iniziale.tex
+(01_pagina_iniziale/pagina_iniziale.tex
 Package epstopdf Info: Source file: <marchio_unitrento_colore_it_202002.eps>
 (epstopdf)                    date: 2020-02-12 10:03:21
 (epstopdf)                    size: 222744 bytes
@@ -684,7 +684,7 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 \tf@toc=\write3
 \openout3 = `Boninsegna_Luca_laurea_2223.toc'.
 
- [2] (01_introduzione/introduzioni.tex) (03_capitoli/capitolo1.tex
+ [2] (02_introduzione/introduzioni.tex) (03_capitoli/capitolo1.tex
 Capitolo 1.
 [3
 
