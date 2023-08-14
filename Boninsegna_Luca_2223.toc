@@ -1,0 +1,34 @@
+\babel@toc {italian}{}\relax 
+\babel@toc {italian}{}\relax 
+\contentsline {chapter}{Sommario}{2}{}%
+\contentsline {chapter}{\numberline {1}IoT, Internet of Things}{2}{}%
+\contentsline {section}{\numberline {1.1}Esempi ed applicazioni dell'Internet of Things}{3}{}%
+\contentsline {subsection}{\numberline {1.1.1}Smart Manufacturing (Industria 4.0)}{3}{}%
+\contentsline {subsection}{\numberline {1.1.2}Smart City}{3}{}%
+\contentsline {subsection}{\numberline {1.1.3}Smart Building}{3}{}%
+\contentsline {subsection}{\numberline {1.1.4}Smart Home}{4}{}%
+\contentsline {subsection}{\numberline {1.1.5}Smart Mobility}{4}{}%
+\contentsline {subsection}{\numberline {1.1.6}Smart Agricolture}{4}{}%
+\contentsline {section}{\numberline {1.2}La storia dell'IoT}{4}{}%
+\contentsline {section}{\numberline {1.3}Quali sono le basi dell'IoT, come funziona}{5}{}%
+\contentsline {section}{\numberline {1.4}Cosa sono i dispositivi IoT}{6}{}%
+\contentsline {section}{\numberline {1.5}I vantaggi dell'IoT per le aziende}{7}{}%
+\contentsline {section}{\numberline {1.6}L'importanza dell'analisi dei dati ed i suoi vantaggi}{8}{}%
+\contentsline {chapter}{\numberline {2}MQTT}{8}{}%
+\contentsline {section}{\numberline {2.1}Il funzionamento tecnico del protocollo MQTT}{9}{}%
+\contentsline {section}{\numberline {2.2}Pregi e difetti del protocollo MQTT}{9}{}%
+\contentsline {section}{\numberline {2.3}MQTT.cool: un gateway che potenzia il protocollo MQTT}{10}{}%
+\contentsline {chapter}{\numberline {3}Machine Learning}{10}{}%
+\contentsline {section}{\numberline {3.1}Che cos'è il machine learning?}{11}{}%
+\contentsline {section}{\numberline {3.2}Alcune applicazioni in ambito industriale (dalla manutenzione predittiva alla logistica)}{11}{}%
+\contentsline {chapter}{\numberline {4}MAX MODELS}{12}{}%
+\contentsline {section}{\numberline {4.1}Docker}{12}{}%
+\contentsline {section}{\numberline {4.2}Alcuni loro vantaggi}{13}{}%
+\contentsline {section}{\numberline {4.3}Strumenti e termini di Docker}{13}{}%
+\contentsline {chapter}{Bibliografia}{14}{}%
+\contentsline {chapter}{\numberline {A}Titolo primo allegato}{15}{}%
+\contentsline {section}{\numberline {A.1}Titolo}{15}{}%
+\contentsline {subsection}{\numberline {A.1.1}Sottotitolo}{15}{}%
+\contentsline {chapter}{\numberline {B}Titolo secondo allegato}{16}{}%
+\contentsline {section}{\numberline {B.1}Titolo}{16}{}%
+\contentsline {subsection}{\numberline {B.1.1}Sottotitolo}{16}{}%

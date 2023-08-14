@@ -1,7 +1,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %
 % Template per Elaborato di Laurea
-% DII - Dipartimento di Ingegneria Industriale
+% DISI - Dipartimento di Ingegneria e Scienza dell’Informazione
 %
 % update 2015-09-10
 %
@@ -28,7 +28,9 @@
 \usepackage[utf8x]{inputenc} % per Linux (richiede il pacchetto unicode);
 %\usepackage[applemac]{inputenc} % per Mac.
 
-\singlespacing\usepackage[italian]{babel}
+\singlespacing
+
+\usepackage[italian]{babel}
 
 \begin{document}
 
@@ -37,10 +39,22 @@
   \input{01_pagina_iniziale/pagina_iniziale}
 
   \clearpage
-   
+ 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Nota
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Sezione Ringraziamenti opzionale
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+  \input{06_ringraziamenti/ringraziamenti}
+  \clearpage
+  \pagestyle{plain} % nessuna intestazione e pie pagina con numero al centro
+
+  
   % inizio numerazione pagine in numeri arabi
   \mainmatter
-  
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% Nota
@@ -110,9 +124,6 @@
       \input{03_capitoli/capitolo2}
       \input{03_capitoli/capitolo3}
       \input{03_capitoli/capitolo4}
-      \input{03_capitoli/capitolo5}
-      \input{03_capitoli/capitolo6}
-      \input{04_conclusioni/conclusioni}
       
       
     \endgroup
@@ -159,18 +170,5 @@
     % sezione Allegati - opzionale
     \appendix
     \input{05_allegati/allegati}
-
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%% Nota
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%% Sezione Ringraziamenti opzionale
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-  \clearpage
-  \input{06_ringraziamenti/ringraziamenti}
-  \clearpage
-  \pagestyle{plain} % nessuna intestazione e pie pagina con numero al centro
 
 \end{document}

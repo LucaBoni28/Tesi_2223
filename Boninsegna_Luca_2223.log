@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  10 AUG 2023 14:53
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  14 AUG 2023 11:12
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**"c:/Users/Luca Boninsegna/Luca/Università/Tesi/Elaborato/Latex/Boninsegna_Luca_laurea_2223.tex"
-(c:/Users/Luca Boninsegna/Luca/Università/Tesi/Elaborato/Latex/Boninsegna_Luca_laurea_2223.tex
+**"c:/Users/Luca Boninsegna/Luca/Università/Tesi/Elaborato/Latex/Boninsegna_Luca_2223.tex"
+(c:/Users/Luca Boninsegna/Luca/Università/Tesi/Elaborato/Latex/Boninsegna_Luca_2223.tex
 LaTeX2e <2022-11-01> patch level 1
 L3 programming layer <2023-03-30> (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/base\book.cls
 Document Class: book 2022/07/02 v1.4n Standard LaTeX document class
@@ -564,23 +564,23 @@ File: l3backend-pdftex.def 2023-03-30 L3 backend support: PDF output (pdfTeX)
 LaTeX Warning: Unused global option(s):
     [epsfig].
 
-(Boninsegna_Luca_laurea_2223.aux)
-\openout1 = `Boninsegna_Luca_laurea_2223.aux'.
+(Boninsegna_Luca_2223.aux)
+\openout1 = `Boninsegna_Luca_2223.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
  (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count270
@@ -634,187 +634,108 @@ File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \it@ocap on input line 33.
-LaTeX Info: Redefining \it@ccap on input line 33.
+LaTeX Info: Redefining \it@ocap on input line 35.
+LaTeX Info: Redefining \it@ccap on input line 35.
 
 File italian.ldf warning: 
 italian.ldf    With OT1 encoding guillemets are poorly faked
 italian.ldf    Use T1 encoding
 italian.ldf    or specify a font with command \CaporaliFrom
 italian.ldf    See the documentation concerning the babel-italian typesetting 
-italian.ldf    on input line 33.
+italian.ldf    on input line 35.
 
 (01_pagina_iniziale/pagina_iniziale.tex
-Package epstopdf Info: Source file: <marchio_unitrento_colore_it_202002.eps>
+Package epstopdf Info: Source file: <01_pagina_iniziale/marchio_unitrento_colore_it_202002.eps>
 (epstopdf)                    date: 2020-02-12 10:03:21
 (epstopdf)                    size: 222744 bytes
-(epstopdf)             Output file: <marchio_unitrento_colore_it_202002-eps-converted-to.pdf>
-(epstopdf)                    date: 2023-07-19 14:33:08
-(epstopdf)                    size: 2635 bytes
-(epstopdf)             Command: <miktex-epstopdf --outfile=marchio_unitrento_colore_it_202002-eps-converted-to.pdf marchio_unitrento_colore_it_202002.eps>
+(epstopdf)             Output file: <01_pagina_iniziale/marchio_unitrento_colore_it_202002-eps-converted-to.pdf>
+(epstopdf)                    date: 2020-02-12 10:12:41
+(epstopdf)                    size: 183512 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=01_pagina_iniziale/marchio_unitrento_colore_it_202002-eps-converted-to.pdf 01_pagina_iniziale/marchio_unitrento_colore_it_202002.eps>
 (epstopdf)             \includegraphics on input line 7.
 Package epstopdf Info: Output file is already uptodate.
-
-
-pdfTeX warning: pdflatex (file ./marchio_unitrento_colore_it_202002-eps-converted-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<marchio_unitrento_colore_it_202002-eps-converted-to.pdf, id=1, 369.38pt x 114.4275pt>
-File: marchio_unitrento_colore_it_202002-eps-converted-to.pdf Graphic file (type pdf)
-<use marchio_unitrento_colore_it_202002-eps-converted-to.pdf>
-Package pdftex.def Info: marchio_unitrento_colore_it_202002-eps-converted-to.pdf  used on input line 7.
-(pdftex.def)             Requested size: 290.22107pt x 89.9061pt.
+<01_pagina_iniziale/marchio_unitrento_colore_it_202002-eps-converted-to.pdf, id=1, 369.7815pt x 114.6684pt>
+File: 01_pagina_iniziale/marchio_unitrento_colore_it_202002-eps-converted-to.pdf Graphic file (type pdf)
+<use 01_pagina_iniziale/marchio_unitrento_colore_it_202002-eps-converted-to.pdf>
+Package pdftex.def Info: 01_pagina_iniziale/marchio_unitrento_colore_it_202002-eps-converted-to.pdf  used on input line 7.
+(pdftex.def)             Requested size: 290.22107pt x 90.00262pt.
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <14.4> on input line 26.
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <7> on input line 26.
 ) [1
 
-{C:/Users/Luca Boninsegna/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./marchio_unitrento_colore_it_202002-eps-converted-to.pdf>] [2
+{C:/Users/Luca Boninsegna/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./01_pagina_iniziale/marchio_unitrento_colore_it_202002-eps-converted-to.pdf>] (06_ringraziamenti/ringraziamenti.tex) [2
 
-
-] (Boninsegna_Luca_laurea_2223.toc
+] (Boninsegna_Luca_2223.toc
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <10.95> on input line 5.
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <8> on input line 5.
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <6> on input line 5.
+)
+\tf@toc=\write3
+\openout3 = `Boninsegna_Luca_2223.toc'.
+
  [1
 
-])
-\tf@toc=\write3
-\openout3 = `Boninsegna_Luca_laurea_2223.toc'.
 
- [2] (02_introduzione/introduzioni.tex) (03_capitoli/capitolo1.tex
+
+] (02_introduzione/introduzioni.tex) (03_capitoli/capitolo1.tex
 Capitolo 1.
-[3
+[2
 
-] [4] [5] [6] [7]) (03_capitoli/capitolo2.tex [8]
+]
+<example-image.pdf, id=31, 321.2pt x 240.9pt>
+File: example-image.pdf Graphic file (type pdf)
+<use example-image.pdf>
+Package pdftex.def Info: example-image.pdf  used on input line 37.
+(pdftex.def)             Requested size: 75.8741pt x 56.9055pt.
+ [3 <C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/tex/latex/mwe/example-image.pdf>] [4] [5] [6] [7]) (03_capitoli/capitolo2.tex
 Capitolo 2.
-[9]) (03_capitoli/capitolo3.tex
-Underfull \vbox (badness 1072) has occurred while \output is active []
 
- [10]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [8]) (03_capitoli/capitolo3.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [9]
 Capitolo 3.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [10]) (03_capitoli/capitolo4.tex
+Underfull \vbox (badness 7203) has occurred while \output is active []
+
+ [11]
+Capitolo 4.
 
 Underfull \vbox (badness 1490) has occurred while \output is active []
 
- [11] [12]) (03_capitoli/capitolo4.tex
-Capitolo 4.
-[13] [14]) (03_capitoli/capitolo5.tex
-Capitolo 5.
-) (03_capitoli/capitolo6.tex
-Capitolo 6.
-[15]
-Underfull \hbox (badness 10000) in paragraph at lines 37--42
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 46--48
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 49--50
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 56--61
-
- []
-
-[16]
-Underfull \hbox (badness 10000) in paragraph at lines 62--63
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 74--76
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 77--78
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 79--86
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 87--89
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 91--95
-
- []
-
-[17]
-Underfull \hbox (badness 10000) in paragraph at lines 96--97
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 99--100
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 101--102
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 104--106
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 107--108
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 110--115
-
- []
-
-) (04_conclusioni/conclusioni.tex
-Underfull \hbox (badness 10000) in paragraph at lines 116--1
-
- []
-
-Capitolo 7.
-)
-No file Boninsegna_Luca_laurea_2223.bbl.
-(05_allegati/allegati.tex [18]
+ [12] [13])
+No file Boninsegna_Luca_2223.bbl.
+(05_allegati/allegati.tex [14]
 Appendice A.
-[19
+[15
 
 ]
 Appendice B.
-) [20
+) [16
 
-] (06_ringraziamenti/ringraziamenti.tex) [21
-
-] (Boninsegna_Luca_laurea_2223.aux) ) 
+] (Boninsegna_Luca_2223.aux) ) 
 Here is how much of TeX's memory you used:
- 3951 strings out of 476326
- 69195 string characters out of 5782966
+ 3941 strings out of 476326
+ 68643 string characters out of 5782966
  1868660 words of memory out of 5000000
  24295 multiletter control sequences out of 15000+600000
  519700 words of font info for 56 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 72i,7n,76p,1336b,387s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\Luca Boninsegna\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1095.pk><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on Boninsegna_Luca_laurea_2223.pdf (23 pages, 194704 bytes).
+ 72i,7n,76p,1329b,380s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\Luca Boninsegna\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1095.pk><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmss17.pfb>
+Output written on Boninsegna_Luca_2223.pdf (18 pages, 380321 bytes).
 PDF statistics:
- 124 PDF objects out of 1000 (max. 8388607)
+ 121 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 6 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 11 words of extra memory for PDF output out of 10000 (max. 10000000)
 

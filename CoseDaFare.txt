@@ -1,6 +1,9 @@
 COSE DA FARE
-- sistemare il marchio, perchÃ¨ non funziona
+
+- sistemare il marchio, perché non funziona
 - scrivere introduzione
 - scrivere le conclusioni
 - inserire tutte le foto
-- raccogliare gli allegati per la bibliografia
+- raccogliere gli allegati per la bibliografia
+
+
