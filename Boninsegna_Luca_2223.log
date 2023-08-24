@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  21 AUG 2023 17:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  24 AUG 2023 17:36
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -590,20 +590,20 @@ LaTeX Warning: Unused global option(s):
 (Boninsegna_Luca_2223.aux)
 \openout1 = `Boninsegna_Luca_2223.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
  (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count273
@@ -660,15 +660,15 @@ File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: wrapfig package is loaded.
 Package caption Info: End \AtBeginDocument code.
-LaTeX Info: Redefining \it@ocap on input line 31.
-LaTeX Info: Redefining \it@ccap on input line 31.
+LaTeX Info: Redefining \it@ocap on input line 30.
+LaTeX Info: Redefining \it@ccap on input line 30.
 
 File italian.ldf warning: 
 italian.ldf    With OT1 encoding guillemets are poorly faked
 italian.ldf    Use T1 encoding
 italian.ldf    or specify a font with command \CaporaliFrom
 italian.ldf    See the documentation concerning the babel-italian typesetting 
-italian.ldf    on input line 31.
+italian.ldf    on input line 30.
 
 (01_pagina_iniziale/pagina_iniziale.tex
 Package epstopdf Info: Source file: <01_pagina_iniziale/marchio_unitrento_colore_it_202002.eps>
@@ -701,65 +701,200 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <8> on input line 5.
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <6> on input line 5.
-)
+ [1
+
+])
 \tf@toc=\write3
 \openout3 = `Boninsegna_Luca_2223.toc'.
 
- [1
-
-] (02_introduzione/introduzioni.tex) (03_capitoli/Cap1/capitolo1.tex
+ [2] (06_ringraziamenti/ringraziamenti.tex) (02_introduzione/introduzioni.tex) (03_capitoli/Cap1/capitolo1.tex
 Capitolo 1.
-<03_capitoli/Cap1/01_IoT.jpg, id=26, 1928.20375pt x 1085.05376pt>
+[3
+
+]
+<03_capitoli/Cap1/01_IoT.jpg, id=34, 1928.20375pt x 1085.05376pt>
 File: 03_capitoli/Cap1/01_IoT.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/01_IoT.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/01_IoT.jpg  used on input line 15.
+Package pdftex.def Info: 03_capitoli/Cap1/01_IoT.jpg  used on input line 16.
 (pdftex.def)             Requested size: 307.2929pt x 172.91676pt.
-[2
+ [4 <./03_capitoli/Cap1/01_IoT.jpg>]
+<03_capitoli/Cap1/04_SM.jpeg, id=38, 59.22125pt x 55.20625pt>
+File: 03_capitoli/Cap1/04_SM.jpeg Graphic file (type jpg)
+<use 03_capitoli/Cap1/04_SM.jpeg>
+Package pdftex.def Info: 03_capitoli/Cap1/04_SM.jpeg  used on input line 60.
+(pdftex.def)             Requested size: 204.85672pt x 190.97557pt.
+<03_capitoli/Cap1/06_SC.jpeg, id=39, 444.15938pt x 444.15938pt>
+File: 03_capitoli/Cap1/06_SC.jpeg Graphic file (type jpg)
+<use 03_capitoli/Cap1/06_SC.jpeg>
+Package pdftex.def Info: 03_capitoli/Cap1/06_SC.jpeg  used on input line 76.
+(pdftex.def)             Requested size: 204.85672pt x 204.8512pt.
+<03_capitoli/Cap1/07_SB.jpg, id=40, 1003.1076pt x 676.929pt>
+File: 03_capitoli/Cap1/07_SB.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap1/07_SB.jpg>
+Package pdftex.def Info: 03_capitoli/Cap1/07_SB.jpg  used on input line 78.
+(pdftex.def)             Requested size: 256.07481pt x 172.8057pt.
+ [5 <./03_capitoli/Cap1/04_SM.jpeg>]
+<03_capitoli/Cap1/08_SH.jpeg, id=45, 738.76pt x 542.025pt>
+File: 03_capitoli/Cap1/08_SH.jpeg Graphic file (type jpg)
+<use 03_capitoli/Cap1/08_SH.jpeg>
+Package pdftex.def Info: 03_capitoli/Cap1/08_SH.jpeg  used on input line 95.
+(pdftex.def)             Requested size: 102.42836pt x 75.1469pt.
+<03_capitoli/Cap1/10_SMo.jpg, id=46, 625.33624pt x 516.93124pt>
+File: 03_capitoli/Cap1/10_SMo.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap1/10_SMo.jpg>
+Package pdftex.def Info: 03_capitoli/Cap1/10_SMo.jpg  used on input line 97.
+(pdftex.def)             Requested size: 102.42836pt x 84.66684pt.
+ [6 <./03_capitoli/Cap1/06_SC.jpeg> <./03_capitoli/Cap1/07_SB.jpg> <./03_capitoli/Cap1/08_SH.jpeg> <./03_capitoli/Cap1/10_SMo.jpg>]
+<03_capitoli/Cap1/11_SA.jpeg, id=50, 3254.1575pt x 2039.62pt>
+File: 03_capitoli/Cap1/11_SA.jpeg Graphic file (type jpg)
+<use 03_capitoli/Cap1/11_SA.jpeg>
+Package pdftex.def Info: 03_capitoli/Cap1/11_SA.jpeg  used on input line 107.
+(pdftex.def)             Requested size: 204.85672pt x 128.37848pt.
+<03_capitoli/Cap1/12_SA.png, id=51, 782.925pt x 671.50874pt>
+File: 03_capitoli/Cap1/12_SA.png Graphic file (type png)
+<use 03_capitoli/Cap1/12_SA.png>
+Package pdftex.def Info: 03_capitoli/Cap1/12_SA.png  used on input line 109.
+(pdftex.def)             Requested size: 204.85672pt x 175.69476pt.
 
- <./03_capitoli/Cap1/01_IoT.jpg>]
-<03_capitoli/Cap1/03_SM.jpeg, id=31, 426.393pt x 426.393pt>
-File: 03_capitoli/Cap1/03_SM.jpeg Graphic file (type jpg)
-<use 03_capitoli/Cap1/03_SM.jpeg>
-Package pdftex.def Info: 03_capitoli/Cap1/03_SM.jpeg  used on input line 53.
-(pdftex.def)             Requested size: 102.42836pt x 102.42749pt.
- [3 <./03_capitoli/Cap1/03_SM.jpeg>]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [4] [5] [6]) (03_capitoli/capitolo2.tex [7]
+ [7 <./03_capitoli/Cap1/11_SA.jpeg> <./03_capitoli/Cap1/12_SA.png>] [8] [9]) (03_capitoli/capitolo2.tex
 Capitolo 2.
-[8]) (03_capitoli/capitolo3.tex [9]
+[10] [11]) (03_capitoli/capitolo3.tex
 Capitolo 3.
 
 Underfull \vbox (badness 2134) has occurred while \output is active []
 
- [10]) (03_capitoli/capitolo4.tex
+ [12]) (03_capitoli/capitolo4.tex
+Underfull \vbox (badness 1603) has occurred while \output is active []
+
+ [13]
 Capitolo 4.
-[11] [12]) [13] (06_ringraziamenti/ringraziamenti.tex) [14
+
+Underfull \vbox (badness 2134) has occurred while \output is active []
+
+ [14] [15]) (03_capitoli/capitolo5.tex
+Capitolo 5.
+) (03_capitoli/capitolo6.tex
+Capitolo 6.
+[16]
+Underfull \hbox (badness 10000) in paragraph at lines 37--42
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 46--48
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 49--50
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 56--61
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 62--63
+
+ []
+
+[17]
+Underfull \hbox (badness 10000) in paragraph at lines 74--76
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 77--78
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 79--86
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 87--89
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 91--95
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--97
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 99--100
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 101--102
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 104--106
+
+ []
+
+[18]
+Underfull \hbox (badness 10000) in paragraph at lines 107--108
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 110--115
+
+ []
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 116--102
+
+ []
+
+[19] (04_conclusioni/conclusioni.tex
+Capitolo 7.
+) [20
+
 
 ]
 No file Boninsegna_Luca_2223.bbl.
 (05_allegati/allegati.tex
 Appendice A.
-[15
+[21
 
 
 ]
 Appendice B.
-) [16
+) [22
 
-] (Boninsegna_Luca_2223.aux) ) 
+] (Boninsegna_Luca_2223.aux)
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ ) 
 Here is how much of TeX's memory you used:
- 5392 strings out of 476326
- 97063 string characters out of 5782966
+ 5507 strings out of 476326
+ 100550 string characters out of 5782966
  1866660 words of memory out of 5000000
- 25729 multiletter control sequences out of 15000+600000
- 519700 words of font info for 56 fonts, out of 8000000 for 9000
+ 25827 multiletter control sequences out of 15000+600000
+ 520306 words of font info for 58 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 72i,7n,76p,1332b,410s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 72i,7n,76p,1332b,445s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Luca Boninsegna\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1095.pk><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on Boninsegna_Luca_2223.pdf (18 pages, 533712 bytes).
+Output written on Boninsegna_Luca_2223.pdf (24 pages, 2902375 bytes).
 PDF statistics:
- 115 PDF objects out of 1000 (max. 8388607)
+ 142 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 16 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 46 words of extra memory for PDF output out of 10000 (max. 10000000)
 
