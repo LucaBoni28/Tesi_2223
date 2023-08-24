@@ -35,11 +35,11 @@
 \contentsline {subsection}{\numberline {6.2.4}Subflow SBBT (Salva Bouding Box Text)}{18}{}%
 \contentsline {subsection}{\numberline {6.2.5}Subflow SBBI}{18}{}%
 \contentsline {section}{\numberline {6.3}Decodifica del QR-code}{19}{}%
-\contentsline {chapter}{\numberline {7}Conclusioni}{20}{}%
-\contentsline {chapter}{Bibliografia}{21}{}%
-\contentsline {chapter}{\numberline {A}Titolo primo allegato}{21}{}%
-\contentsline {section}{\numberline {A.1}Titolo}{21}{}%
-\contentsline {subsection}{\numberline {A.1.1}Sottotitolo}{21}{}%
-\contentsline {chapter}{\numberline {B}Titolo secondo allegato}{22}{}%
-\contentsline {section}{\numberline {B.1}Titolo}{22}{}%
-\contentsline {subsection}{\numberline {B.1.1}Sottotitolo}{22}{}%
+\contentsline {chapter}{\numberline {7}conclusioni}{19}{}%
+\contentsline {chapter}{Bibliografia}{20}{}%
+\contentsline {chapter}{\numberline {A}Titolo primo allegato}{20}{}%
+\contentsline {section}{\numberline {A.1}Titolo}{20}{}%
+\contentsline {subsection}{\numberline {A.1.1}Sottotitolo}{20}{}%
+\contentsline {chapter}{\numberline {B}Titolo secondo allegato}{21}{}%
+\contentsline {section}{\numberline {B.1}Titolo}{21}{}%
+\contentsline {subsection}{\numberline {B.1.1}Sottotitolo}{21}{}%
