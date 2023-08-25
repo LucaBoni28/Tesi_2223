@@ -7,7 +7,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 % formato FRONTE RETRO
-\documentclass[epsfig,a4paper,11pt,titlepage,twoside,openany]{book}
+\documentclass[a4paper,11pt,titlepage,twoside,openany]{book}
 \usepackage{epsfig}
 \usepackage{plain}
 \usepackage{setspace}
@@ -23,7 +23,7 @@
 \usepackage[utf8x]{inputenc} % per Linux (richiede il pacchetto unicode);
 %\usepackage[applemac]{inputenc} % per Mac.
 
-\singlespacing
+\singlespacing%
 \usepackage[italian]{babel}
 
 \begin{document}
@@ -35,7 +35,7 @@
   \clearpage
  
   % inizio numerazione pagine in numeri arabi
-  \mainmatter
+  \mainmatter%
 
   %% Si ricorda che il numero massimo di facciate e' 30.
   %% Nel conteggio delle facciate sono incluse 
@@ -71,8 +71,8 @@
     \titlespacing*{\subsection}{0pt}{0.10in}{0.02in}
     
     %% Sezione Ringraziamenti opzionale        
-    \input{06_ringraziamenti/ringraziamenti}
-    \clearpage
+    \input{1.1_ringraziamenti/ringraziamenti}
+    \pagebreak
     \pagestyle{plain} % nessuna intestazione e pie pagina con numero al centro
 
     % introduzione
@@ -93,6 +93,7 @@
     % lista dei capitoli
     % \input oppure \include
     \input{03_capitoli/Cap1/capitolo1}
+    \pagebreak
     \input{03_capitoli/capitolo2}
     \input{03_capitoli/capitolo3}
     \input{03_capitoli/capitolo4}
@@ -136,6 +137,6 @@
       {\normalfont\Huge\bfseries}{Allegato \thechapter}{1em}{}
   % sezione Allegati - opzionale
   \appendix
-  \input{05_allegati/allegati}
+  \input{06_allegati/allegati}
 
 \end{document}

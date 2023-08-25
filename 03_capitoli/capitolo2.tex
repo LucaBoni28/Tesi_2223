@@ -1,75 +1,114 @@
 
 \chapter{MQTT}\label{cha:introMQTT}
-In questi anni abbiamo assistito al boom del fenomeno IoT: la connettività applicata agli oggetti di uso comune, alle macchine industriali e quant'altro, è forse una delle
-maggiori rivoluzioni tecnologiche di questi tempi, capace di produrre numerosi benefici sia dal lato aziendale che dei consumatori finali, in termini di efficacia, efficienza,
-maggiore produttività, ecc. Dietro la connessione degli oggetti, c'è però una quantità notevole di tecnologia, a partire dai sensori che rendono possibile la cattura delle
-grandezze elaborabili dai dispositivi arrivando fino alla trasmissione delle stesse. Per la trasmissione dei dati raccolti sono necessari dei protocolli, che definiscono formato
-e ordine dei messaggi spediti e ricevuti tra entità della rete, nonché le azioni da compiere in seguito alla ricezione e/o trasmissione dei messaggi o di altri eventi.
-L'avvento dell'Internet of Things ha cambiato le modalità di trasmissione, infatti le caratteristiche stesse dell'IoT impongono l'adozione di un modello di comunicazione in
-real-time, capace di inviare le informazioni in modalità many-to-one e di recepire un evento nel momento stesso in cui si verifica.
-Un protocollo che nel corso del tempo si è rivelato particolarmente adatto per la trasmissione dei dati prodotti dai dispositivi IoT è l'MQTT (Message Queue Telemetry Transport),
-nato 20 anni fa, per l'esattezza nel 1999, con l'obiettivo di gestire le connessioni machine to machine, ovvero per abilitare la comunicazione tra le macchine in maniera
-estremamente efficiente. Le caratteristiche principali di MQTT sono di essere un protocollo semplice e leggero per lo scambio di messaggi, nonché di minimizzare il traffico sulle
-reti e richiedere poche risorse ai dispositivi per la sua gestione. Questo insieme di caratteristiche lo rendono estremamente adatto per tutti quegli ambienti dove le risorse
-disponibili e la larghezza di banda della rete sono limitate, oppure dove sono presenti dispositivi remoti dotati di poca memoria e scarsa capacità di calcolo, rendendo possibile
-un funzionamento ottimale anche quando si ha a che fare con reti non perfette in termini di stabilità della connessione. Questo protocollo è mirato a ridurre al minimo i requisiti
-delle risorse dei dispositivi tentando al contempo di garantire affidabilità e un certo livello di garanzia di consegna.
+In questi anni abbiamo assistito al boom del fenomeno IoT, la connettività applicata agli oggetti di uso comune,
+alle macchine industriali e quant'altro, è forse una delle maggiori rivoluzioni tecnologiche di questi tempi, capace
+di produrre numerosi benefici sia dal lato aziendale che dei consumatori finali, in termini di efficacia, efficienza,
+maggiore produttività, ecc. Dietro la connessione degli oggetti, c'è però una quantità notevole di tecnologia, a
+partire dai sensori che rendono possibile la cattura delle grandezze elaborabili dai dispositivi arrivando fino alla
+trasmissione delle stesse. Per la trasmissione dei dati raccolti sono necessari dei protocolli, che definiscono
+formato e ordine dei messaggi spediti e ricevuti tra entità della rete, nonché le azioni da compiere in seguito
+alla ricezione e/o trasmissione dei messaggi o di altri eventi. L'avvento dell'Internet of Things ha cambiato le
+modalità di trasmissione, infatti le caratteristiche stesse dell'IoT impongono l'adozione di un modello di
+comunicazione in real-time, capace di inviare le informazioni in modalità many-to-one e di recepire un evento nel
+momento stesso in cui si verifica.
+Un protocollo che nel corso del tempo si è rivelato particolarmente adatto per la trasmissione dei dati prodotti dai
+dispositivi IoT è l'MQTT (Message Queue Telemetry Transport),
+nato 20 anni fa, per l'esattezza nel 1999, con l'obiettivo di gestire le connessioni machine to machine, ovvero per
+abilitare la comunicazione tra le macchine in maniera
+estremamente efficiente. Le caratteristiche principali di MQTT sono di essere un protocollo semplice e leggero per lo
+scambio di messaggi, nonché di minimizzare il traffico sulle
+reti e richiedere poche risorse ai dispositivi per la sua gestione. Questo insieme di caratteristiche lo rendono
+estremamente adatto per tutti quegli ambienti dove le risorse
+disponibili e la larghezza di banda della rete sono limitate, oppure dove sono presenti dispositivi remoti dotati di
+poca memoria e scarsa capacità di calcolo, rendendo possibile
+un funzionamento ottimale anche quando si ha a che fare con reti non perfette in termini di stabilità della
+connessione. Questo protocollo è mirato a ridurre al minimo i requisiti delle risorse dei dispositivi tentando al
+contempo di garantire affidabilità e un certo livello di garanzia di consegna.
 
 \section{Il funzionamento tecnico del protocollo MQTT}
-Il protocollo MQTT funziona secondo i principi del modello “publish and subscribe”, ossia è di tipo asincrono. In una comunicazione di rete tradizionale, in genere client e server
-comunicano direttamente tra loro, questa operazione però nel protocollo MQTT è proibita, infatti esso prevede uno schema in cui la trasmissione e la precedente ricezione siano
-gestite da un terzo componente chiamato broker di messaggi. Il broker, non solo gestisce la ricezione e il successivo invio dei messaggi, ma controlla anche le autorizzazioni,
-cioè i mittenti e i destinatari devono accreditarsi presso il broker così che questi li riconosca nel momento in cui inviano un messaggio o si iscrivono a uno o più argomenti.
-In questo modo il broker comprende che un determinato client può ascoltare un argomento, ma non può scrivere nulla attraverso allo stesso.
+Il protocollo MQTT funziona secondo i principi del modello “publish and subscribe”, ossia è di tipo asincrono. In una
+comunicazione di rete tradizionale, in genere client e server
+comunicano direttamente tra loro, questa operazione però nel protocollo MQTT è proibita, infatti esso prevede uno schema
+in cui la trasmissione e la precedente ricezione siano
+gestite da un terzo componente chiamato broker di messaggi. Il broker, non solo gestisce la ricezione e il successivo
+invio dei messaggi, ma controlla anche le autorizzazioni,
+cioè i mittenti e i destinatari devono accreditarsi presso il broker così che questi li riconosca nel momento in cui
+inviano un messaggio o si iscrivono a uno o più argomenti.
+In questo modo il broker comprende che un determinato client può ascoltare un argomento, ma non può scrivere nulla
+attraverso allo stesso.
 
-Un sistema che sfrutta l'impiego del MQTT è costituito da tre principali elementi: il client, il broker e la connessione. Il client MQTT è un qualsiasi dispositivo, che esegue una
-libreria MQTT ed è in grado di inviare e ricevere messaggi. In altri termini un qualsiasi dispositivo che comunichi utilizzando MQTT su una rete può essere definito un dispositivo
+Un sistema che sfrutta l'impiego del MQTT è costituito da tre principali elementi: il client, il broker e la connessione.
+Il client MQTT è un qualsiasi dispositivo, che esegue una
+libreria MQTT ed è in grado di inviare e ricevere messaggi. In altri termini un qualsiasi dispositivo che comunichi
+utilizzando MQTT su una rete può essere definito un dispositivo
 client MQTT.
-Il broker può essere definito come un sistema backend che coordina i messaggi tra i diversi client. Inoltre, le responsabilità del broker comprendono la ricezione e il filtraggio
-dei messaggi, l'identificazione dei client sottoscritti a ciascun messaggio e l'invio dei messaggi a quest'ultimi. È responsabile dell'autorizzazione ed autenticazione dei client
+Il broker può essere definito come un sistema backend che coordina i messaggi tra i diversi client. Inoltre, le
+responsabilità del broker comprendono la ricezione e il filtraggio
+dei messaggi, l'identificazione dei client sottoscritti a ciascun messaggio e l'invio dei messaggi a quest'ultimi.
+È responsabile dell'autorizzazione ed autenticazione dei client
 MQTT, passare i messaggi ad altri sistemi per ulteriori analisi, gestire i messaggi persi e le sessioni dei client.
 
-Un aspetto tecnologicamente significativo relativo alla connessione tra client e broker risiede nella possibilità di impostare un livello di qualità del servizio.
-Si parte dal primo riconosciuto come “At most once”, con il quale il messaggio viene inviato una sola volta senza conferma di ricezione, il successivo è “At least once”, dove il
-messaggio viene inviato più volte finché non si ottiene una conferma di ricezione, infine l'ultimo “Exactly once”, dove il messaggio viene inviato una e una sola volta con conferma
+Un aspetto tecnologicamente significativo relativo alla connessione tra client e broker risiede nella possibilità di
+impostare un livello di qualità del servizio.
+Si parte dal primo riconosciuto come “At most once”, con il quale il messaggio viene inviato una sola volta senza
+conferma di ricezione, il successivo è “At least once”, dove il
+messaggio viene inviato più volte finché non si ottiene una conferma di ricezione, infine l'ultimo “Exactly once”, dove
+il messaggio viene inviato una e una sola volta con conferma
 di ricezione.
 
 \section{Pregi e difetti del protocollo MQTT}
-A partire dalla sua nascita nel 1999, il protocollo MQTT si è progressivamente diffuso, pur senza una particolare enfasi. La vera svolta è avvenuta a partire da una decina di anni
-fa, più o meno in concomitanza con la diffusione dell'IoT: anche se non è particolarmente chiaro come oggi l'MQTT è diventato lo standard di fatto per alcuni ambiti dell'IoT.
-Basti pensare che tutti i grandi cloud provider (AWS, Google Cloud, Microsoft Azure) ormai forniscono nativamente un broker MQTT. Occorre infatti considerare che la piccola e
-media impresa che è interessata alle potenzialità del mondo dellInternet of Things sta guardando con crescente attenzione a questo protocollo, soprattutto in ragione della sua
-facilità e semplicità di implementazione. Molto spesso, infatti, risulta difficile implementare in queste realtà le classiche soluzioni di Industrial IoT che funzionano in cloud,
-che fanno leva su altri protocolli più sofisticati (come ad esempio OPC UA) ma che a loro volta si portano dietro infrastrutture più complicate. Dunque, per ragioni di costo e di
-risorse, o semplicemente perché si ha bisogno di avere un'infrastruttura più flessibile, l'adozione del protocollo MQTT risulta funzionale anche alle esigenze delle piccole e medie
-imprese. I punti di forza, d'altronde, sono numerosi: innanzitutto l'architettura publishing/subscribe risulta molto adatta all'IoT, perché sostanzialmente consente la gestione ed
-elaborazione dei dati in tempo reale. Un altro beneficio riguarda la discovery insita nelle caratteristiche di base del broker, possibilità che non è altrettanto scontata in altri
-protocolli IoT e che si aggiunge a un'elevata semplicità sul lato client.
-D'altra parte il protocollo, nato una ventina di anni fa, presenta una serie di limiti: innanzitutto occorre considerare che MQTT è nato per una comunicazione machine to machine,
-mentre oggi esiste sempre più un'esigenza di comunicazione machine to human, cioè i dati generati dai sensori hanno non di rado come destinatario un essere umano. Basti pensare,
-ad esempio, agli assistenti vocali che sono ormai sempre più presenti nelle nostre case. Gli stessi aspetti di sicurezza, in occasione della creazione del protocollo, erano stati
-fortemente trascurati, data anche la limitata dimensione del fenomeno cybercrime. D'altra parte un ventennio fa soluzioni oggi standard come crittografia, autenticazione e
-autorizzazione erano poco o per nulla sviluppate. 
+A partire dalla sua nascita nel 1999, il protocollo MQTT si è progressivamente diffuso, pur senza una particolare
+enfasi. La vera svolta è avvenuta a partire da una decina di anni fa, più o meno in concomitanza con la diffusione
+dell'IoT, anche se non è particolarmente chiaro come oggi l'MQTT è diventato lo standard di fatto per alcuni ambiti
+dell'IoT.
+Basti pensare che tutti i grandi cloud provider (AWS, Google Cloud, Microsoft Azure) ormai forniscono nativamente un
+broker MQTT. Occorre infatti considerare che la piccola e media impresa che è interessata alle potenzialità del mondo
+dellInternet of Things sta guardando con crescente attenzione a questo protocollo, soprattutto in ragione della sua
+facilità e semplicità di implementazione. Molto spesso, infatti, risulta difficile implementare in queste realtà le
+classiche soluzioni di Industrial IoT che funzionano in cloud,
+che fanno leva su altri protocolli più sofisticati (come ad esempio OPC UA) ma che a loro volta si portano dietro
+infrastrutture più complicate. Dunque, per ragioni di costo e di risorse, o semplicemente perché si ha bisogno di
+avere un'infrastruttura più flessibile, l'adozione del protocollo MQTT risulta funzionale anche alle esigenze delle
+piccole e medie
+imprese. I punti di forza, d'altronde, sono numerosi: innanzitutto l'architettura publishing/subscribe risulta molto
+adatta all'IoT, perché sostanzialmente consente la gestione ed elaborazione dei dati in tempo reale. Un altro
+beneficio riguarda la discovery insita nelle caratteristiche di base del broker, possibilità che non è altrettanto
+scontata in altri protocolli IoT e che si aggiunge a un'elevata semplicità sul lato client.
+D'altra parte il protocollo, nato una ventina di anni fa, presenta una serie di limiti: innanzitutto occorre considerare
+che MQTT è nato per una comunicazione machine to machine, mentre oggi esiste sempre più un'esigenza di comunicazione
+machine to human, cioè i dati generati dai sensori hanno non di rado come destinatario un essere umano. Basti pensare,
+ad esempio, agli assistenti vocali che sono ormai sempre più presenti nelle nostre case. Gli stessi aspetti di
+sicurezza, in occasione della creazione del protocollo, erano stati
+fortemente trascurati, data anche la limitata dimensione del fenomeno cybercrime. D'altra parte un ventennio fa
+soluzioni oggi standard come crittografia, autenticazione e autorizzazione erano poco o per nulla sviluppate. 
 
 \section{MQTT.cool: un gateway che potenzia il protocollo MQTT}
-Questi limiti del protocollo sono noti a Lightstreamer, società del Gruppo Par-Tec che, a partire dalla sua esperienza nella trasmissione di dati in tempo reale per il mondo del
-finance e bancario, ha deciso di proporre sul mercato MQTT.Cool. Non si tratta dell'ennesimo broker presente sul mercato, piuttosto MQTT.Cool deve essere concepito come un gateway,
-ossia come un vero e proprio tassello intermedio tra il broker MQTT e il dispositivo client dell'utilizzatore finale con l'obiettivo di aumentare e migliorare la sicurezza,
-le prestazioni e l'architettura dello stesso broker. Una delle caratteristiche di MQTT.Cool è di rendere il protocollo più adatto alla comunicazione machine to human, infatti occorre
-ormai considerare che Internet è costellato di firewall, di proxy, che permettono il passaggio di alcuni protocolli ma non di altri, tra cui l'MQTT. MQTT.Cool, dunque, permette di
-rendere compatibile il protocollo con il web, offrendo così la possibilità di oltrepassare questa barriera, consentendo così ai dati trasmessi da MQTT di arrivare a qualunque client
-sia connesso a Internet, pur mantenendo le capacità di real time e senza sacrificare gli aspetti relativi alla sicurezza.
-Un altro problema tipico dell'IoT che viene affrontato da MQTT.Cool riguarda la sovrapproduzione di dati, infatti i sensori producono enormi volumi di dati, che possono essere utili
-e assorbiti in contesti machine to machine ma che, invece, in ambiti machine to human possono essere ridondanti per le capacità di ricezione dell'essere umano, rischiando anche di
-saturare le capacità elaborativa del browser e del client. Per esempio un sensore di temperatura, probabilmente, può arrivare a produrre una media di 100 rilevazioni al secondo, una
-quantità eccessiva e spropositata per le capacità di ricezione dell'essere umano. In questo senso MQTT.Cool è capace di ridurre il volume dei dati destinati al client, permettendo
-tramite un ricampionamento istantaneo la conservazione dei dati più significativi. MQTT.Cool regola automaticamente il flusso di dati per ciascun utente, adattandosi così a qualsiasi
-congestione della rete.
-Un altro vantaggio che aggiunge MQTT.Cool è la maggiore attenzione alla sicurezza che, come si è accennato in precedenza, può rappresentare uno dei talloni di Achille del protocollo.
-Il gateway di Lightstreamer è in grado filtrare le richieste dal punto di vista della sicurezza (tramite un sistema di autenticazione e autorizzazione) eliminando completamente
-questo onere per il broker che sta alle spalle. In questo modo diventa più semplice impedire a determinati client di essere in grado di effettuare operazioni di publish/subscribe
-su qualsiasi argomento.
-Da un punto di vista tecnico MQTT.Cool si basa sul motore Lightstreamer, un server ad alte prestazioni utilizzato da molti anni da banche di alto livello, organizzazioni spaziali
-e della difesa, società del mondo dei media e altri settori per fornire dati in tempo reale sul Web in modo efficiente e affidabile. In buona sostanza, quello che riesce a fare
-MQTT.Cool è riuscire a rimappare in modo trasparente il protocollo MQTT tramite il protocollo Lightstreamer, beneficiando della capacità dello stesso di spostare elevati volumi di
-dati attraverso il web.
+Questi limiti del protocollo sono noti a Lightstreamer, società del Gruppo Par-Tec che, a partire dalla sua esperienza
+nella trasmissione di dati in tempo reale per il mondo del finance e bancario, ha deciso di proporre sul mercato
+MQTT.Cool. Non si tratta dell'ennesimo broker presente sul mercato, piuttosto MQTT.Cool deve essere concepito come un
+gateway, ossia come un vero e proprio tassello intermedio tra il broker MQTT e il dispositivo client dell'utilizzatore
+finale con l'obiettivo di aumentare e migliorare la sicurezza, le prestazioni e l'architettura dello stesso broker.
+Una delle caratteristiche di MQTT.Cool è di rendere il protocollo più adatto alla comunicazione machine to human,
+infatti occorre ormai considerare che Internet è costellato di firewall, di proxy, che permettono il passaggio di
+alcuni protocolli ma non di altri, tra cui l'MQTT. MQTT.Cool, dunque, permette di rendere compatibile il protocollo
+con il web, offrendo così la possibilità di oltrepassare questa barriera, consentendo così ai dati trasmessi da MQTT
+di arrivare a qualunque client sia connesso a Internet, pur mantenendo le capacità di real time e senza sacrificare
+gli aspetti relativi alla sicurezza. Un altro problema tipico dell'IoT che viene affrontato da MQTT.Cool riguarda la
+sovrapproduzione di dati, infatti i sensori producono enormi volumi di dati, che possono essere utili e assorbiti in
+contesti machine to machine ma che, invece, in ambiti machine to human possono essere ridondanti per le capacità di
+ricezione dell'essere umano, rischiando anche di saturare le capacità elaborativa del browser e del client. Per
+esempio un sensore di temperatura, probabilmente, può arrivare a produrre una media di 100 rilevazioni al secondo, una
+quantità eccessiva e spropositata per le capacità di ricezione dell'essere umano. In questo senso MQTT.Cool è capace
+di ridurre il volume dei dati destinati al client, permettendo tramite un ricampionamento istantaneo la conservazione
+dei dati più significativi. MQTT.Cool regola automaticamente il flusso di dati per ciascun utente, adattandosi così
+a qualsiasi congestione della rete.
+Un altro vantaggio che aggiunge MQTT.Cool è la maggiore attenzione alla sicurezza che, come si è accennato in
+precedenza, può rappresentare uno dei talloni di Achille del protocollo. Il gateway di Lightstreamer è in grado
+filtrare le richieste dal punto di vista della sicurezza (tramite un sistema di autenticazione e autorizzazione)
+eliminando completamente questo onere per il broker che sta alle spalle. In questo modo diventa più semplice impedire
+a determinati client di essere in grado di effettuare operazioni di publish/subscribe su qualsiasi argomento.
+Da un punto di vista tecnico MQTT.Cool si basa sul motore Lightstreamer, un server ad alte prestazioni utilizzato da
+molti anni da banche di alto livello, organizzazioni spaziali e della difesa, società del mondo dei media e altri
+settori per fornire dati in tempo reale sul Web in modo efficiente e affidabile. In buona sostanza, quello che riesce
+a fare MQTT.Cool è riuscire a rimappare in modo trasparente il protocollo MQTT tramite il protocollo Lightstreamer,
+beneficiando della capacità dello stesso di spostare elevati volumi di dati attraverso il web.
