@@ -17,6 +17,15 @@ disposizione per insegnare al proprio algoritmo che cosa aspettarsi dalle macchi
 opportune in un dato momento e in base a determinate circostanze, senza bisogno di una nuova riscrittura fisica di codice da parte di un programmatore “umano”. Dal momento che si
 parla di machine learning, cioè di apprendimento, è bene chiarire che gli algoritmi vanno opportunamente “allenati” prima di operare in un reale contesto industriale, grazie
 all'utilizzo di appositi dati di addestramento.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap3/02_ML}
+    \qquad\qquad
+    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap3/03_ML}
+    \caption{principali approcci di apprendimento per una rete di macchine learning}\label{ML}
+\end{figure}
+
 Oggigiorno esistono due principali approcci per l'apprendimento, il machine learning supervisionato e quello non supervisionato. La differenza tra queste due classi viene definita
 dal modo in cui ciascun algoritmo apprende dai dati per fare previsioni.
 Nel machine learning supervisionato gli algoritmi vengono guidati da un data scientist che agisce ed insegna all'algoritmo i risultati da generare. Esattamente come un bambino
@@ -28,24 +37,42 @@ precedente, l'utilizzo di questa tecnica è paragonabile ad un bambino che impar
 di un insegnante. Il bambino cercherà le somiglianze tra le immagini e le suddividerà in gruppi, assegnando a ciascun gruppo la nuova etichetta corrispondente. Gli algoritmi di
 clustering k-means, l'analisi di componenti principali e indipendenti e le regole di associazione sono esempi di machine learning non supervisionato.
 
-\section{Alcune applicazioni in ambito industriale (dalla manutenzione predittiva alla logistica)}
+\section{Alcune applicazioni in ambito industriale}
 Una prima applicazione che in genere viene presentata per spiegare cos'è il machine learning è la manutenzione predittiva, che tramite l'impiego della sensoristica IoT, è possibile
 avere a disposizione dati grezzi sui diversi parametri di funzionamento delle macchine industriali (ad esempio temperatura, consumo di energia, oscillazioni, ecc). Questi dati
 grezzi sono poi analizzati dal software di machine learning che, grazie all'addestramento precedentemente ricevuto, è in grado di catturare le correlazioni esistenti tra i diversi
-parametri. Arrivando così a comprendere se una parte dell'apparecchiatura deve essere sostituita o la sua probabilità di guasto nel medio termine. All'aumentare della quantità di
+parametri, arrivando così a comprendere se una parte dell'apparecchiatura deve essere sostituita o la sua probabilità di guasto nel medio termine. All'aumentare della quantità di
 dati e dei casi esaminati, il software basato sul machine learning è in grado migliorare le sue prestazioni e fornire previsioni più accurate. Tutto questo, come si può intuire
 facilmente, cambia radicalmente il modo tradizionale di organizzare la manutenzione industriale, che tipicamente è stata organizzata a intervalli temporali regolari, senza avere
 la possibilità di conoscere in anticipo le reali condizioni delle macchine, lasciando dunque spazio anche a possibili guasti improvvisi, che a loro volta possono portare a fermi
 produttivi estremamente negativi per le imprese industriali che, al contrario, nel contesto globale ultra competitivo possono sempre meno permettersi battute d'arresto.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.6\textwidth]{03_capitoli/Cap3/04_Manu}
+    \caption{tempistiche di intervento in base al tipo di manutenzione che si sceglie
+            relative ad un motore dotato di sensore di vibrazioni}\label{Manu}
+\end{figure}
+
+
 Un'altra possibilità del machine learning applicato al mondo industriale è rappresentata dal monitoraggio e controllo del processo produttivo. I sistemi ottici, potenziati da
-software di machine learning, sono in grado di riconoscere e identificare i prodotti e gli oggetti che passano per la catena di montaggio, inoltre questi stessi sistemi possono
-essere utilizzati anche nel controllo di qualità, per riconoscere i possibili difetti del prodotto finale, con un margine di errore prossimo allo zero.
+software di machine learning, sono in grado di riconoscere e identificare i prodotti che passano per la catena di montaggio, quindi possono
+essere impiegati nel controllo di qualità, per riconoscere i possibili difetti del prodotto finale, con un margine di errore prossimo allo zero.
+
 Un'altra applicazione molto interessante del machine learning riguarda l'impiego per la gestione nella logistica e nella supply chain. L'analisi continua di grandi basi dati
 relative ai movimenti dei mezzi di trasporto e dei prodotti disponibili rende ad esempio possibile ottimizzare i piani di trasporto delle merci tenendo in considerazione,
-contestualmente, differenti parametri quali costi, distanze e flessibilità dei tempi di vendita (compensati dalla fidelizzazione del cliente). Soprattutto la Logistica 4.0,
+contestualmente, differenti parametri quali costi, distanze e flessibilità dei tempi di vendita. Soprattutto la Logistica 4.0,
 attraverso l'analisi evoluta dei dati resa possibile dai sistemi di machine learning, consente di prendere decisioni rapide e accurate per soddisfare la domanda dei clienti con
 puntualità e a costi convenienti, rendendo possibile alle imprese la creazione di una sorta di “magazzino globale”, incrociando i dati dei diversi centri operativi. L'esito finale
 di una stretta integrazione del machine learning in ambito industriale è legata all'implementazione dei Digital Twins. Si tratta di modelli digitali, vere e proprie rappresentazioni
 della realtà produttiva industriale, che sono creati ad hoc per testare prodotti ed evitare errori, riducendo drasticamente le tempistiche e perfezionando i servizi offerti.
 In questo caso il ruolo del machine learning è quello di far sì che il test digitale funzioni nella maniera migliore possibile, offrendo così preziosi spunti per l'ottimizzazione
 della catena produttiva reale.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.2\textwidth]{03_capitoli/Cap3/05_ML}
+    \qquad\qquad
+    \includegraphics[width=0.2\textwidth]{03_capitoli/Cap3/06_ML}
+    \caption{Esempi di applicazione del Machine Learning}\label{Esempi}
+\end{figure}
