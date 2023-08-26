@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  26 AUG 2023 11:51
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  26 AUG 2023 18:35
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -846,13 +846,34 @@ File: 03_capitoli/Cap3/IMM/06_ML.png Graphic file (type png)
 <use 03_capitoli/Cap3/IMM/06_ML.png>
 Package pdftex.def Info: 03_capitoli/Cap3/IMM/06_ML.png  used on input line 76.
 (pdftex.def)             Requested size: 102.42836pt x 57.61523pt.
-) [17 <./03_capitoli/Cap3/IMM/04_Manu.png>] (03_capitoli/capitolo4.tex
+) [17 <./03_capitoli/Cap3/IMM/04_Manu.png>] (03_capitoli/Cap4/capitolo4.tex
 Capitolo 4.
+<03_capitoli/Cap4/IMM/01_DockerLogo.png, id=111, 280.04625pt x 131.49126pt>
+File: 03_capitoli/Cap4/IMM/01_DockerLogo.png Graphic file (type png)
+<use 03_capitoli/Cap4/IMM/01_DockerLogo.png>
+Package pdftex.def Info: 03_capitoli/Cap4/IMM/01_DockerLogo.png  used on input line 38.
+(pdftex.def)             Requested size: 358.50317pt x 168.3363pt.
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
+Overfull \hbox (153.64645pt too wide) in paragraph at lines 38--39
+ [] 
+ []
 
- [18 <./03_capitoli/Cap3/IMM/05_ML.jpg> <./03_capitoli/Cap3/IMM/06_ML.png>] [19]) [20] (03_capitoli/capitolo5.tex
+
+Underfull \vbox (badness 1642) has occurred while \output is active []
+
+ [18 <./03_capitoli/Cap3/IMM/05_ML.jpg> <./03_capitoli/Cap3/IMM/06_ML.png>]
+<03_capitoli/Cap4/IMM/02_VMvsDock.jpg, id=116, 1927.2pt x 975.645pt>
+File: 03_capitoli/Cap4/IMM/02_VMvsDock.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap4/IMM/02_VMvsDock.jpg>
+Package pdftex.def Info: 03_capitoli/Cap4/IMM/02_VMvsDock.jpg  used on input line 55.
+(pdftex.def)             Requested size: 307.2929pt x 155.55556pt.
+ [19 <./03_capitoli/Cap4/IMM/02_VMvsDock.jpg>]) [20] (03_capitoli/capitolo5.tex
 Capitolo 5.
+
+Overfull \hbox (2.14236pt too wide) in paragraph at lines 2--2
+|[]\OT1/cmr/bx/n/24.88 ESP32-CAM Mo-du-le| 
+ []
+
 
 Underfull \hbox (badness 10000) in paragraph at lines 13--18
 
@@ -873,7 +894,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 30--31
 
  []
 
-
+[21]
 Underfull \hbox (badness 10000) in paragraph at lines 40--43
 
  []
@@ -888,7 +909,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 46--55
 
  []
 
-[21]
+
 Underfull \hbox (badness 10000) in paragraph at lines 56--57
 
  []
@@ -898,9 +919,19 @@ Underfull \hbox (badness 10000) in paragraph at lines 70--84
 
  []
 
+[22]
+Overfull \hbox (2.57765pt too wide) in paragraph at lines 85--86
+[]\OT1/cmr/m/n/10.95 IMMAGINE FUN-ZIO-NE CALL-BACK E GET-COM-MAND 
+ []
+
 
 Underfull \hbox (badness 10000) in paragraph at lines 85--86
 
+ []
+
+
+Overfull \hbox (0.69954pt too wide) in paragraph at lines 87--94
+\OT1/cmr/m/n/10.95 ri-chia-ma la pro-ce-du-ra at-tra-ver-so la fun-zio-ne \exe-cu-te-Co-mand",
  []
 
 
@@ -933,14 +964,14 @@ Underfull \hbox (badness 10000) in paragraph at lines 104--105
 
  []
 
-) [22] (03_capitoli/capitolo6.tex
+) [23] (03_capitoli/capitolo6.tex
 Capitolo 6.
 
 Underfull \hbox (badness 10000) in paragraph at lines 37--42
 
  []
 
-[23]
+[24]
 Underfull \hbox (badness 10000) in paragraph at lines 46--48
 
  []
@@ -960,7 +991,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 62--63
 
  []
 
-
+[25]
 Underfull \hbox (badness 10000) in paragraph at lines 74--76
 
  []
@@ -975,7 +1006,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 79--86
 
  []
 
-[24]
+
 Underfull \hbox (badness 10000) in paragraph at lines 87--89
 
  []
@@ -996,6 +1027,9 @@ Underfull \hbox (badness 10000) in paragraph at lines 99--100
  []
 
 
+Underfull \vbox (badness 2478) has occurred while \output is active []
+
+ [26]
 Underfull \hbox (badness 10000) in paragraph at lines 101--102
 
  []
@@ -1020,39 +1054,36 @@ Underfull \hbox (badness 10000) in paragraph at lines 116--106
 
  []
 
-[25] (04_conclusioni/conclusioni.tex
+[27] (04_conclusioni/conclusioni.tex
 Capitolo 7.
-) [26]
+) [28]
 No file Boninsegna_Luca_2223.bbl.
 (06_allegati/allegati.tex
 Appendice A.
-[27
+[29
 
 
 ]
 Appendice B.
-) [28
+) [30
 
 ] (Boninsegna_Luca_2223.aux)
 
 LaTeX Warning: There were undefined references.
 
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
  ) 
 Here is how much of TeX's memory you used:
- 5718 strings out of 476326
- 108863 string characters out of 5782966
- 1864660 words of memory out of 5000000
- 26014 multiletter control sequences out of 15000+600000
+ 5747 strings out of 476326
+ 109992 string characters out of 5782966
+ 1863660 words of memory out of 5000000
+ 26038 multiletter control sequences out of 15000+600000
  519700 words of font info for 56 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  72i,7n,76p,806b,539s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Luca Boninsegna\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1095.pk><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on Boninsegna_Luca_2223.pdf (30 pages, 4642990 bytes).
+Output written on Boninsegna_Luca_2223.pdf (32 pages, 4958360 bytes).
 PDF statistics:
- 184 PDF objects out of 1000 (max. 8388607)
+ 193 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 126 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 136 words of extra memory for PDF output out of 10000 (max. 10000000)
 

@@ -23,23 +23,23 @@
 \contentsline {section}{\numberline {3.2}Alcune applicazioni in ambito industriale}{17}{}%
 \contentsline {chapter}{\numberline {4}MAX MODELS}{18}{}%
 \contentsline {section}{\numberline {4.1}Docker}{18}{}%
-\contentsline {section}{\numberline {4.2}Alcuni loro vantaggi}{19}{}%
+\contentsline {section}{\numberline {4.2}Alcuni loro vantaggi}{18}{}%
 \contentsline {section}{\numberline {4.3}Strumenti e termini di Docker}{19}{}%
 \contentsline {chapter}{\numberline {5}ESP32-CAM Module}{21}{}%
-\contentsline {chapter}{\numberline {6}Node-Red}{23}{}%
-\contentsline {section}{\numberline {6.1}Invio del comando e ricezione dell'immagine}{23}{}%
-\contentsline {section}{\numberline {6.2}Elaborazione immagine}{24}{}%
-\contentsline {subsection}{\numberline {6.2.1}Subflow SICT}{24}{}%
-\contentsline {subsection}{\numberline {6.2.2}Subflow MAXModels}{24}{}%
-\contentsline {subsection}{\numberline {6.2.3}Subflow SCI}{25}{}%
-\contentsline {subsection}{\numberline {6.2.4}Subflow SBBT (Salva Bouding Box Text)}{25}{}%
-\contentsline {subsection}{\numberline {6.2.5}Subflow SBBI}{25}{}%
-\contentsline {section}{\numberline {6.3}Decodifica del QR-code}{25}{}%
-\contentsline {chapter}{\numberline {7}conclusioni}{26}{}%
-\contentsline {chapter}{Bibliografia}{27}{}%
-\contentsline {chapter}{\numberline {A}Titolo primo allegato}{27}{}%
-\contentsline {section}{\numberline {A.1}Titolo}{27}{}%
-\contentsline {subsection}{\numberline {A.1.1}Sottotitolo}{27}{}%
-\contentsline {chapter}{\numberline {B}Titolo secondo allegato}{28}{}%
-\contentsline {section}{\numberline {B.1}Titolo}{28}{}%
-\contentsline {subsection}{\numberline {B.1.1}Sottotitolo}{28}{}%
+\contentsline {chapter}{\numberline {6}Node-Red}{24}{}%
+\contentsline {section}{\numberline {6.1}Invio del comando e ricezione dell'immagine}{24}{}%
+\contentsline {section}{\numberline {6.2}Elaborazione immagine}{25}{}%
+\contentsline {subsection}{\numberline {6.2.1}Subflow SICT}{25}{}%
+\contentsline {subsection}{\numberline {6.2.2}Subflow MAXModels}{26}{}%
+\contentsline {subsection}{\numberline {6.2.3}Subflow SCI}{26}{}%
+\contentsline {subsection}{\numberline {6.2.4}Subflow SBBT (Salva Bouding Box Text)}{27}{}%
+\contentsline {subsection}{\numberline {6.2.5}Subflow SBBI}{27}{}%
+\contentsline {section}{\numberline {6.3}Decodifica del QR-code}{27}{}%
+\contentsline {chapter}{\numberline {7}conclusioni}{28}{}%
+\contentsline {chapter}{Bibliografia}{29}{}%
+\contentsline {chapter}{\numberline {A}Titolo primo allegato}{29}{}%
+\contentsline {section}{\numberline {A.1}Titolo}{29}{}%
+\contentsline {subsection}{\numberline {A.1.1}Sottotitolo}{29}{}%
+\contentsline {chapter}{\numberline {B}Titolo secondo allegato}{30}{}%
+\contentsline {section}{\numberline {B.1}Titolo}{30}{}%
+\contentsline {subsection}{\numberline {B.1.1}Sottotitolo}{30}{}%

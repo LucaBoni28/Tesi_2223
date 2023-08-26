@@ -3,18 +3,19 @@
 IBM Developer è una comunità globale di programmatori, sviluppatori e mette a disposizione numerose risorse digitali per tutti coloro che vogliono imparare o condividere la propria
 esperienza. Il sito web IBM Developer ospita un'ampia gamma di risorse, strumenti e conversazioni con esperti in materia che aiutano gli sviluppatori a costruire e rafforzare le
 competenze nell'ambito del open source, dell'intelligenza artificiale e in molti altri campi.
+
 Tra le varie risorse disponibili è presente il Machine Asset eXchange (MAX) un catalogo di modelli di deep learning gratuiti e all'avanguardia per domini applicativi comuni, come
 l'elaborazione di testi, immagini, audio e video. I modelli su MAX sono stati studiati, pre-addestrati, impacchettati e pubblicati come immagini di container Docker e sono pronti
 per essere distribuiti in ambienti locali o cloud utilizzando Kubernetes. L'immagine Docker contiene il codice eseguibile con le istruzioni necessarie per poter creare
 un'applicazione in grado di eseguire i modelli di machine learning utili al progetto. In realtà attraverso Docker è possibile creare un qualsiasi tipo di applicazione, a partire da
 un semplice programma fino ad arrivare anche ad veri e propri sistemi operativi, quali Ubuntu, Windows ecc… Per non dilungarsi troppo nella spiegazione e nel funzionamento di Docker
 si procede con la descrizione dei modelli utilizzati nel progetto finale, rimandando ad un breve approfondimento su Docker nella sezione successiva.
-Concentrandosi sul obiettivo del intero sistema, cioè quello di creare un database di immagini alle quali attribuire una didascalia e riconoscere ciò che è presente in essa, è
+Quindi, concentrandosi sul obiettivo del intero sistema, cioè quello di creare un database di immagini alle quali attribuire una didascalia e riconoscere ciò che è presente in essa, è
 importante descrivere i modelli scelti per raggiungere il risultati richiesti. Il primo modello che si vuole approfondire è relativo all'operazione più semplice, cioè alla
 generazione di una breve frase descrittiva dell'ambiente catturato dall'immagine. In particolare il modello è in grado di generare la frase attraverso una rete neurale convoluzionale,
-attingendo da un vocabolario fisso salvato in un dataset. Il secondo modello utilizzato svolge unoperazione più complessa, infatti è in grado di riconoscere gli oggetti e le persone
+attingendo da un vocabolario fisso salvato in un dataset. Il secondo modello utilizzato svolge un'operazione più complessa, infatti è in grado di riconoscere gli oggetti e le persone
 nella foto e crea una cornice (bouding box) per metterli in evidenza.
-Quindi riassumendo tutti i passaggi, il sistema cattura un'immagine, la trasmette ai due modelli sopra descritti e infine salva l'immagine originale, quella con la bouding box e un
+Riassumendo tutti i passaggi, il sistema cattura un'immagine, la trasmette ai due modelli sopra descritti e infine salva l'immagine originale, quella con la bouding box e un
 file di testo in cui è salvata la didascalia.
 
 \section{Docker}
@@ -26,16 +27,34 @@ che combinano il codice sorgente delle applicazioni con le librerie e le dipende
 Docker è essenzialmente un toolkit che permette di creare, implementare, eseguire, aggiornare e arrestare i container utilizzando dei semplici comandi e un'automazione che consente
 di risparmiare lavoro tramite un'unica API (Application Programming Interface).
 
+%\begin{figure}[ht]
+ %   \centering
+  %  \includegraphics[width=0.3\textwidth]{03_capitoli/Cap4/IMM/01_DockerLogo}
+   % \caption{Logo di Docker}\label{LogoDocker}
+%\end{figure}
+
+\begin{wrapfigure}{R}{0.4\textwidth}
+    \begin{center}
+        \includegraphics[width=0.7\textwidth]{03_capitoli/Cap4/IMM/01_DockerLogo}
+    \end{center}
+\end{wrapfigure}
+
 \section{Alcuni loro vantaggi}
 I container sono resi possibili dalle funzionalità di virtualizzazione e isolamento dei processi integrate nel kernel Linux. Queste funzionalità consentono a più componenti
 applicativi di condividere le risorse di una singola istanza del sistema operativo host, praticamente nello stesso modo in cui un hypervisor (virtual machine monitor) abilita più
 virtual machine (VM) a condividere CPU, memoria e altre risorse di un singolo server hardware. Di conseguenza, la tecnologia di container offre tutte le funzionalità e i vantaggi
-delle VM, compresi l'isolamento delle applicazioni, una scalabilità efficiente, ma sono presenti altri importanti vantaggi aggiuntivi che le VM non offrono. Il primo si tratta diù
+delle VM, quali ad esempio, l'isolamento delle applicazioni e una scalabilità efficiente, ma sono presenti altri importanti vantaggi aggiuntivi che le VM non offrono. Il primo si tratta di
 un peso più leggero in termini di spazio di memoria: a differenza delle VM, i container non portano il payload di un intero hypervisor o di un'intera istanza del sistema operativo;
 includono solo i processi e le dipendenze del sistema operativo necessarie per eseguire il codice. Le dimensioni dei container sono misurate in megabyte (piuttosto che in gigabyte
 per alcune VM), utilizzano meglio la capacità hardware e hanno dei tempi di avvio più rapidi. Il secondo vantaggio riguarda la maggior efficienza delle risorse: con i container
 infatti si può eseguire diverse volte tutte le copie di un'applicazione sullo stesso hardware. Infine l'ultimo è relativo all'aumento della produttività degli sviluppatori: rispetto
 alle VM, è possibile implementare, eseguire il provisioning e riavviare i container in modo più veloce e facile.
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.6\textwidth]{03_capitoli/Cap4/IMM/02_VMvsDock}
+    \caption{Logo di Docker}\label{VMvsDocker}
+\end{figure}
 
 \section{Strumenti e termini di Docker}
 In questa sezione si vanno a descrivere i principali strumenti e termini che sono stati necessari al fine di capire il funzionamento e lutilizzo di Docker.
