@@ -38,15 +38,25 @@ In questa parte di diagramma il software si occupa di inviare, tramite MQTT il c
 foto. Siccome l'obiettivo è di creare un database che si aggiorni automaticamente, il comando per la cattura della foto è stato impostato in modo tale da essere inviato circa ogni
 7 secondi. Nella figura xxxx si possono osservare le impostazioni per la connessione MQTT: alla voce server è stato inserito il broker di gestione dell'università mentre nella
 casella Topic si è inserito il canale di comunicazione di invio o di ricezione.
-Ogni volta che il sistema riceve una nuova foto, quest'ultima viene visualizzata a schermo tramite il nodo “image preview”. \\
+Ogni volta che il sistema riceve una nuova foto, quest'ultima viene visualizzata a schermo tramite il nodo “image preview”.
 
-2 IMMAGINI
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap6/IMM/01_InvioComando_RicezioneFoto}
+    \qquad\qquad
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap6/IMM/1.1_ImpoNodoCatturaFoto}
+    \caption{didascalia}\label{}
+\end{figure}
 
 \section{Elaborazione immagine}
 Questa parte è di fatto il cuore del diagramma e per questo motivo la parte più complessa dell'intero sistema di gestione, infatti si occupa di salvare l'immagine, creare la
-didascalia, generare e poi salvare l'immagine con la bouding box. \\
+didascalia, generare e poi salvare l'immagine con la bouding box.
 
-IMMAGINE \\
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap6/IMM/02_SalvaModelli}
+    \caption{didascalia}\label{}
+\end{figure}
 
 Per svolgere tutti questi tasks si è sfruttata la possibilità di creare dei subflow, ovvero delle sotto-funzioni che vengono e possono essere richiamate ogni qualvolta fosse
 necessario svolgere quella serie di azioni per cui sono state programmate. L'esigenza di mantenere un diagramma ordinato, quindi più leggibile ha reso ancor più importante l'utilizzo
@@ -57,9 +67,13 @@ Il primo nodo, denominato “write”, si occupa di salvare l'immagine ricevuta 
 immagine con il proprio timestamp e collocarla all'interno della cartella avente come nome la data del giorno. Queste operazioni sono svolte dall'insieme di nodi raggruppati
 all'interno del primo subflow, SICT (“SalvaImmagineConTimestamp”) di cui si riporta lo schema.
 Una qualsiasi funzione definita in un generico linguaggio di programmazione è caratterizzata da ingressi ed uscite, questa stessa proprietà è di fatto valida anche per il
-subflow SICT, che ha come ingresso il timestamp e come uscite il nome e il percorso dell'immagine. \\
+subflow SICT, che ha come ingresso il timestamp e come uscite il nome e il percorso dell'immagine.
 
-IMMAGINE \\
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap6/IMM/03_SICT}
+    \caption{didascalia}\label{}
+\end{figure}
 
 Entrando più nel dettaglio, il nodo “Data” genera il timestamp nel formato “DDMMYYYY” ed attraverso il messaggio “msg.NomeCartella” lo passa al nodo “NuovaCartella” che si occupa
 di generare la cartella in un percorso predefinito del host. Nel caso in cui la cartella fosse stata precedentemente creata il sistema è in grado di riconoscere che l'operazione è
@@ -72,9 +86,14 @@ In conclusione quindi il risultato di questa serie di operazioni permette di ave
 
 \subsection{Subflow MAXModels}
 Il successivo subflow che si incontra seguendo il diagramma è quello chiamato “MAXModels”. È costituito dall'insieme di nodi che elaborano l'immagine attraverso l'utilizzo dei
-modelli di machine learning che sono stati descritti nelle sezioni precedenti. \\
+modelli di machine learning che sono stati descritti nelle sezioni precedenti.
 
-IMMAGINE \\
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap6/IMM/04_MAXModels}
+    \caption{didascalia}\label{}
+\end{figure}
+
 
 Il diagramma risulta molto semplice grazie alla forte integrazione tra Node-red e MAX, infatti è stata sufficiente l'installazione della libreria “node-red-contrib-model-asset-exchange”
 per rendere accessibili i modelli richiesti attraverso un unico e semplice nodo.
@@ -91,26 +110,45 @@ IMMAGINE IN CUI SI VEDE L'INDIRIZZO IP IDENTIFICATIVO DI CIASCUN MODELLO \\
 Questo subflow raggruppa l'insieme di nodi che permettono di salvare il file in cui è presente la didascalia generata, con il nome appropriato e nella sottocartella corretta.
 La criticità riscontrata, quindi il motivo per cui si è creato questo subflow è la necessità di cambiare ad ogni nuova immagine il nome e il percorso file da attribuire. Infatti,
 come accade anche per l'immagine, il file viene salvato in un primo momento nella cartella principale con il nome generico “caption.txt” e solo successivamente attraverso questo
-subflow viene spostato e rinominato. \\
+subflow viene spostato e rinominato.
 
-IMMAGINE \\
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap6/IMM/03_SICT}
+    \caption{didascalia}\label{}
+\end{figure}
+
 
 \subsection{Subflow SBBT (Salva Bouding Box Text)}    
-Questo subflow è una copia di quello precedente, infatti anch'esso si occupa di spostare e rinominare un file che però questa volta contiene il buffer rappresentativo della bouding box. \\
+Questo subflow è una copia di quello precedente, infatti anch'esso si occupa di spostare e rinominare un file che però questa volta contiene il buffer rappresentativo della bouding box.
 
-IMMAGINE \\
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap6/IMM/06_SBBT}
+    \caption{didascalia}\label{}
+\end{figure}
+
 
 \subsection{Subflow SBBI}
 Anche il seguente subflow è uguale ai precedenti con la differenza che le operazioni vengono svolte sull'immagine con la bouding box, quindi l'immagine creata viene inizialmente
-salvata nella cartella principale con un nome generico e solo successivamente con l'esecuzione di questo subflow viene rinominata e spostata all'interno della sottocartella corretta. \\
+salvata nella cartella principale con un nome generico e solo successivamente con l'esecuzione di questo subflow viene rinominata e spostata all'interno della sottocartella corretta.
  
-IMMAGINE \\
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap6/IMM/07_SBBI}
+    \caption{didascalia}\label{}
+\end{figure}
 
 \section{Decodifica del QR-code}
 Il terzo ed ultimo blocco funzionale è relativo alla parte di diagramma che permette di decodificare un QR-code. Nello specifico, il diagramma stampa, nella finestra di debug l'elenco
 delle immagini salvate nella sottocartella del giorno precedente, solo nel caso in cui il QR-code decodificato rappresenti la Student eCard di uno studente dell'università di Trento.
 Questa porzione di codice è una funzione aggiuntiva che è stata inserita nel progetto per poter dare più spazio allo studente nel ipotizzare un'eventuale applicazione più complessa
 che non si limita alla semplice elaborazione di immagini. Nella sezione successiva si approfondirà questa tematica, aggiungendo altre possibili funzionalità ed ipotizzando un
-utilizzo più elaborato del programma per la gestione di un problema reale. \\
+utilizzo più elaborato del programma per la gestione di un problema reale.
 
-IMMAGINE \\
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap6/IMM/08_LetturaQR}
+    \caption{didascalia}\label{}
+\end{figure}
+

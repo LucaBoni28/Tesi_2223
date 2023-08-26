@@ -25,9 +25,13 @@ il funzionamento generale del programma, la configurazione della rete Wi-Fi e de
 Nello specifico la libreria “WiFi.h” mette a disposizione i comandi per la gestione della connessione
 Wi-Fi alla quale la CAM si deve connettere, la libreria “PubSubClient.h” offre la possibilità di utilizzare
 l'insieme di comandi per la configurazione e il controllo del protocollo MQTT, infine la libreria “Base.h”
-permette la gestione dell'immagine, partendo dalla codifica fino alla trasmissione e ricezione.\\
+permette la gestione dell'immagine, partendo dalla codifica fino alla trasmissione e ricezione.
 
-IMMAGINE INIZIALE PROGRAMMA\\
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap5/IMM/01_Config}
+    \caption{Comandi preliminari di configurazione}\label{fig: preliminari}
+\end{figure}
 
 La configurazione MQTT risulta, come si può vedere dalla figura sopra riportata, leggermente più complessa,
 data la necessità di definire oltre al broker di gestione, i canali di comunicazione. Infatti, se per la
@@ -39,9 +43,15 @@ identificati dal broker e non rendere accessibili a tutti le informazioni trasme
 
 Proseguendo con il codice si può osservare la parte relativa alla configurazione vera e propria della
 telecamera, partendo dalla definizione dei pin, passando per l'impostazione del frame-size fino ad arrivare
-al settaggio dei parametri quali luminosità e saturazione.\\
+al settaggio dei parametri quali luminosità e saturazione.
 
-IMMAGINE CONFIGURAZIONE DELLA TELECAMERA\\
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.35\textwidth]{03_capitoli/Cap5/IMM/03_PrimaInitCamera}
+    \qquad\qquad
+    \includegraphics[width=0.55\textwidth]{03_capitoli/Cap5/IMM/04_SecInitCamera}
+    \caption{Funzione per la configurazione della telecamera}\label{fig: configTele}
+\end{figure}
   
 Per terminare la descrizione della fase di configurazione è doveroso aggiungere una piccola spiegazione
 sulla struttura delle funzioni che si occupano delle comunicazioni.
@@ -51,9 +61,15 @@ che la connessione vada a buon fine, all'interno del codice è stato inserito il
 ha come condizione di controllo proprio lo stato del Wifi, quindi grazie a questa particolarità si ha la
 certezza che la telecamera riesca a connettersi alla rete preimpostata.
 Per avere un più chiaro feedback durante la fase di connessione viene stampato a video il nome del WiFi
-al quale la telecamera sta provando a connettersi e una volta connessa restituisce l'indirizzo IP.\\
+al quale la telecamera sta provando a connettersi e una volta connessa restituisce l'indirizzo IP.
 
-IMMAGINE FUNZIONE PER LA CONNESSIONE WIFI E MQTT\\
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap5/IMM/05_InitWiFi}
+    \qquad\qquad
+    \includegraphics[width=0.5\textwidth]{03_capitoli/Cap5/IMM/06_MQTTconnect}
+    \caption{Funzione per la configurazione delle connessioni Wifi e MQTT}\label{fig: configConnect}
+\end{figure}
 
 L'altra importante funzione che gestisce le comunicazioni è quella relativa al protocollo MQTT. Anche in questo
 caso il programma si blocca all'interno di un while fintanto che non è in grado di connettersi al broker
@@ -80,9 +96,15 @@ carattere per carattere la stringa che rappresenta il comando, quindi la funzion
 eseguita un numero di volte pari alla lunghezza della stringa del comando.
 Al fine del funzionamento principale del sistema, la possibilità di inviare diversi comandi non è essenziale,
 ma è stato scelta questa opzione per eventuali modifiche in futuro. Per il momento sono state implementate,
-oltre al comando di cattura, altre procedure come il riavvio della telecamera, il reset della connessione Wifi.\\
+oltre al comando di cattura, altre procedure come il riavvio della telecamera, il reset della connessione Wifi.
 
-IMMAGINE FUNZIONE CALLBACK E GETCOMMAND\\
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/07_callback}
+    \qquad\qquad
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/08_getCommand}
+    \caption{Codice delle funzioni Callback e GetCommand}\label{fig: FunzCallGet}
+\end{figure}
 
 Una volta riconosciuto il comando, la funzione “callback” richiama la procedura attraverso la funzione
 “executeComand”, che si occupa dell'esecuzione effettiva. La funzione seguente esegue una specifica porzione
@@ -90,18 +112,29 @@ di codice, usando il contenuto della variabile “cmd” come selettore. Per ese
 inviato sia quello relativo al reset della telecamera, il software eseguirà la sola parte di codice presente
 all'interno del “if” che soddisfa tale contenuto. Nel caso in cui la richiesta sia quella di cattura foto,
 allora la funzione “executeComand” andrà a richiamare la funzione “SendImage” che si occupa dell'invio
-effettivo della foto catturata.\\
+effettivo della foto catturata.
 
-IMMAGINE EXECUTE COMAND\\
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/09_PrimaexecuteCommand}
+    \caption{Codice della funzione ExecuteCommand}\label{fig: FunzExe}
+\end{figure}
  
-Funzione che si occupa di inviare l'immagine al broker.\\
+Funzione che si occupa di inviare l'immagine al broker.
 
-IMMAGINE SEND IMAGE\\
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/12_PrimaSendImage}
+    \qquad\qquad
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/13_SecSendImage}
+    \caption{Codice della funzione SendImage}\label{fig: FunzSend}
+\end{figure}
 
 La funzione principale del programma si preoccupa di far in modo che il codice lavori ciclicamente e
-quindi le operazioni possono essere continuamente eseguite.\\
+quindi le operazioni possono essere continuamente eseguite.
 
-IMMAGINE FUNZIONE VOID LOOP\\
-
- 
-
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/16_Loop}
+    \caption{Codice della loop}\label{fig: FunzLoop}
+\end{figure}

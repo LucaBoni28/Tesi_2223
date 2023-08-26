@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  26 AUG 2023 18:35
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  26 AUG 2023 19:40
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -582,7 +582,26 @@ Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
 File: l3backend-pdftex.def 2023-03-30 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count272
 \l__pdf_internal_box=\box56
-) (Boninsegna_Luca_2223.aux)
+) (Boninsegna_Luca_2223.aux
+
+LaTeX Warning: Label `' multiply defined.
+
+
+LaTeX Warning: Label `' multiply defined.
+
+
+LaTeX Warning: Label `' multiply defined.
+
+
+LaTeX Warning: Label `' multiply defined.
+
+
+LaTeX Warning: Label `' multiply defined.
+
+
+LaTeX Warning: Label `' multiply defined.
+
+)
 \openout1 = `Boninsegna_Luca_2223.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 29.
@@ -851,29 +870,19 @@ Capitolo 4.
 <03_capitoli/Cap4/IMM/01_DockerLogo.png, id=111, 280.04625pt x 131.49126pt>
 File: 03_capitoli/Cap4/IMM/01_DockerLogo.png Graphic file (type png)
 <use 03_capitoli/Cap4/IMM/01_DockerLogo.png>
-Package pdftex.def Info: 03_capitoli/Cap4/IMM/01_DockerLogo.png  used on input line 38.
-(pdftex.def)             Requested size: 358.50317pt x 168.3363pt.
+Package pdftex.def Info: 03_capitoli/Cap4/IMM/01_DockerLogo.png  used on input line 32.
+(pdftex.def)             Requested size: 153.64644pt x 72.14584pt.
 
-Overfull \hbox (153.64645pt too wide) in paragraph at lines 38--39
- [] 
- []
-
-
-Underfull \vbox (badness 1642) has occurred while \output is active []
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [18 <./03_capitoli/Cap3/IMM/05_ML.jpg> <./03_capitoli/Cap3/IMM/06_ML.png>]
 <03_capitoli/Cap4/IMM/02_VMvsDock.jpg, id=116, 1927.2pt x 975.645pt>
 File: 03_capitoli/Cap4/IMM/02_VMvsDock.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap4/IMM/02_VMvsDock.jpg>
-Package pdftex.def Info: 03_capitoli/Cap4/IMM/02_VMvsDock.jpg  used on input line 55.
+Package pdftex.def Info: 03_capitoli/Cap4/IMM/02_VMvsDock.jpg  used on input line 49.
 (pdftex.def)             Requested size: 307.2929pt x 155.55556pt.
- [19 <./03_capitoli/Cap4/IMM/02_VMvsDock.jpg>]) [20] (03_capitoli/capitolo5.tex
+ [19 <./03_capitoli/Cap4/IMM/01_DockerLogo.png> <./03_capitoli/Cap4/IMM/02_VMvsDock.jpg>]) [20] (03_capitoli/Cap5/capitolo5.tex
 Capitolo 5.
-
-Overfull \hbox (2.14236pt too wide) in paragraph at lines 2--2
-|[]\OT1/cmr/bx/n/24.88 ESP32-CAM Mo-du-le| 
- []
-
 
 Underfull \hbox (badness 10000) in paragraph at lines 13--18
 
@@ -884,206 +893,159 @@ Underfull \hbox (badness 10000) in paragraph at lines 19--20
 
  []
 
+<03_capitoli/Cap5/IMM/01_Config.jpg, id=124, 314.67563pt x 298.86656pt>
+File: 03_capitoli/Cap5/IMM/01_Config.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap5/IMM/01_Config.jpg>
+Package pdftex.def Info: 03_capitoli/Cap5/IMM/01_Config.jpg  used on input line 32.
+(pdftex.def)             Requested size: 204.85672pt x 194.56648pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 21--29
+Underfull \vbox (badness 1168) has occurred while \output is active []
 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 30--31
-
- []
-
-[21]
-Underfull \hbox (badness 10000) in paragraph at lines 40--43
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 44--45
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 46--55
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 56--57
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 70--84
-
- []
-
-[22]
-Overfull \hbox (2.57765pt too wide) in paragraph at lines 85--86
-[]\OT1/cmr/m/n/10.95 IMMAGINE FUN-ZIO-NE CALL-BACK E GET-COM-MAND 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 85--86
-
- []
-
-
-Overfull \hbox (0.69954pt too wide) in paragraph at lines 87--94
-\OT1/cmr/m/n/10.95 ri-chia-ma la pro-ce-du-ra at-tra-ver-so la fun-zio-ne \exe-cu-te-Co-mand",
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 87--94
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 95--96
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 97--98
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 99--100
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 101--103
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 104--105
-
- []
-
-) [23] (03_capitoli/capitolo6.tex
+ [21 <./03_capitoli/Cap5/IMM/01_Config.jpg>]
+<03_capitoli/Cap5/IMM/03_PrimaInitCamera.jpg, id=128, 245.41687pt x 339.51843pt>
+File: 03_capitoli/Cap5/IMM/03_PrimaInitCamera.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap5/IMM/03_PrimaInitCamera.jpg>
+Package pdftex.def Info: 03_capitoli/Cap5/IMM/03_PrimaInitCamera.jpg  used on input line 50.
+(pdftex.def)             Requested size: 179.2555pt x 247.99663pt.
+<03_capitoli/Cap5/IMM/04_SecInitCamera.jpg, id=129, 605.26125pt x 500.62032pt>
+File: 03_capitoli/Cap5/IMM/04_SecInitCamera.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap5/IMM/04_SecInitCamera.jpg>
+Package pdftex.def Info: 03_capitoli/Cap5/IMM/04_SecInitCamera.jpg  used on input line 52.
+(pdftex.def)             Requested size: 281.68385pt x 232.98465pt.
+<03_capitoli/Cap5/IMM/05_InitWiFi.jpg, id=130, 280.04625pt x 246.9225pt>
+File: 03_capitoli/Cap5/IMM/05_InitWiFi.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap5/IMM/05_InitWiFi.jpg>
+Package pdftex.def Info: 03_capitoli/Cap5/IMM/05_InitWiFi.jpg  used on input line 68.
+(pdftex.def)             Requested size: 204.85672pt x 180.63245pt.
+<03_capitoli/Cap5/IMM/06_MQTTconnect.jpg, id=131, 409.53pt x 349.305pt>
+File: 03_capitoli/Cap5/IMM/06_MQTTconnect.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap5/IMM/06_MQTTconnect.jpg>
+Package pdftex.def Info: 03_capitoli/Cap5/IMM/06_MQTTconnect.jpg  used on input line 70.
+(pdftex.def)             Requested size: 256.07481pt x 218.427pt.
+ [22 <./03_capitoli/Cap5/IMM/03_PrimaInitCamera.jpg> <./03_capitoli/Cap5/IMM/04_SecInitCamera.jpg> <./03_capitoli/Cap5/IMM/05_InitWiFi.jpg> <./03_capitoli/Cap5/IMM/06_MQTTconnect.jpg>]
+<03_capitoli/Cap5/IMM/07_callback.jpg, id=135, 378.66469pt x 282.30469pt>
+File: 03_capitoli/Cap5/IMM/07_callback.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap5/IMM/07_callback.jpg>
+Package pdftex.def Info: 03_capitoli/Cap5/IMM/07_callback.jpg  used on input line 103.
+(pdftex.def)             Requested size: 230.46576pt x 171.81792pt.
+<03_capitoli/Cap5/IMM/08_getCommand.jpg, id=136, 478.03593pt x 303.38344pt>
+File: 03_capitoli/Cap5/IMM/08_getCommand.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap5/IMM/08_getCommand.jpg>
+Package pdftex.def Info: 03_capitoli/Cap5/IMM/08_getCommand.jpg  used on input line 105.
+(pdftex.def)             Requested size: 230.46576pt x 146.26123pt.
+<03_capitoli/Cap5/IMM/09_PrimaexecuteCommand.jpg, id=137, 355.3275pt x 588.69937pt>
+File: 03_capitoli/Cap5/IMM/09_PrimaexecuteCommand.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap5/IMM/09_PrimaexecuteCommand.jpg>
+Package pdftex.def Info: 03_capitoli/Cap5/IMM/09_PrimaexecuteCommand.jpg  used on input line 119.
+(pdftex.def)             Requested size: 230.46576pt x 381.8416pt.
+<03_capitoli/Cap5/IMM/12_PrimaSendImage.jpg, id=138, 288.3272pt x 250.68657pt>
+File: 03_capitoli/Cap5/IMM/12_PrimaSendImage.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap5/IMM/12_PrimaSendImage.jpg>
+Package pdftex.def Info: 03_capitoli/Cap5/IMM/12_PrimaSendImage.jpg  used on input line 127.
+(pdftex.def)             Requested size: 230.46576pt x 200.38503pt.
+<03_capitoli/Cap5/IMM/13_SecSendImage.jpg, id=139, 480.29437pt x 425.33907pt>
+File: 03_capitoli/Cap5/IMM/13_SecSendImage.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap5/IMM/13_SecSendImage.jpg>
+Package pdftex.def Info: 03_capitoli/Cap5/IMM/13_SecSendImage.jpg  used on input line 129.
+(pdftex.def)             Requested size: 230.46576pt x 204.09552pt.
+<03_capitoli/Cap5/IMM/16_Loop.jpg, id=140, 228.855pt x 177.66376pt>
+File: 03_capitoli/Cap5/IMM/16_Loop.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap5/IMM/16_Loop.jpg>
+Package pdftex.def Info: 03_capitoli/Cap5/IMM/16_Loop.jpg  used on input line 138.
+(pdftex.def)             Requested size: 230.46576pt x 178.92117pt.
+) [23 <./03_capitoli/Cap5/IMM/07_callback.jpg> <./03_capitoli/Cap5/IMM/08_getCommand.jpg>] [24 <./03_capitoli/Cap5/IMM/09_PrimaexecuteCommand.jpg> <./03_capitoli/Cap5/IMM/12_PrimaSendImage.jpg> <./03_capitoli/Cap5/IMM/13_SecSendImage.jpg>] (03_capitoli/Cap6/capitolo6.tex
 Capitolo 6.
+[25 <./03_capitoli/Cap5/IMM/16_Loop.jpg>]
+<03_capitoli/Cap6/IMM/01_InvioComando_RicezioneFoto.jpg, id=151, 287.27325pt x 187.902pt>
+File: 03_capitoli/Cap6/IMM/01_InvioComando_RicezioneFoto.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap6/IMM/01_InvioComando_RicezioneFoto.jpg>
+Package pdftex.def Info: 03_capitoli/Cap6/IMM/01_InvioComando_RicezioneFoto.jpg  used on input line 45.
+(pdftex.def)             Requested size: 230.46576pt x 150.74614pt.
+<03_capitoli/Cap6/IMM/1.1_ImpoNodoCatturaFoto.jpg, id=152, 381.22424pt x 301.125pt>
+File: 03_capitoli/Cap6/IMM/1.1_ImpoNodoCatturaFoto.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap6/IMM/1.1_ImpoNodoCatturaFoto.jpg>
+Package pdftex.def Info: 03_capitoli/Cap6/IMM/1.1_ImpoNodoCatturaFoto.jpg  used on input line 47.
+(pdftex.def)             Requested size: 230.46576pt x 182.04103pt.
+<03_capitoli/Cap6/IMM/02_SalvaModelli.jpg, id=153, 915.42pt x 160.80075pt>
+File: 03_capitoli/Cap6/IMM/02_SalvaModelli.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap6/IMM/02_SalvaModelli.jpg>
+Package pdftex.def Info: 03_capitoli/Cap6/IMM/02_SalvaModelli.jpg  used on input line 57.
+(pdftex.def)             Requested size: 409.72125pt x 71.96953pt.
+ [26 <./03_capitoli/Cap6/IMM/01_InvioComando_RicezioneFoto.jpg> <./03_capitoli/Cap6/IMM/1.1_ImpoNodoCatturaFoto.jpg> <./03_capitoli/Cap6/IMM/02_SalvaModelli.jpg>]
+<03_capitoli/Cap6/IMM/03_SICT.jpg, id=157, 823.27576pt x 248.127pt>
+File: 03_capitoli/Cap6/IMM/03_SICT.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap6/IMM/03_SICT.jpg>
+Package pdftex.def Info: 03_capitoli/Cap6/IMM/03_SICT.jpg  used on input line 74.
+(pdftex.def)             Requested size: 409.72125pt x 123.48769pt.
+<03_capitoli/Cap6/IMM/04_MAXModels.jpg, id=158, 934.692pt x 147.55125pt>
+File: 03_capitoli/Cap6/IMM/04_MAXModels.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap6/IMM/04_MAXModels.jpg>
+Package pdftex.def Info: 03_capitoli/Cap6/IMM/04_MAXModels.jpg  used on input line 93.
+(pdftex.def)             Requested size: 409.72125pt x 64.67732pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 37--42
-
- []
-
-[24]
-Underfull \hbox (badness 10000) in paragraph at lines 46--48
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 49--50
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 56--61
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 62--63
-
- []
-
-[25]
-Underfull \hbox (badness 10000) in paragraph at lines 74--76
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 77--78
+Underfull \hbox (badness 10000) in paragraph at lines 98--105
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 79--86
+Underfull \hbox (badness 10000) in paragraph at lines 106--108
 
  []
 
-
-Underfull \hbox (badness 10000) in paragraph at lines 87--89
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 91--95
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 96--97
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 99--100
-
- []
-
-
-Underfull \vbox (badness 2478) has occurred while \output is active []
-
- [26]
-Underfull \hbox (badness 10000) in paragraph at lines 101--102
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 104--106
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 107--108
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 110--115
-
- []
-
-)
-Underfull \hbox (badness 10000) in paragraph at lines 116--106
-
- []
-
-[27] (04_conclusioni/conclusioni.tex
+[27 <./03_capitoli/Cap6/IMM/03_SICT.jpg> <./03_capitoli/Cap6/IMM/04_MAXModels.jpg>]
+File: 03_capitoli/Cap6/IMM/03_SICT.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap6/IMM/03_SICT.jpg>
+Package pdftex.def Info: 03_capitoli/Cap6/IMM/03_SICT.jpg  used on input line 117.
+(pdftex.def)             Requested size: 409.72125pt x 123.48769pt.
+<03_capitoli/Cap6/IMM/06_SBBT.jpg, id=162, 627.5445pt x 185.493pt>
+File: 03_capitoli/Cap6/IMM/06_SBBT.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap6/IMM/06_SBBT.jpg>
+Package pdftex.def Info: 03_capitoli/Cap6/IMM/06_SBBT.jpg  used on input line 127.
+(pdftex.def)             Requested size: 409.72125pt x 121.10962pt.
+<03_capitoli/Cap6/IMM/07_SBBI.jpg, id=163, 684.75826pt x 211.992pt>
+File: 03_capitoli/Cap6/IMM/07_SBBI.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap6/IMM/07_SBBI.jpg>
+Package pdftex.def Info: 03_capitoli/Cap6/IMM/07_SBBI.jpg  used on input line 138.
+(pdftex.def)             Requested size: 409.72125pt x 126.84358pt.
+ [28 <./03_capitoli/Cap6/IMM/06_SBBT.jpg> <./03_capitoli/Cap6/IMM/07_SBBI.jpg>]
+<03_capitoli/Cap6/IMM/08_LetturaQR.jpg, id=167, 462.528pt x 202.95825pt>
+File: 03_capitoli/Cap6/IMM/08_LetturaQR.jpg Graphic file (type jpg)
+<use 03_capitoli/Cap6/IMM/08_LetturaQR.jpg>
+Package pdftex.def Info: 03_capitoli/Cap6/IMM/08_LetturaQR.jpg  used on input line 151.
+(pdftex.def)             Requested size: 409.72125pt x 179.7961pt.
+) [29 <./03_capitoli/Cap6/IMM/08_LetturaQR.jpg>] (04_conclusioni/conclusioni.tex
 Capitolo 7.
-) [28]
+) [30]
 No file Boninsegna_Luca_2223.bbl.
 (06_allegati/allegati.tex
 Appendice A.
-[29
+[31
 
 
 ]
 Appendice B.
-) [30
+) [32
 
 ] (Boninsegna_Luca_2223.aux)
 
 LaTeX Warning: There were undefined references.
 
+
+LaTeX Warning: There were multiply-defined labels.
+
  ) 
 Here is how much of TeX's memory you used:
- 5747 strings out of 476326
- 109992 string characters out of 5782966
+ 6008 strings out of 476326
+ 120667 string characters out of 5782966
  1863660 words of memory out of 5000000
- 26038 multiletter control sequences out of 15000+600000
+ 26274 multiletter control sequences out of 15000+600000
  519700 words of font info for 56 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 72i,7n,76p,806b,539s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 72i,7n,76p,806b,559s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Luca Boninsegna\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1095.pk><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on Boninsegna_Luca_2223.pdf (32 pages, 4958360 bytes).
+Output written on Boninsegna_Luca_2223.pdf (34 pages, 6042392 bytes).
 PDF statistics:
- 193 PDF objects out of 1000 (max. 8388607)
+ 219 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 136 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 231 words of extra memory for PDF output out of 10000 (max. 10000000)
 
