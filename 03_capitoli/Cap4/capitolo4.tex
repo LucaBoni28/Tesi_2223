@@ -27,17 +27,11 @@ che combinano il codice sorgente delle applicazioni con le librerie e le dipende
 Docker è essenzialmente un toolkit che permette di creare, implementare, eseguire, aggiornare e arrestare i container utilizzando dei semplici comandi e un'automazione che consente
 di risparmiare lavoro tramite un'unica API (Application Programming Interface).
 
-%\begin{figure}[ht]
- %   \centering
-  %  \includegraphics[width=0.3\textwidth]{03_capitoli/Cap4/IMM/01_DockerLogo}
-   % \caption{Logo di Docker}\label{LogoDocker}
-%\end{figure}
-
-\begin{wrapfigure}{R}{0.4\textwidth}
-    \begin{center}
-        \includegraphics[width=0.7\textwidth]{03_capitoli/Cap4/IMM/01_DockerLogo}
-    \end{center}
-\end{wrapfigure}
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.3\textwidth]{03_capitoli/Cap4/IMM/01_DockerLogo}
+    \caption{Logo di Docker}\label{LogoDocker}
+\end{figure}
 
 \section{Alcuni loro vantaggi}
 I container sono resi possibili dalle funzionalità di virtualizzazione e isolamento dei processi integrate nel kernel Linux. Queste funzionalità consentono a più componenti
@@ -63,10 +57,7 @@ In questa sezione si vanno a descrivere i principali strumenti e termini che son
         automatizza il processo di creazione di immagini Docker. È essenzialmente un elenco di istruzioni CLI (Command-Line Interface) che verrà eseguito dal motore Docker per
         assemblare l'immagine.
 
-        \item Immagini Docker \\ Le immagini Docker contengono il codice sorgente dell'applicazione eseguibile nonché tutti gli strumenti, le librerie e le dipendenze che di cui
-        il codice dell'applicazione ha bisogno per l'esecuzione come container. È possibile creare un'immagine Docker da zero, ma la maggior parte degli sviluppatori le estrae
-        da repository comuni. Una singola immagine può essere la base per creare più immagini Docker, infatti esse sono formate da livelli a ciascuno dei quali corrisponde a una
-        versione. Ogni qualvolta uno sviluppatore apporta modifiche all'immagine, viene creato un nuovo livello superiore che sostituisce quello precedente come versione corrente
+        \item Immagini Docker \\ Le immagini Docker contengono il codice sorgente dell'applicazione eseguibile nonché tutti gli strumenti, le librerie e le dipendenze che di cui il codice dell'applicazione ha bisogno per l'esecuzione come container. È possibile creare un'immagine Docker da zero, ma la maggior parte degli sviluppatori le estrae da repository comuni. Una singola immagine può essere la base per creare più immagini Docker, infatti esse sono formate da livelli a ciascuno dei quali corrisponde una versione. Ogni qualvolta uno sviluppatore apporta modifiche all'immagine, viene creato un nuovo livello superiore che sostituisce quello precedente come versione corrente
         dell'immagine. I livelli precedenti vengono salvati per il rollback o per essere riutilizzati in altri progetti. Ogni volta che viene creato un container da un'immagine
         Docker, viene creato un ulteriore nuovo livello denominato livello container. Le modifiche apportate al container, come l'aggiunta o l'eliminazione di file, vengono salvate
         solo nel livello container ed esistono solo mentre il container è in esecuzione. Questo processo di creazione di immagini iterativo consente una maggiore efficienza
