@@ -45,7 +45,7 @@ Ogni volta che il sistema riceve una nuova foto, quest'ultima viene visualizzata
     \includegraphics[width=0.45\textwidth]{03_capitoli/Cap6/IMM/01_InvioComando_RicezioneFoto}
     \qquad\qquad
     \includegraphics[width=0.45\textwidth]{03_capitoli/Cap6/IMM/1.1_ImpoNodoCatturaFoto}
-    \caption{didascalia}\label{}
+    \caption{didascalia}\label{1}
 \end{figure}
 
 \section{Elaborazione immagine}
@@ -55,7 +55,7 @@ didascalia, generare e poi salvare l'immagine con la bouding box.
 \begin{figure}[htp]
     \centering
     \includegraphics[width=0.8\textwidth]{03_capitoli/Cap6/IMM/02_SalvaModelli}
-    \caption{didascalia}\label{}
+    \caption{didascalia}\label{2}
 \end{figure}
 
 Per svolgere tutti questi tasks si è sfruttata la possibilità di creare dei subflow, ovvero delle sotto-funzioni che vengono e possono essere richiamate ogni qualvolta fosse
@@ -72,7 +72,7 @@ subflow SICT, che ha come ingresso il timestamp e come uscite il nome e il perco
 \begin{figure}[htp]
     \centering
     \includegraphics[width=0.8\textwidth]{03_capitoli/Cap6/IMM/03_SICT}
-    \caption{didascalia}\label{}
+    \caption{didascalia}\label{3}
 \end{figure}
 
 Entrando più nel dettaglio, il nodo “Data” genera il timestamp nel formato “DDMMYYYY” ed attraverso il messaggio “msg.NomeCartella” lo passa al nodo “NuovaCartella” che si occupa
@@ -91,7 +91,7 @@ modelli di machine learning che sono stati descritti nelle sezioni precedenti.
 \begin{figure}[htp]
     \centering
     \includegraphics[width=0.8\textwidth]{03_capitoli/Cap6/IMM/04_MAXModels}
-    \caption{didascalia}\label{}
+    \caption{didascalia}\label{4}
 \end{figure}
 
 
@@ -115,7 +115,7 @@ subflow viene spostato e rinominato.
 \begin{figure}[htp]
     \centering
     \includegraphics[width=0.8\textwidth]{03_capitoli/Cap6/IMM/03_SICT}
-    \caption{didascalia}\label{}
+    \caption{didascalia}\label{5}
 \end{figure}
 
 
@@ -125,7 +125,7 @@ Questo subflow è una copia di quello precedente, infatti anch'esso si occupa di
 \begin{figure}[htp]
     \centering
     \includegraphics[width=0.8\textwidth]{03_capitoli/Cap6/IMM/06_SBBT}
-    \caption{didascalia}\label{}
+    \caption{didascalia}\label{6}
 \end{figure}
 
 
@@ -136,7 +136,7 @@ salvata nella cartella principale con un nome generico e solo successivamente co
 \begin{figure}[htp]
     \centering
     \includegraphics[width=0.8\textwidth]{03_capitoli/Cap6/IMM/07_SBBI}
-    \caption{didascalia}\label{}
+    \caption{didascalia}\label{7}
 \end{figure}
 
 \section{Decodifica del QR-code}
@@ -149,6 +149,6 @@ utilizzo più elaborato del programma per la gestione di un problema reale.
 \begin{figure}[htp]
     \centering
     \includegraphics[width=0.8\textwidth]{03_capitoli/Cap6/IMM/08_LetturaQR}
-    \caption{didascalia}\label{}
+    \caption{didascalia}\label{8}
 \end{figure}
 
