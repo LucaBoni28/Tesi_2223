@@ -7,7 +7,7 @@
 - raccogliere gli allegati
 
 
-# NOTE
+### NOTE
 
 - inserire link per ogni persona "famosa" menzionata
     - McKinsey
@@ -15,7 +15,7 @@
     - Neil Gershenfeld e il suo libro "When Things Start to Think"
     Carnegie Mellon University
 
-## ELENCO ALLEGATI
+### ELENCO ALLEGATI
 
 - datasheet della telecamera
 - file programma della telecamera
