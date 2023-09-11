@@ -108,9 +108,7 @@ IMMAGINE IN CUI SI VEDE L'INDIRIZZO IP IDENTIFICATIVO DI CIASCUN MODELLO \\
 
 \subsection{Subflow SCI}
 Questo subflow raggruppa l'insieme di nodi che permettono di salvare il file in cui è presente la didascalia generata, con il nome appropriato e nella sottocartella corretta.
-La criticità riscontrata, quindi il motivo per cui si è creato questo subflow è la necessità di cambiare ad ogni nuova immagine il nome e il percorso file da attribuire. Infatti,
-come accade anche per l'immagine, il file viene salvato in un primo momento nella cartella principale con il nome generico “caption.txt” e solo successivamente attraverso questo
-subflow viene spostato e rinominato.
+La criticità riscontrata, quindi il motivo per cui si è creato questo subflow è la necessità di cambiare ad ogni nuova immagine il nome e il percorso file da attribuire. Infatti, come accade anche per l'immagine, il file viene salvato in un primo momento nella cartella principale con il nome generico “caption.txt” e solo successivamente attraverso questo subflow viene spostato e rinominato.
 
 \begin{figure}[htp]
     \centering
@@ -130,8 +128,7 @@ Questo subflow è una copia di quello precedente, infatti anch'esso si occupa di
 
 
 \subsection{Subflow SBBI}
-Anche il seguente subflow è uguale ai precedenti con la differenza che le operazioni vengono svolte sull'immagine con la bouding box, quindi l'immagine creata viene inizialmente
-salvata nella cartella principale con un nome generico e solo successivamente con l'esecuzione di questo subflow viene rinominata e spostata all'interno della sottocartella corretta.
+Anche il seguente subflow è uguale ai precedenti con la differenza che le operazioni vengono svolte sull'immagine con la bouding box, quindi l'immagine creata viene inizialmente salvata nella cartella principale con un nome generico e solo successivamente con l'esecuzione di questo subflow viene rinominata e spostata all'interno della sottocartella corretta.
  
 \begin{figure}[htp]
     \centering
@@ -140,11 +137,8 @@ salvata nella cartella principale con un nome generico e solo successivamente co
 \end{figure}
 
 \section{Decodifica del QR-code}
-Il terzo ed ultimo blocco funzionale è relativo alla parte di diagramma che permette di decodificare un QR-code. Nello specifico, il diagramma stampa, nella finestra di debug l'elenco
-delle immagini salvate nella sottocartella del giorno precedente, solo nel caso in cui il QR-code decodificato rappresenti la Student eCard di uno studente dell'università di Trento.
-Questa porzione di codice è una funzione aggiuntiva che è stata inserita nel progetto per poter dare più spazio allo studente nel ipotizzare un'eventuale applicazione più complessa
-che non si limita alla semplice elaborazione di immagini. Nella sezione successiva si approfondirà questa tematica, aggiungendo altre possibili funzionalità ed ipotizzando un
-utilizzo più elaborato del programma per la gestione di un problema reale.
+Il terzo ed ultimo blocco funzionale è relativo alla parte di diagramma che permette di decodificare un QR-code. Nello specifico, il diagramma stampa, nella finestra di debug l'elenco delle immagini salvate nella sottocartella del giorno precedente, solo nel caso in cui il QR-code decodificato rappresenti la Student eCard di uno studente dell'università di Trento.
+Questa porzione di codice è una funzione aggiuntiva che è stata inserita nel progetto per poter dare più spazio allo studente nel ipotizzare un'eventuale applicazione più complessa che non si limita alla semplice elaborazione di immagini. Nella sezione successiva si approfondirà questa tematica, aggiungendo altre possibili funzionalità ed ipotizzando un utilizzo più elaborato del programma per la gestione di un problema reale.
 
 \begin{figure}[htp]
     \centering

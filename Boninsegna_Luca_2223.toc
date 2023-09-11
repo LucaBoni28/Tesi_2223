@@ -1,45 +1,45 @@
 \babel@toc {italian}{}\relax 
 \babel@toc {italian}{}\relax 
 \contentsline {chapter}{Introduzione}{4}{}%
-\contentsline {chapter}{\numberline {1} IoT, Internet of Things}{5}{}%
-\contentsline {section}{\numberline {1.1}Esempi ed applicazioni dell'Internet of Things}{6}{}%
-\contentsline {subsection}{\numberline {1.1.1}Smart Manufacturing}{6}{}%
-\contentsline {subsection}{\numberline {1.1.2}Smart City}{6}{}%
-\contentsline {subsection}{\numberline {1.1.3}Smart Building}{6}{}%
-\contentsline {subsection}{\numberline {1.1.4}Smart Home}{6}{}%
-\contentsline {subsection}{\numberline {1.1.5}Smart Mobility}{7}{}%
-\contentsline {subsection}{\numberline {1.1.6}Smart Agricolture}{8}{}%
-\contentsline {section}{\numberline {1.2}La storia dell'IoT}{8}{}%
-\contentsline {section}{\numberline {1.3}Quali sono le basi dell'IoT, come funziona}{9}{}%
-\contentsline {section}{\numberline {1.4}Cosa sono i dispositivi IoT}{10}{}%
-\contentsline {section}{\numberline {1.5}I vantaggi dell'IoT per le aziende}{11}{}%
-\contentsline {section}{\numberline {1.6}L'importanza dell'analisi dei dati ed i suoi vantaggi}{12}{}%
-\contentsline {chapter}{\numberline {2}MQTT}{14}{}%
-\contentsline {section}{\numberline {2.1}Il funzionamento tecnico del protocollo MQTT}{14}{}%
-\contentsline {section}{\numberline {2.2}Pregi e difetti del protocollo MQTT}{15}{}%
-\contentsline {section}{\numberline {2.3}MQTT.cool: un gateway che potenzia il protocollo MQTT}{15}{}%
-\contentsline {chapter}{\numberline {3}Machine Learning}{17}{}%
-\contentsline {section}{\numberline {3.1}Che cos'è il machine learning?}{17}{}%
-\contentsline {section}{\numberline {3.2}Alcune applicazioni in ambito industriale}{18}{}%
-\contentsline {chapter}{\numberline {4}MAX MODELS}{19}{}%
-\contentsline {section}{\numberline {4.1}Docker}{19}{}%
-\contentsline {section}{\numberline {4.2}Alcuni loro vantaggi}{20}{}%
-\contentsline {section}{\numberline {4.3}Strumenti e termini di Docker}{20}{}%
-\contentsline {chapter}{\numberline {5}ESP32-CAM Module}{22}{}%
-\contentsline {chapter}{\numberline {6}Node-Red}{26}{}%
-\contentsline {section}{\numberline {6.1}Invio del comando e ricezione dell'immagine}{27}{}%
-\contentsline {section}{\numberline {6.2}Elaborazione immagine}{27}{}%
-\contentsline {subsection}{\numberline {6.2.1}Subflow SICT}{27}{}%
-\contentsline {subsection}{\numberline {6.2.2}Subflow MAXModels}{28}{}%
-\contentsline {subsection}{\numberline {6.2.3}Subflow SCI}{29}{}%
-\contentsline {subsection}{\numberline {6.2.4}Subflow SBBT (Salva Bouding Box Text)}{29}{}%
-\contentsline {subsection}{\numberline {6.2.5}Subflow SBBI}{29}{}%
-\contentsline {section}{\numberline {6.3}Decodifica del QR-code}{30}{}%
-\contentsline {chapter}{\numberline {7}conclusioni}{31}{}%
-\contentsline {chapter}{Bibliografia}{32}{}%
-\contentsline {chapter}{\numberline {A}Titolo primo allegato}{32}{}%
-\contentsline {section}{\numberline {A.1}Titolo}{32}{}%
-\contentsline {subsection}{\numberline {A.1.1}Sottotitolo}{32}{}%
-\contentsline {chapter}{\numberline {B}Titolo secondo allegato}{33}{}%
-\contentsline {section}{\numberline {B.1}Titolo}{33}{}%
-\contentsline {subsection}{\numberline {B.1.1}Sottotitolo}{33}{}%
+\contentsline {chapter}{\numberline {1} IoT, Internet of Things}{7}{}%
+\contentsline {section}{\numberline {1.1}Esempi ed applicazioni dell'Internet of Things}{8}{}%
+\contentsline {subsection}{\numberline {1.1.1}Smart Manufacturing}{8}{}%
+\contentsline {subsection}{\numberline {1.1.2}Smart City}{8}{}%
+\contentsline {subsection}{\numberline {1.1.3}Smart Building}{8}{}%
+\contentsline {subsection}{\numberline {1.1.4}Smart Home}{8}{}%
+\contentsline {subsection}{\numberline {1.1.5}Smart Mobility}{9}{}%
+\contentsline {subsection}{\numberline {1.1.6}Smart Agricolture}{9}{}%
+\contentsline {section}{\numberline {1.2}La storia dell'IoT}{10}{}%
+\contentsline {section}{\numberline {1.3}Quali sono le basi dell'IoT, come funziona}{11}{}%
+\contentsline {section}{\numberline {1.4}Cosa sono i dispositivi IoT}{12}{}%
+\contentsline {section}{\numberline {1.5}I vantaggi dell'IoT per le aziende}{13}{}%
+\contentsline {section}{\numberline {1.6}L'importanza dell'analisi dei dati ed i suoi vantaggi}{14}{}%
+\contentsline {chapter}{\numberline {2}MQTT}{16}{}%
+\contentsline {section}{\numberline {2.1}Il funzionamento tecnico del protocollo MQTT}{16}{}%
+\contentsline {section}{\numberline {2.2}Pregi e difetti del protocollo MQTT}{17}{}%
+\contentsline {section}{\numberline {2.3}MQTT.cool: un gateway che potenzia il protocollo MQTT}{17}{}%
+\contentsline {chapter}{\numberline {3}Machine Learning}{19}{}%
+\contentsline {section}{\numberline {3.1}Che cos'è il machine learning?}{19}{}%
+\contentsline {section}{\numberline {3.2}Alcune applicazioni in ambito industriale}{20}{}%
+\contentsline {chapter}{\numberline {4}MAX MODELS}{21}{}%
+\contentsline {section}{\numberline {4.1}Docker}{21}{}%
+\contentsline {section}{\numberline {4.2}Alcuni loro vantaggi}{22}{}%
+\contentsline {section}{\numberline {4.3}Strumenti e termini di Docker}{22}{}%
+\contentsline {chapter}{\numberline {5}ESP32-CAM Module}{24}{}%
+\contentsline {chapter}{\numberline {6}Node-Red}{28}{}%
+\contentsline {section}{\numberline {6.1}Invio del comando e ricezione dell'immagine}{29}{}%
+\contentsline {section}{\numberline {6.2}Elaborazione immagine}{29}{}%
+\contentsline {subsection}{\numberline {6.2.1}Subflow SICT}{29}{}%
+\contentsline {subsection}{\numberline {6.2.2}Subflow MAXModels}{30}{}%
+\contentsline {subsection}{\numberline {6.2.3}Subflow SCI}{31}{}%
+\contentsline {subsection}{\numberline {6.2.4}Subflow SBBT (Salva Bouding Box Text)}{31}{}%
+\contentsline {subsection}{\numberline {6.2.5}Subflow SBBI}{31}{}%
+\contentsline {section}{\numberline {6.3}Decodifica del QR-code}{32}{}%
+\contentsline {chapter}{\numberline {7}conclusioni}{33}{}%
+\contentsline {chapter}{Bibliografia}{34}{}%
+\contentsline {chapter}{\numberline {A}Titolo primo allegato}{34}{}%
+\contentsline {section}{\numberline {A.1}Titolo}{34}{}%
+\contentsline {subsection}{\numberline {A.1.1}Sottotitolo}{34}{}%
+\contentsline {chapter}{\numberline {B}Titolo secondo allegato}{35}{}%
+\contentsline {section}{\numberline {B.1}Titolo}{35}{}%
+\contentsline {subsection}{\numberline {B.1.1}Sottotitolo}{35}{}%

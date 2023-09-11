@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  5 SEP 2023 09:51
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  8 SEP 2023 11:35
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -99,17 +99,35 @@ Package caption Info: Standard document class detected.
 )
 \c@caption@flags=\count197
 \c@continuedfloat=\count198
-) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/wrapfig\wrapfig.sty
-\wrapoverhang=\dimen166
-\WF@size=\dimen167
-\c@WF@wrappedlines=\count199
-\WF@box=\box55
-\WF@everypar=\toks19
-Package: wrapfig 2003/01/31  v 3.6
+) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+Package: babel 2023/03/28 3.87 The Babel package
+\babel@savecnt=\count199
+\U@D=\dimen166
+\l@unhyphenated=\language79
+ (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count266
+
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of babel
+) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/babel-italian\italian.ldf
+Language: italian 2022/03/27 v.1.4.07 Italian support for the babel system
+\it@lettering=\count267
+\it@doublequoteactive=\count268
+\it@ISOcompliance=\count269
+)) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/it\babel-italian.tex
+Package babel Info: Importing font and identification data for italian
+(babel)             from babel-it.ini. Reported on input line 11.
+) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count270
 ) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
 Package: inputenc 2021/02/14 v1.3d Input encoding file
-\inpenc@prehook=\toks20
-\inpenc@posthook=\toks21
+\inpenc@prehook=\toks19
+\inpenc@posthook=\toks20
  (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/ucs\utf8x.def
 File: utf8x.def 2022/08/07 UCS: Input encoding UTF-8
 
@@ -553,35 +571,10 @@ Now handling font encoding U ...
    defining Unicode char U+2122 (decimal 8482)
    defining Unicode char U+2423 (decimal 9251)
    defining Unicode char U+FEFF (decimal 65279)
-))) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
-Package: babel 2023/03/28 3.87 The Babel package
-\babel@savecnt=\count266
-\U@D=\dimen168
-\l@unhyphenated=\language79
- (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
-\bbl@readstream=\read2
-\bbl@dirlevel=\count267
-
-*************************************
-* Local config file bblopts.cfg used
-*
-(C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
-File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of babel
-) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/babel-italian\italian.ldf
-Language: italian 2022/03/27 v.1.4.07 Italian support for the babel system
-\it@lettering=\count268
-\it@doublequoteactive=\count269
-\it@ISOcompliance=\count270
-)) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/it\babel-italian.tex
-Package babel Info: Importing font and identification data for italian
-(babel)             from babel-it.ini. Reported on input line 11.
-) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
-Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count271
-) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
+))) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
 File: l3backend-pdftex.def 2023-03-30 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count272
-\l__pdf_internal_box=\box56
+\l__color_backend_stack_int=\count271
+\l__pdf_internal_box=\box55
 ) (Boninsegna_Luca_2223.aux)
 \openout1 = `Boninsegna_Luca_2223.aux'.
 
@@ -601,20 +594,41 @@ LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 29.
 LaTeX Font Info:    ... okay on input line 29.
  (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count273
-\scratchdimen=\dimen169
-\scratchbox=\box57
-\nofMPsegments=\count274
-\nofMParguments=\count275
-\everyMPshowfont=\toks22
-\MPscratchCnt=\count276
-\MPscratchDim=\dimen170
-\MPnumerator=\count277
-\makeMPintoPDFobject=\count278
-\everyMPtoPDFconversion=\toks23
+\scratchcounter=\count272
+\scratchdimen=\dimen167
+\scratchbox=\box56
+\nofMPsegments=\count273
+\nofMParguments=\count274
+\everyMPshowfont=\toks21
+\MPscratchCnt=\count275
+\MPscratchDim=\dimen168
+\MPnumerator=\count276
+\makeMPintoPDFobject=\count277
+\everyMPtoPDFconversion=\toks22
 ) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+ (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/grfext\grfext.sty
+Package: grfext 2019/12/03 v1.3 Manage graphics extensions (HO)
+ (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+ (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2020-05-10 v1.25 LaTeX kernel commands for general use (HO)
+) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)) (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+Package grfext Info: Graphics extension search list:
+(grfext)             [.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps]
+(grfext)             \AppendGraphicsExtensions on input line 504.
  (C:\Users\Luca Boninsegna\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
@@ -653,7 +667,6 @@ File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 Package caption Info: Begin \AtBeginDocument code.
-Package caption Info: wrapfig package is loaded.
 Package caption Info: End \AtBeginDocument code.
 LaTeX Info: Redefining \it@ocap on input line 29.
 LaTeX Info: Redefining \it@ccap on input line 29.
@@ -707,175 +720,165 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [3
 
-] (02_introduzione/introduzioni.tex
-Underfull \hbox (badness 10000) in paragraph at lines 5--9
+] (02_introduzione/introduzioni.tex [4]
+Underfull \hbox (badness 10000) in paragraph at lines 14--15
 
  []
 
-
-Underfull \hbox (badness 10000) in paragraph at lines 10--13
-
- []
-
-) (03_capitoli/Cap1/capitolo1.tex
+[5]) [6] (03_capitoli/Cap1/capitolo1.tex
 Capitolo 1.
-[4]
-<03_capitoli/Cap1/IMM/01/01_IoT.jpg, id=37, 1928.20375pt x 1085.05376pt>
+<03_capitoli/Cap1/IMM/01/01_IoT.jpg, id=44, 1928.20375pt x 1085.05376pt>
 File: 03_capitoli/Cap1/IMM/01/01_IoT.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/01/01_IoT.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/01_IoT.jpg  used on input line 16.
-(pdftex.def)             Requested size: 307.2929pt x 172.91676pt.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/01_IoT.jpg  used on input line 9.
+(pdftex.def)             Requested size: 281.68385pt x 158.496pt.
 
+LaTeX Warning: Citation `bnova' on page 7 undefined on input line 14.
 
-LaTeX Warning: Citation `bnova' on page 5 undefined on input line 31.
-
-[5 <./03_capitoli/Cap1/IMM/01/01_IoT.jpg>]
-<03_capitoli/Cap1/IMM/01/04_SM.jpeg, id=42, 59.22125pt x 55.20625pt>
+[7 <./03_capitoli/Cap1/IMM/01/01_IoT.jpg>]
+<03_capitoli/Cap1/IMM/01/04_SM.jpeg, id=48, 59.22125pt x 55.20625pt>
 File: 03_capitoli/Cap1/IMM/01/04_SM.jpeg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/01/04_SM.jpeg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/04_SM.jpeg  used on input line 60.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/04_SM.jpeg  used on input line 28.
 (pdftex.def)             Requested size: 51.21808pt x 47.74683pt.
-<03_capitoli/Cap1/IMM/01/06_SC.jpeg, id=43, 444.15938pt x 444.15938pt>
+<03_capitoli/Cap1/IMM/01/06_SC.jpeg, id=49, 444.15938pt x 444.15938pt>
 File: 03_capitoli/Cap1/IMM/01/06_SC.jpeg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/01/06_SC.jpeg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/06_SC.jpeg  used on input line 76.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/06_SC.jpeg  used on input line 44.
 (pdftex.def)             Requested size: 179.2555pt x 179.25327pt.
-<03_capitoli/Cap1/IMM/01/07_SB.jpg, id=44, 1003.1076pt x 676.929pt>
+<03_capitoli/Cap1/IMM/01/07_SB.jpg, id=50, 1003.1076pt x 676.929pt>
 File: 03_capitoli/Cap1/IMM/01/07_SB.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/01/07_SB.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/07_SB.jpg  used on input line 78.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/07_SB.jpg  used on input line 46.
 (pdftex.def)             Requested size: 230.46576pt x 155.52513pt.
- [6 <./03_capitoli/Cap1/IMM/01/04_SM.jpeg>]
-<03_capitoli/Cap1/IMM/01/08_SH.jpeg, id=48, 738.76pt x 542.025pt>
+ [8 <./03_capitoli/Cap1/IMM/01/04_SM.jpeg>]
+<03_capitoli/Cap1/IMM/01/08_SH.jpeg, id=54, 738.76pt x 542.025pt>
 File: 03_capitoli/Cap1/IMM/01/08_SH.jpeg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/01/08_SH.jpeg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/08_SH.jpeg  used on input line 95.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/08_SH.jpeg  used on input line 63.
 (pdftex.def)             Requested size: 153.64644pt x 112.7286pt.
-<03_capitoli/Cap1/IMM/01/10_SMo.jpg, id=49, 625.33624pt x 516.93124pt>
+<03_capitoli/Cap1/IMM/01/10_SMo.jpg, id=55, 625.33624pt x 516.93124pt>
 File: 03_capitoli/Cap1/IMM/01/10_SMo.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/01/10_SMo.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/10_SMo.jpg  used on input line 97.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/10_SMo.jpg  used on input line 65.
 (pdftex.def)             Requested size: 153.64644pt x 127.00815pt.
-
-Underfull \vbox (badness 5490) has occurred while \output is active []
-
- [7 <./03_capitoli/Cap1/IMM/01/06_SC.jpeg> <./03_capitoli/Cap1/IMM/01/07_SB.jpg> <./03_capitoli/Cap1/IMM/01/08_SH.jpeg> <./03_capitoli/Cap1/IMM/01/10_SMo.jpg>]
-<03_capitoli/Cap1/IMM/01/11_SA.jpeg, id=53, 3254.1575pt x 2039.62pt>
+ [9 <./03_capitoli/Cap1/IMM/01/06_SC.jpeg> <./03_capitoli/Cap1/IMM/01/07_SB.jpg> <./03_capitoli/Cap1/IMM/01/08_SH.jpeg> <./03_capitoli/Cap1/IMM/01/10_SMo.jpg>]
+<03_capitoli/Cap1/IMM/01/11_SA.jpeg, id=59, 3254.1575pt x 2039.62pt>
 File: 03_capitoli/Cap1/IMM/01/11_SA.jpeg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/01/11_SA.jpeg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/11_SA.jpeg  used on input line 107.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/11_SA.jpeg  used on input line 75.
 (pdftex.def)             Requested size: 204.85672pt x 128.37848pt.
-<03_capitoli/Cap1/IMM/01/12_SA.png, id=54, 782.925pt x 671.50874pt>
+<03_capitoli/Cap1/IMM/01/12_SA.png, id=60, 782.925pt x 671.50874pt>
 File: 03_capitoli/Cap1/IMM/01/12_SA.png Graphic file (type png)
 <use 03_capitoli/Cap1/IMM/01/12_SA.png>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/12_SA.png  used on input line 109.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/12_SA.png  used on input line 77.
 (pdftex.def)             Requested size: 204.85672pt x 175.69476pt.
-<03_capitoli/Cap1/IMM/02/01_RFID.jpeg, id=55, 318.18875pt x 159.59625pt>
+<03_capitoli/Cap1/IMM/02/01_RFID.jpeg, id=61, 318.18875pt x 159.59625pt>
 File: 03_capitoli/Cap1/IMM/02/01_RFID.jpeg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/02/01_RFID.jpeg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/01_RFID.jpeg  used on input line 134.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/01_RFID.jpeg  used on input line 102.
 (pdftex.def)             Requested size: 204.85672pt x 102.75005pt.
-<03_capitoli/Cap1/IMM/02/02_RFID.jpg, id=56, 702.625pt x 361.35pt>
+<03_capitoli/Cap1/IMM/02/02_RFID.jpg, id=62, 702.625pt x 361.35pt>
 File: 03_capitoli/Cap1/IMM/02/02_RFID.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/02/02_RFID.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/02_RFID.jpg  used on input line 136.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/02_RFID.jpg  used on input line 104.
 (pdftex.def)             Requested size: 204.85672pt x 105.35674pt.
- [8 <./03_capitoli/Cap1/IMM/01/11_SA.jpeg> <./03_capitoli/Cap1/IMM/01/12_SA.png> <./03_capitoli/Cap1/IMM/02/01_RFID.jpeg> <./03_capitoli/Cap1/IMM/02/02_RFID.jpg>]
-<03_capitoli/Cap1/IMM/02/03_Sensors.jpg, id=62, 566.115pt x 402.50375pt>
+ [10 <./03_capitoli/Cap1/IMM/01/11_SA.jpeg> <./03_capitoli/Cap1/IMM/01/12_SA.png> <./03_capitoli/Cap1/IMM/02/01_RFID.jpeg> <./03_capitoli/Cap1/IMM/02/02_RFID.jpg>]
+<03_capitoli/Cap1/IMM/02/03_Sensors.jpg, id=68, 566.115pt x 402.50375pt>
 File: 03_capitoli/Cap1/IMM/02/03_Sensors.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/02/03_Sensors.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/03_Sensors.jpg  used on input line 188.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/03_Sensors.jpg  used on input line 156.
 (pdftex.def)             Requested size: 204.85672pt x 145.65051pt.
-<03_capitoli/Cap1/IMM/02/05_Sensors.jpg, id=63, 423.83344pt x 249.93375pt>
+<03_capitoli/Cap1/IMM/02/05_Sensors.jpg, id=69, 423.83344pt x 249.93375pt>
 File: 03_capitoli/Cap1/IMM/02/05_Sensors.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/02/05_Sensors.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/05_Sensors.jpg  used on input line 192.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/05_Sensors.jpg  used on input line 160.
 (pdftex.def)             Requested size: 204.85672pt x 120.80203pt.
- [9 <./03_capitoli/Cap1/IMM/02/03_Sensors.jpg> <./03_capitoli/Cap1/IMM/02/05_Sensors.jpg>]
-<03_capitoli/Cap1/IMM/02/07_Dispo.png, id=67, 1204.5pt x 767.86874pt>
+ [11 <./03_capitoli/Cap1/IMM/02/03_Sensors.jpg> <./03_capitoli/Cap1/IMM/02/05_Sensors.jpg>]
+<03_capitoli/Cap1/IMM/02/07_Dispo.png, id=74, 1204.5pt x 767.86874pt>
 File: 03_capitoli/Cap1/IMM/02/07_Dispo.png Graphic file (type png)
 <use 03_capitoli/Cap1/IMM/02/07_Dispo.png>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/07_Dispo.png  used on input line 251.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/07_Dispo.png  used on input line 219.
 (pdftex.def)             Requested size: 358.50317pt x 228.54631pt.
- [10] [11 <./03_capitoli/Cap1/IMM/02/07_Dispo.png (PNG copy)>]
-<03_capitoli/Cap1/IMM/02/09_CS.jpg, id=75, 1606.0pt x 1071.00125pt>
+ [12] [13 <./03_capitoli/Cap1/IMM/02/07_Dispo.png (PNG copy)>]
+<03_capitoli/Cap1/IMM/02/09_CS.jpg, id=81, 1606.0pt x 1071.00125pt>
 File: 03_capitoli/Cap1/IMM/02/09_CS.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/02/09_CS.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/09_CS.jpg  used on input line 295.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/09_CS.jpg  used on input line 263.
 (pdftex.def)             Requested size: 204.85672pt x 136.60396pt.
-<03_capitoli/Cap1/IMM/02/10_BigData.jpg, id=76, 471.26062pt x 471.26062pt>
+<03_capitoli/Cap1/IMM/02/10_BigData.jpg, id=82, 471.26062pt x 471.26062pt>
 File: 03_capitoli/Cap1/IMM/02/10_BigData.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/02/10_BigData.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/10_BigData.jpg  used on input line 322.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/10_BigData.jpg  used on input line 290.
 (pdftex.def)             Requested size: 179.2555pt x 179.25348pt.
- [12 <./03_capitoli/Cap1/IMM/02/09_CS.jpg> <./03_capitoli/Cap1/IMM/02/10_BigData.jpg>]
-<03_capitoli/Cap1/IMM/02/11_BigData.png, id=80, 469.2732pt x 281.853pt>
+ [14 <./03_capitoli/Cap1/IMM/02/09_CS.jpg> <./03_capitoli/Cap1/IMM/02/10_BigData.jpg>]
+<03_capitoli/Cap1/IMM/02/11_BigData.png, id=86, 469.2732pt x 281.853pt>
 File: 03_capitoli/Cap1/IMM/02/11_BigData.png Graphic file (type png)
 <use 03_capitoli/Cap1/IMM/02/11_BigData.png>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/11_BigData.png  used on input line 338.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/11_BigData.png  used on input line 306.
 (pdftex.def)             Requested size: 409.72125pt x 246.09607pt.
-) [13 <./03_capitoli/Cap1/IMM/02/11_BigData.png>] (03_capitoli/Cap2/capitolo2.tex
+) [15 <./03_capitoli/Cap1/IMM/02/11_BigData.png>] (03_capitoli/Cap2/capitolo2.tex
 Capitolo 2.
-<03_capitoli/Cap2/IMM/01_MQTT.jpg, id=86, 565.11125pt x 354.32375pt>
+<03_capitoli/Cap2/IMM/01_MQTT.jpg, id=92, 565.11125pt x 354.32375pt>
 File: 03_capitoli/Cap2/IMM/01_MQTT.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap2/IMM/01_MQTT.jpg>
-Package pdftex.def Info: 03_capitoli/Cap2/IMM/01_MQTT.jpg  used on input line 14.
+Package pdftex.def Info: 03_capitoli/Cap2/IMM/01_MQTT.jpg  used on input line 7.
 (pdftex.def)             Requested size: 179.2555pt x 112.3911pt.
-<03_capitoli/Cap2/IMM/02_MQTT.png, id=87, 1027.84pt x 578.16pt>
+<03_capitoli/Cap2/IMM/02_MQTT.png, id=93, 1027.84pt x 578.16pt>
 File: 03_capitoli/Cap2/IMM/02_MQTT.png Graphic file (type png)
 <use 03_capitoli/Cap2/IMM/02_MQTT.png>
-Package pdftex.def Info: 03_capitoli/Cap2/IMM/02_MQTT.png  used on input line 16.
+Package pdftex.def Info: 03_capitoli/Cap2/IMM/02_MQTT.png  used on input line 9.
 (pdftex.def)             Requested size: 230.46576pt x 129.63046pt.
-<03_capitoli/Cap2/IMM/03_Funz.png, id=88, 301.125pt x 168.63pt>
+<03_capitoli/Cap2/IMM/03_Funz.png, id=94, 301.125pt x 168.63pt>
 File: 03_capitoli/Cap2/IMM/03_Funz.png Graphic file (type png)
 <use 03_capitoli/Cap2/IMM/03_Funz.png>
-Package pdftex.def Info: 03_capitoli/Cap2/IMM/03_Funz.png  used on input line 52.
+Package pdftex.def Info: 03_capitoli/Cap2/IMM/03_Funz.png  used on input line 22.
 (pdftex.def)             Requested size: 256.07481pt x 143.41592pt.
-[14 <./03_capitoli/Cap2/IMM/01_MQTT.jpg> <./03_capitoli/Cap2/IMM/02_MQTT.png>] [15 <./03_capitoli/Cap2/IMM/03_Funz.png>]) [16] (03_capitoli/Cap3/capitolo3.tex
+[16 <./03_capitoli/Cap2/IMM/01_MQTT.jpg> <./03_capitoli/Cap2/IMM/02_MQTT.png>] [17 <./03_capitoli/Cap2/IMM/03_Funz.png>]) [18] (03_capitoli/Cap3/capitolo3.tex
 Capitolo 3.
-<03_capitoli/Cap3/IMM/02_ML.png, id=100, 578.16pt x 337.26pt>
+<03_capitoli/Cap3/IMM/02_ML.png, id=107, 578.16pt x 337.26pt>
 File: 03_capitoli/Cap3/IMM/02_ML.png Graphic file (type png)
 <use 03_capitoli/Cap3/IMM/02_ML.png>
-Package pdftex.def Info: 03_capitoli/Cap3/IMM/02_ML.png  used on input line 23.
+Package pdftex.def Info: 03_capitoli/Cap3/IMM/02_ML.png  used on input line 13.
 (pdftex.def)             Requested size: 204.85672pt x 119.49913pt.
-<03_capitoli/Cap3/IMM/03_ML.jpg, id=101, 602.25pt x 339.2675pt>
+<03_capitoli/Cap3/IMM/03_ML.jpg, id=108, 602.25pt x 339.2675pt>
 File: 03_capitoli/Cap3/IMM/03_ML.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap3/IMM/03_ML.jpg>
-Package pdftex.def Info: 03_capitoli/Cap3/IMM/03_ML.jpg  used on input line 25.
+Package pdftex.def Info: 03_capitoli/Cap3/IMM/03_ML.jpg  used on input line 15.
 (pdftex.def)             Requested size: 204.85672pt x 115.40118pt.
-[17 <./03_capitoli/Cap3/IMM/02_ML.png> <./03_capitoli/Cap3/IMM/03_ML.jpg>]
-<03_capitoli/Cap3/IMM/04_Manu.png, id=107, 752.8125pt x 300.12125pt>
+[19 <./03_capitoli/Cap3/IMM/02_ML.png> <./03_capitoli/Cap3/IMM/03_ML.jpg>]
+<03_capitoli/Cap3/IMM/04_Manu.png, id=113, 752.8125pt x 300.12125pt>
 File: 03_capitoli/Cap3/IMM/04_Manu.png Graphic file (type png)
 <use 03_capitoli/Cap3/IMM/04_Manu.png>
-Package pdftex.def Info: 03_capitoli/Cap3/IMM/04_Manu.png  used on input line 52.
+Package pdftex.def Info: 03_capitoli/Cap3/IMM/04_Manu.png  used on input line 29.
 (pdftex.def)             Requested size: 307.2929pt x 122.51012pt.
-<03_capitoli/Cap3/IMM/05_ML.jpg, id=108, 519.44063pt x 371.13657pt>
+<03_capitoli/Cap3/IMM/05_ML.jpg, id=114, 519.44063pt x 371.13657pt>
 File: 03_capitoli/Cap3/IMM/05_ML.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap3/IMM/05_ML.jpg>
-Package pdftex.def Info: 03_capitoli/Cap3/IMM/05_ML.jpg  used on input line 74.
+Package pdftex.def Info: 03_capitoli/Cap3/IMM/05_ML.jpg  used on input line 42.
 (pdftex.def)             Requested size: 102.42836pt x 73.18399pt.
-<03_capitoli/Cap3/IMM/06_ML.png, id=109, 1204.5pt x 677.53125pt>
+<03_capitoli/Cap3/IMM/06_ML.png, id=115, 1204.5pt x 677.53125pt>
 File: 03_capitoli/Cap3/IMM/06_ML.png Graphic file (type png)
 <use 03_capitoli/Cap3/IMM/06_ML.png>
-Package pdftex.def Info: 03_capitoli/Cap3/IMM/06_ML.png  used on input line 76.
+Package pdftex.def Info: 03_capitoli/Cap3/IMM/06_ML.png  used on input line 44.
 (pdftex.def)             Requested size: 102.42836pt x 57.61523pt.
-) [18 <./03_capitoli/Cap3/IMM/04_Manu.png>] (03_capitoli/Cap4/capitolo4.tex
+) [20 <./03_capitoli/Cap3/IMM/04_Manu.png>] (03_capitoli/Cap4/capitolo4.tex
 Capitolo 4.
-<03_capitoli/Cap4/IMM/01_DockerLogo.png, id=114, 280.04625pt x 131.49126pt>
+<03_capitoli/Cap4/IMM/01_DockerLogo.png, id=120, 280.04625pt x 131.49126pt>
 File: 03_capitoli/Cap4/IMM/01_DockerLogo.png Graphic file (type png)
 <use 03_capitoli/Cap4/IMM/01_DockerLogo.png>
-Package pdftex.def Info: 03_capitoli/Cap4/IMM/01_DockerLogo.png  used on input line 32.
+Package pdftex.def Info: 03_capitoli/Cap4/IMM/01_DockerLogo.png  used on input line 16.
 (pdftex.def)             Requested size: 153.64644pt x 72.14584pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [19 <./03_capitoli/Cap3/IMM/05_ML.jpg> <./03_capitoli/Cap3/IMM/06_ML.png>]
-<03_capitoli/Cap4/IMM/02_VMvsDock.jpg, id=119, 1927.2pt x 975.645pt>
+ [21 <./03_capitoli/Cap3/IMM/05_ML.jpg> <./03_capitoli/Cap3/IMM/06_ML.png>]
+<03_capitoli/Cap4/IMM/02_VMvsDock.jpg, id=125, 1927.2pt x 975.645pt>
 File: 03_capitoli/Cap4/IMM/02_VMvsDock.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap4/IMM/02_VMvsDock.jpg>
-Package pdftex.def Info: 03_capitoli/Cap4/IMM/02_VMvsDock.jpg  used on input line 49.
+Package pdftex.def Info: 03_capitoli/Cap4/IMM/02_VMvsDock.jpg  used on input line 26.
 (pdftex.def)             Requested size: 307.2929pt x 155.55556pt.
- [20 <./03_capitoli/Cap4/IMM/01_DockerLogo.png> <./03_capitoli/Cap4/IMM/02_VMvsDock.jpg>]) [21] (03_capitoli/Cap5/capitolo5.tex
+ [22 <./03_capitoli/Cap4/IMM/01_DockerLogo.png> <./03_capitoli/Cap4/IMM/02_VMvsDock.jpg>]) [23] (03_capitoli/Cap5/capitolo5.tex
 Capitolo 5.
 
 Underfull \hbox (badness 10000) in paragraph at lines 13--18
@@ -887,7 +890,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 19--20
 
  []
 
-<03_capitoli/Cap5/IMM/01_Config.jpg, id=127, 314.67563pt x 298.86656pt>
+<03_capitoli/Cap5/IMM/01_Config.jpg, id=134, 314.67563pt x 298.86656pt>
 File: 03_capitoli/Cap5/IMM/01_Config.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap5/IMM/01_Config.jpg>
 Package pdftex.def Info: 03_capitoli/Cap5/IMM/01_Config.jpg  used on input line 32.
@@ -895,83 +898,83 @@ Package pdftex.def Info: 03_capitoli/Cap5/IMM/01_Config.jpg  used on input line 
 
 Underfull \vbox (badness 1168) has occurred while \output is active []
 
- [22 <./03_capitoli/Cap5/IMM/01_Config.jpg>]
-<03_capitoli/Cap5/IMM/03_PrimaInitCamera.jpg, id=131, 245.41687pt x 339.51843pt>
+ [24 <./03_capitoli/Cap5/IMM/01_Config.jpg>]
+<03_capitoli/Cap5/IMM/03_PrimaInitCamera.jpg, id=138, 245.41687pt x 339.51843pt>
 File: 03_capitoli/Cap5/IMM/03_PrimaInitCamera.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap5/IMM/03_PrimaInitCamera.jpg>
 Package pdftex.def Info: 03_capitoli/Cap5/IMM/03_PrimaInitCamera.jpg  used on input line 50.
 (pdftex.def)             Requested size: 179.2555pt x 247.99663pt.
-<03_capitoli/Cap5/IMM/04_SecInitCamera.jpg, id=132, 605.26125pt x 500.62032pt>
+<03_capitoli/Cap5/IMM/04_SecInitCamera.jpg, id=139, 605.26125pt x 500.62032pt>
 File: 03_capitoli/Cap5/IMM/04_SecInitCamera.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap5/IMM/04_SecInitCamera.jpg>
 Package pdftex.def Info: 03_capitoli/Cap5/IMM/04_SecInitCamera.jpg  used on input line 52.
 (pdftex.def)             Requested size: 281.68385pt x 232.98465pt.
-<03_capitoli/Cap5/IMM/05_InitWiFi.jpg, id=133, 280.04625pt x 246.9225pt>
+<03_capitoli/Cap5/IMM/05_InitWiFi.jpg, id=140, 280.04625pt x 246.9225pt>
 File: 03_capitoli/Cap5/IMM/05_InitWiFi.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap5/IMM/05_InitWiFi.jpg>
 Package pdftex.def Info: 03_capitoli/Cap5/IMM/05_InitWiFi.jpg  used on input line 68.
 (pdftex.def)             Requested size: 204.85672pt x 180.63245pt.
-<03_capitoli/Cap5/IMM/06_MQTTconnect.jpg, id=134, 409.53pt x 349.305pt>
+<03_capitoli/Cap5/IMM/06_MQTTconnect.jpg, id=141, 409.53pt x 349.305pt>
 File: 03_capitoli/Cap5/IMM/06_MQTTconnect.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap5/IMM/06_MQTTconnect.jpg>
 Package pdftex.def Info: 03_capitoli/Cap5/IMM/06_MQTTconnect.jpg  used on input line 70.
 (pdftex.def)             Requested size: 256.07481pt x 218.427pt.
- [23 <./03_capitoli/Cap5/IMM/03_PrimaInitCamera.jpg> <./03_capitoli/Cap5/IMM/04_SecInitCamera.jpg> <./03_capitoli/Cap5/IMM/05_InitWiFi.jpg> <./03_capitoli/Cap5/IMM/06_MQTTconnect.jpg>]
-<03_capitoli/Cap5/IMM/07_callback.jpg, id=139, 378.66469pt x 282.30469pt>
+ [25 <./03_capitoli/Cap5/IMM/03_PrimaInitCamera.jpg> <./03_capitoli/Cap5/IMM/04_SecInitCamera.jpg> <./03_capitoli/Cap5/IMM/05_InitWiFi.jpg> <./03_capitoli/Cap5/IMM/06_MQTTconnect.jpg>]
+<03_capitoli/Cap5/IMM/07_callback.jpg, id=145, 378.66469pt x 282.30469pt>
 File: 03_capitoli/Cap5/IMM/07_callback.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap5/IMM/07_callback.jpg>
 Package pdftex.def Info: 03_capitoli/Cap5/IMM/07_callback.jpg  used on input line 103.
 (pdftex.def)             Requested size: 230.46576pt x 171.81792pt.
-<03_capitoli/Cap5/IMM/08_getCommand.jpg, id=140, 478.03593pt x 303.38344pt>
+<03_capitoli/Cap5/IMM/08_getCommand.jpg, id=146, 478.03593pt x 303.38344pt>
 File: 03_capitoli/Cap5/IMM/08_getCommand.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap5/IMM/08_getCommand.jpg>
 Package pdftex.def Info: 03_capitoli/Cap5/IMM/08_getCommand.jpg  used on input line 105.
 (pdftex.def)             Requested size: 230.46576pt x 146.26123pt.
-<03_capitoli/Cap5/IMM/09_PrimaexecuteCommand.jpg, id=141, 355.3275pt x 588.69937pt>
+<03_capitoli/Cap5/IMM/09_PrimaexecuteCommand.jpg, id=147, 355.3275pt x 588.69937pt>
 File: 03_capitoli/Cap5/IMM/09_PrimaexecuteCommand.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap5/IMM/09_PrimaexecuteCommand.jpg>
 Package pdftex.def Info: 03_capitoli/Cap5/IMM/09_PrimaexecuteCommand.jpg  used on input line 119.
 (pdftex.def)             Requested size: 230.46576pt x 381.8416pt.
-<03_capitoli/Cap5/IMM/12_PrimaSendImage.jpg, id=142, 288.3272pt x 250.68657pt>
+<03_capitoli/Cap5/IMM/12_PrimaSendImage.jpg, id=148, 288.3272pt x 250.68657pt>
 File: 03_capitoli/Cap5/IMM/12_PrimaSendImage.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap5/IMM/12_PrimaSendImage.jpg>
 Package pdftex.def Info: 03_capitoli/Cap5/IMM/12_PrimaSendImage.jpg  used on input line 127.
 (pdftex.def)             Requested size: 230.46576pt x 200.38503pt.
-<03_capitoli/Cap5/IMM/13_SecSendImage.jpg, id=143, 480.29437pt x 425.33907pt>
+<03_capitoli/Cap5/IMM/13_SecSendImage.jpg, id=149, 480.29437pt x 425.33907pt>
 File: 03_capitoli/Cap5/IMM/13_SecSendImage.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap5/IMM/13_SecSendImage.jpg>
 Package pdftex.def Info: 03_capitoli/Cap5/IMM/13_SecSendImage.jpg  used on input line 129.
 (pdftex.def)             Requested size: 230.46576pt x 204.09552pt.
-<03_capitoli/Cap5/IMM/16_Loop.jpg, id=144, 228.855pt x 177.66376pt>
+<03_capitoli/Cap5/IMM/16_Loop.jpg, id=150, 228.855pt x 177.66376pt>
 File: 03_capitoli/Cap5/IMM/16_Loop.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap5/IMM/16_Loop.jpg>
 Package pdftex.def Info: 03_capitoli/Cap5/IMM/16_Loop.jpg  used on input line 138.
 (pdftex.def)             Requested size: 230.46576pt x 178.92117pt.
-) [24 <./03_capitoli/Cap5/IMM/07_callback.jpg> <./03_capitoli/Cap5/IMM/08_getCommand.jpg>] [25 <./03_capitoli/Cap5/IMM/09_PrimaexecuteCommand.jpg> <./03_capitoli/Cap5/IMM/12_PrimaSendImage.jpg> <./03_capitoli/Cap5/IMM/13_SecSendImage.jpg>] (03_capitoli/Cap6/capitolo6.tex
+) [26 <./03_capitoli/Cap5/IMM/07_callback.jpg> <./03_capitoli/Cap5/IMM/08_getCommand.jpg>] [27 <./03_capitoli/Cap5/IMM/09_PrimaexecuteCommand.jpg> <./03_capitoli/Cap5/IMM/12_PrimaSendImage.jpg> <./03_capitoli/Cap5/IMM/13_SecSendImage.jpg>] (03_capitoli/Cap6/capitolo6.tex
 Capitolo 6.
-[26 <./03_capitoli/Cap5/IMM/16_Loop.jpg>]
-<03_capitoli/Cap6/IMM/01_InvioComando_RicezioneFoto.jpg, id=154, 287.27325pt x 187.902pt>
+[28 <./03_capitoli/Cap5/IMM/16_Loop.jpg>]
+<03_capitoli/Cap6/IMM/01_InvioComando_RicezioneFoto.jpg, id=160, 287.27325pt x 187.902pt>
 File: 03_capitoli/Cap6/IMM/01_InvioComando_RicezioneFoto.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap6/IMM/01_InvioComando_RicezioneFoto.jpg>
 Package pdftex.def Info: 03_capitoli/Cap6/IMM/01_InvioComando_RicezioneFoto.jpg  used on input line 45.
 (pdftex.def)             Requested size: 230.46576pt x 150.74614pt.
-<03_capitoli/Cap6/IMM/1.1_ImpoNodoCatturaFoto.jpg, id=155, 381.22424pt x 301.125pt>
+<03_capitoli/Cap6/IMM/1.1_ImpoNodoCatturaFoto.jpg, id=161, 381.22424pt x 301.125pt>
 File: 03_capitoli/Cap6/IMM/1.1_ImpoNodoCatturaFoto.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap6/IMM/1.1_ImpoNodoCatturaFoto.jpg>
 Package pdftex.def Info: 03_capitoli/Cap6/IMM/1.1_ImpoNodoCatturaFoto.jpg  used on input line 47.
 (pdftex.def)             Requested size: 230.46576pt x 182.04103pt.
-<03_capitoli/Cap6/IMM/02_SalvaModelli.jpg, id=156, 915.42pt x 160.80075pt>
+<03_capitoli/Cap6/IMM/02_SalvaModelli.jpg, id=162, 915.42pt x 160.80075pt>
 File: 03_capitoli/Cap6/IMM/02_SalvaModelli.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap6/IMM/02_SalvaModelli.jpg>
 Package pdftex.def Info: 03_capitoli/Cap6/IMM/02_SalvaModelli.jpg  used on input line 57.
 (pdftex.def)             Requested size: 409.72125pt x 71.96953pt.
- [27 <./03_capitoli/Cap6/IMM/01_InvioComando_RicezioneFoto.jpg> <./03_capitoli/Cap6/IMM/1.1_ImpoNodoCatturaFoto.jpg> <./03_capitoli/Cap6/IMM/02_SalvaModelli.jpg>]
-<03_capitoli/Cap6/IMM/03_SICT.jpg, id=160, 823.27576pt x 248.127pt>
+ [29 <./03_capitoli/Cap6/IMM/01_InvioComando_RicezioneFoto.jpg> <./03_capitoli/Cap6/IMM/1.1_ImpoNodoCatturaFoto.jpg> <./03_capitoli/Cap6/IMM/02_SalvaModelli.jpg>]
+<03_capitoli/Cap6/IMM/03_SICT.jpg, id=167, 823.27576pt x 248.127pt>
 File: 03_capitoli/Cap6/IMM/03_SICT.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap6/IMM/03_SICT.jpg>
 Package pdftex.def Info: 03_capitoli/Cap6/IMM/03_SICT.jpg  used on input line 74.
 (pdftex.def)             Requested size: 409.72125pt x 123.48769pt.
-<03_capitoli/Cap6/IMM/04_MAXModels.jpg, id=161, 934.692pt x 147.55125pt>
+<03_capitoli/Cap6/IMM/04_MAXModels.jpg, id=168, 934.692pt x 147.55125pt>
 File: 03_capitoli/Cap6/IMM/04_MAXModels.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap6/IMM/04_MAXModels.jpg>
 Package pdftex.def Info: 03_capitoli/Cap6/IMM/04_MAXModels.jpg  used on input line 93.
@@ -986,60 +989,57 @@ Underfull \hbox (badness 10000) in paragraph at lines 106--108
 
  []
 
-[28 <./03_capitoli/Cap6/IMM/03_SICT.jpg> <./03_capitoli/Cap6/IMM/04_MAXModels.jpg>]
+[30 <./03_capitoli/Cap6/IMM/03_SICT.jpg> <./03_capitoli/Cap6/IMM/04_MAXModels.jpg>]
 File: 03_capitoli/Cap6/IMM/03_SICT.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap6/IMM/03_SICT.jpg>
-Package pdftex.def Info: 03_capitoli/Cap6/IMM/03_SICT.jpg  used on input line 117.
+Package pdftex.def Info: 03_capitoli/Cap6/IMM/03_SICT.jpg  used on input line 115.
 (pdftex.def)             Requested size: 409.72125pt x 123.48769pt.
-<03_capitoli/Cap6/IMM/06_SBBT.jpg, id=165, 627.5445pt x 185.493pt>
+<03_capitoli/Cap6/IMM/06_SBBT.jpg, id=172, 627.5445pt x 185.493pt>
 File: 03_capitoli/Cap6/IMM/06_SBBT.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap6/IMM/06_SBBT.jpg>
-Package pdftex.def Info: 03_capitoli/Cap6/IMM/06_SBBT.jpg  used on input line 127.
+Package pdftex.def Info: 03_capitoli/Cap6/IMM/06_SBBT.jpg  used on input line 125.
 (pdftex.def)             Requested size: 409.72125pt x 121.10962pt.
-<03_capitoli/Cap6/IMM/07_SBBI.jpg, id=166, 684.75826pt x 211.992pt>
+<03_capitoli/Cap6/IMM/07_SBBI.jpg, id=173, 684.75826pt x 211.992pt>
 File: 03_capitoli/Cap6/IMM/07_SBBI.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap6/IMM/07_SBBI.jpg>
-Package pdftex.def Info: 03_capitoli/Cap6/IMM/07_SBBI.jpg  used on input line 138.
+Package pdftex.def Info: 03_capitoli/Cap6/IMM/07_SBBI.jpg  used on input line 135.
 (pdftex.def)             Requested size: 409.72125pt x 126.84358pt.
- [29 <./03_capitoli/Cap6/IMM/06_SBBT.jpg> <./03_capitoli/Cap6/IMM/07_SBBI.jpg>]
-<03_capitoli/Cap6/IMM/08_LetturaQR.jpg, id=171, 462.528pt x 202.95825pt>
+ [31 <./03_capitoli/Cap6/IMM/06_SBBT.jpg> <./03_capitoli/Cap6/IMM/07_SBBI.jpg>]
+<03_capitoli/Cap6/IMM/08_LetturaQR.jpg, id=177, 462.528pt x 202.95825pt>
 File: 03_capitoli/Cap6/IMM/08_LetturaQR.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap6/IMM/08_LetturaQR.jpg>
-Package pdftex.def Info: 03_capitoli/Cap6/IMM/08_LetturaQR.jpg  used on input line 151.
+Package pdftex.def Info: 03_capitoli/Cap6/IMM/08_LetturaQR.jpg  used on input line 145.
 (pdftex.def)             Requested size: 409.72125pt x 179.7961pt.
-) [30 <./03_capitoli/Cap6/IMM/08_LetturaQR.jpg>] (04_conclusioni/conclusioni.tex
+) [32 <./03_capitoli/Cap6/IMM/08_LetturaQR.jpg>] (04_conclusioni/conclusioni.tex
 Capitolo 7.
-) [31]
+) [33]
 No file Boninsegna_Luca_2223.bbl.
 (06_allegati/allegati.tex
 Appendice A.
-[32
+[34
 
 
 ]
 Appendice B.
-) [33
+) [35
 
 ] (Boninsegna_Luca_2223.aux)
 
 LaTeX Warning: There were undefined references.
 
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
  ) 
 Here is how much of TeX's memory you used:
- 6015 strings out of 476326
- 120675 string characters out of 5782966
+ 6467 strings out of 476326
+ 130644 string characters out of 5782966
  1863660 words of memory out of 5000000
- 26281 multiletter control sequences out of 15000+600000
+ 26709 multiletter control sequences out of 15000+600000
  519700 words of font info for 56 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 72i,7n,76p,1122b,559s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 72i,7n,76p,1579b,559s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Luca Boninsegna\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1095.pk><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on Boninsegna_Luca_2223.pdf (35 pages, 6044519 bytes).
+Output written on Boninsegna_Luca_2223.pdf (37 pages, 6047985 bytes).
 PDF statistics:
- 222 PDF objects out of 1000 (max. 8388607)
+ 231 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
  231 words of extra memory for PDF output out of 10000 (max. 10000000)
 

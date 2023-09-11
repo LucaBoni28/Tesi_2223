@@ -1,31 +1,15 @@
 
 \chapter{MAX MODELS}
-IBM Developer è una comunità globale di programmatori, sviluppatori e mette a disposizione numerose risorse digitali per tutti coloro che vogliono imparare o condividere la propria
-esperienza. Il sito web IBM Developer ospita un'ampia gamma di risorse, strumenti e conversazioni con esperti in materia che aiutano gli sviluppatori a costruire e rafforzare le
-competenze nell'ambito del open source, dell'intelligenza artificiale e in molti altri campi.
+IBM Developer è una comunità globale di programmatori, sviluppatori e mette a disposizione numerose risorse digitali per tutti coloro che vogliono imparare o condividere la propria esperienza. Il sito web IBM Developer ospita un'ampia gamma di risorse, strumenti e conversazioni con esperti in materia che aiutano gli sviluppatori a costruire e rafforzare le competenze nell'ambito del open source, dell'intelligenza artificiale e in molti altri campi.
 
-Tra le varie risorse disponibili è presente il Machine Asset eXchange (MAX) un catalogo di modelli di deep learning gratuiti e all'avanguardia per domini applicativi comuni, come
-l'elaborazione di testi, immagini, audio e video. I modelli su MAX sono stati studiati, pre-addestrati, impacchettati e pubblicati come immagini di container Docker e sono pronti
-per essere distribuiti in ambienti locali o cloud utilizzando Kubernetes. L'immagine Docker contiene il codice eseguibile con le istruzioni necessarie per poter creare
-un'applicazione in grado di eseguire i modelli di machine learning utili al progetto. In realtà attraverso Docker è possibile creare un qualsiasi tipo di applicazione, a partire da
-un semplice programma fino ad arrivare anche ad veri e propri sistemi operativi, quali Ubuntu, Windows ecc… Per non dilungarsi troppo nella spiegazione e nel funzionamento di Docker
-si procede con la descrizione dei modelli utilizzati nel progetto finale, rimandando ad un breve approfondimento su Docker nella sezione successiva.
-Quindi, concentrandosi sul obiettivo del intero sistema, cioè quello di creare un database di immagini alle quali attribuire una didascalia e riconoscere ciò che è presente in essa, è
-importante descrivere i modelli scelti per raggiungere il risultati richiesti. Il primo modello che si vuole approfondire è relativo all'operazione più semplice, cioè alla
-generazione di una breve frase descrittiva dell'ambiente catturato dall'immagine. In particolare il modello è in grado di generare la frase attraverso una rete neurale convoluzionale,
-attingendo da un vocabolario fisso salvato in un dataset. Il secondo modello utilizzato svolge un'operazione più complessa, infatti è in grado di riconoscere gli oggetti e le persone
-nella foto e crea una cornice (bouding box) per metterli in evidenza.
-Riassumendo tutti i passaggi, il sistema cattura un'immagine, la trasmette ai due modelli sopra descritti e infine salva l'immagine originale, quella con la bouding box e un
-file di testo in cui è salvata la didascalia.
+Tra le varie risorse disponibili è presente il Machine Asset eXchange (MAX) un catalogo di modelli di deep learning gratuiti e all'avanguardia per domini applicativi comuni, come l'elaborazione di testi, immagini, audio e video. I modelli su MAX sono stati studiati, pre-addestrati, impacchettati e pubblicati come immagini di container Docker e sono pronti per essere distribuiti in ambienti locali o cloud utilizzando Kubernetes. L'immagine Docker contiene il codice eseguibile con le istruzioni necessarie per poter creare un'applicazione in grado di eseguire i modelli di machine learning utili al progetto. In realtà attraverso Docker è possibile creare un qualsiasi tipo di applicazione, a partire da un semplice programma fino ad arrivare anche ad veri e propri sistemi operativi, quali Ubuntu, Windows ecc… Per non dilungarsi troppo nella spiegazione e nel funzionamento di Docker si procede con la descrizione dei modelli utilizzati nel progetto finale, rimandando ad un breve approfondimento su Docker nella sezione successiva.
+Quindi, concentrandosi sul obiettivo del intero sistema, cioè quello di creare un database di immagini alle quali attribuire una didascalia e riconoscere ciò che è presente in essa, è importante descrivere i modelli scelti per raggiungere il risultati richiesti. Il primo modello che si vuole approfondire è relativo all'operazione più semplice, cioè alla generazione di una breve frase descrittiva dell'ambiente catturato dall'immagine. In particolare il modello è in grado di generare la frase attraverso una rete neurale convoluzionale, attingendo da un vocabolario fisso salvato in un dataset. Il secondo modello utilizzato svolge un'operazione più complessa, infatti è in grado di riconoscere gli oggetti e le persone nella foto e crea una cornice (bouding box) per metterli in evidenza.
+Riassumendo tutti i passaggi, il sistema cattura un'immagine, la trasmette ai due modelli sopra descritti e infine salva l'immagine originale, quella con la bouding box e un file di testo in cui è salvata la didascalia.
 
 \section{Docker}
-Come anticipato precedentemente, in questa sezione si vuole descrivere più in dettaglio il funzionamento di Docker che all'interno del sistema riveste un ruolo più marginale,
-seppur importante rispetto agli altri programmi presenti, infatti l'utilizzo di questo software è stato introdotto esclusivamente per poter utilizzare i modelli di machine learning
-descritti.
-Docker è una piattaforma di containerizzazione open source che consente agli sviluppatori di impacchettare le applicazioni in container, cioè componenti eseguibili standardizzati
-che combinano il codice sorgente delle applicazioni con le librerie e le dipendenze del sistema operativo (SO) necessarie per eseguire tale codice in qualsiasi ambiente.
-Docker è essenzialmente un toolkit che permette di creare, implementare, eseguire, aggiornare e arrestare i container utilizzando dei semplici comandi e un'automazione che consente
-di risparmiare lavoro tramite un'unica API (Application Programming Interface).
+Come anticipato precedentemente, in questa sezione si vuole descrivere più in dettaglio il funzionamento di Docker che all'interno del sistema riveste un ruolo più marginale, seppur importante rispetto agli altri programmi presenti, infatti l'utilizzo di questo software è stato introdotto esclusivamente per poter utilizzare i modelli di machine learning descritti.
+Docker è una piattaforma di containerizzazione open source che consente agli sviluppatori di impacchettare le applicazioni in container, cioè componenti eseguibili standardizzati che combinano il codice sorgente delle applicazioni con le librerie e le dipendenze del sistema operativo (SO) necessarie per eseguire tale codice in qualsiasi ambiente.
+Docker è essenzialmente un toolkit che permette di creare, implementare, eseguire, aggiornare e arrestare i container utilizzando dei semplici comandi e un'automazione che consente di risparmiare lavoro tramite un'unica API (Application Programming Interface).
 
 \begin{figure}[ht]
     \centering
@@ -34,15 +18,8 @@ di risparmiare lavoro tramite un'unica API (Application Programming Interface).
 \end{figure}
 
 \section{Alcuni loro vantaggi}
-I container sono resi possibili dalle funzionalità di virtualizzazione e isolamento dei processi integrate nel kernel Linux. Queste funzionalità consentono a più componenti
-applicativi di condividere le risorse di una singola istanza del sistema operativo host, praticamente nello stesso modo in cui un hypervisor (virtual machine monitor) abilita più
-virtual machine (VM) a condividere CPU, memoria e altre risorse di un singolo server hardware. Di conseguenza, la tecnologia di container offre tutte le funzionalità e i vantaggi
-delle VM, quali ad esempio, l'isolamento delle applicazioni e una scalabilità efficiente, ma sono presenti altri importanti vantaggi aggiuntivi che le VM non offrono. Il primo si tratta di
-un peso più leggero in termini di spazio di memoria: a differenza delle VM, i container non portano il payload di un intero hypervisor o di un'intera istanza del sistema operativo;
-includono solo i processi e le dipendenze del sistema operativo necessarie per eseguire il codice. Le dimensioni dei container sono misurate in megabyte (piuttosto che in gigabyte
-per alcune VM), utilizzano meglio la capacità hardware e hanno dei tempi di avvio più rapidi. Il secondo vantaggio riguarda la maggior efficienza delle risorse: con i container
-infatti si può eseguire diverse volte tutte le copie di un'applicazione sullo stesso hardware. Infine l'ultimo è relativo all'aumento della produttività degli sviluppatori: rispetto
-alle VM, è possibile implementare, eseguire il provisioning e riavviare i container in modo più veloce e facile.
+I container sono resi possibili dalle funzionalità di virtualizzazione e isolamento dei processi integrate nel kernel Linux. Queste funzionalità consentono a più componenti applicativi di condividere le risorse di una singola istanza del sistema operativo host, praticamente nello stesso modo in cui un hypervisor (virtual machine monitor) abilita più virtual machine (VM) a condividere CPU, memoria e altre risorse di un singolo server hardware. Di conseguenza, la tecnologia di container offre tutte le funzionalità e i vantaggi
+delle VM, quali ad esempio, l'isolamento delle applicazioni e una scalabilità efficiente, ma sono presenti altri importanti vantaggi aggiuntivi che le VM non offrono. Il primo si tratta di un peso più leggero in termini di spazio di memoria: a differenza delle VM, i container non portano il payload di un intero hypervisor o di un'intera istanza del sistema operativo; includono solo i processi e le dipendenze del sistema operativo necessarie per eseguire il codice. Le dimensioni dei container sono misurate in megabyte (piuttosto che in gigabyte per alcune VM), utilizzano meglio la capacità hardware e hanno dei tempi di avvio più rapidi. Il secondo vantaggio riguarda la maggior efficienza delle risorse: con i container infatti si può eseguire diverse volte tutte le copie di un'applicazione sullo stesso hardware. Infine l'ultimo è relativo all'aumento della produttività degli sviluppatori: rispetto alle VM, è possibile implementare, eseguire il provisioning e riavviare i container in modo più veloce e facile.
 
 \begin{figure}[!ht]
     \centering
@@ -53,32 +30,16 @@ alle VM, è possibile implementare, eseguire il provisioning e riavviare i conta
 \section{Strumenti e termini di Docker}
 In questa sezione si vanno a descrivere i principali strumenti e termini che sono stati necessari al fine di capire il funzionamento e l'utilizzo di Docker.
     \begin{itemize}
-        \item DockerFile \\ Ogni container Docker inizia con un semplice file di testo contenente le istruzioni relative a come creare l'immagine container Docker. DockerFile
-        automatizza il processo di creazione di immagini Docker. È essenzialmente un elenco di istruzioni CLI (Command-Line Interface) che verrà eseguito dal motore Docker per
-        assemblare l'immagine.
+        \item DockerFile \\ Ogni container Docker inizia con un semplice file di testo contenente le istruzioni relative a come creare l'immagine container Docker. DockerFile automatizza il processo di creazione di immagini Docker. È essenzialmente un elenco di istruzioni CLI (Command-Line Interface) che verrà eseguito dal motore Docker per assemblare l'immagine.
 
-        \item Immagini Docker \\ Le immagini Docker contengono il codice sorgente dell'applicazione eseguibile nonché tutti gli strumenti, le librerie e le dipendenze di cui
-        il codice dell'applicazione ha bisogno per l'esecuzione come container. È possibile creare un'immagine Docker da zero, ma la maggior parte degli sviluppatori le estrae
-        da repository comuni. Una singola immagine può essere la base per creare più immagini Docker, infatti esse sono formate da livelli a ciascuno dei quali corrisponde a una
-        versione. Ogni qualvolta uno sviluppatore apporta modifiche all'immagine, viene creato un nuovo livello superiore che sostituisce quello precedente come versione corrente
-        dell'immagine. I livelli precedenti vengono salvati per il rollback o per essere riutilizzati in altri progetti. Ogni volta che viene creato un container da un'immagine
-        Docker, viene creato un ulteriore nuovo livello denominato livello container. Le modifiche apportate al container, come l'aggiunta o l'eliminazione di file, vengono salvate
-        solo nel livello container ed esistono solo mentre il container è in esecuzione. Questo processo di creazione di immagini iterativo consente una maggiore efficienza
-        complessiva in quanto una singola immagine di base permette di eseguire più istanze container dal vivo, sfruttando uno stack comune.
+        \item Immagini Docker \\ Le immagini Docker contengono il codice sorgente dell'applicazione eseguibile nonché tutti gli strumenti, le librerie e le dipendenze di cui il codice dell'applicazione ha bisogno per l'esecuzione come container. È possibile creare un'immagine Docker da zero, ma la maggior parte degli sviluppatori le estrae da repository comuni. Una singola immagine può essere la base per creare più immagini Docker, infatti esse sono formate da livelli a ciascuno dei quali corrisponde a una versione. Ogni qualvolta uno sviluppatore apporta modifiche all'immagine, viene creato un nuovo livello superiore che sostituisce quello precedente come versione corrente
+        dell'immagine. I livelli precedenti vengono salvati per il rollback o per essere riutilizzati in altri progetti. Ogni volta che viene creato un container da un'immagine Docker, viene creato un ulteriore nuovo livello denominato livello container. Le modifiche apportate al container, come l'aggiunta o l'eliminazione di file, vengono salvate solo nel livello container ed esistono solo mentre il container è in esecuzione. Questo processo di creazione di immagini iterativo consente una maggiore efficienza complessiva in quanto una singola immagine di base permette di eseguire più istanze container dal vivo, sfruttando uno stack comune.
 
-        \item Container Docker \\ Un container racchiude tutto il codice e le dipendenze di un'applicazione in un formato standard che ne consente l'esecuzione rapida e affidabile
-        in tutti gli ambienti di elaborazione. È eseguibile, leggero e autonomo ed include il necessario per l'esecuzione di un'applicazione, comprese le librerie, gli strumenti
-        di sistema, il codice e il runtime.
+        \item Container Docker \\ Un container racchiude tutto il codice e le dipendenze di un'applicazione in un formato standard che ne consente l'esecuzione rapida e affidabile in tutti gli ambienti di elaborazione. È eseguibile, leggero e autonomo ed include il necessario per l'esecuzione di un'applicazione, comprese le librerie, gli strumenti di sistema, il codice e il runtime.
 
-        \item Docker Hub \\ Docker Hub è il repository pubblico di immagini Docker che si definisce "la più grande libreria e community al mondo di immagini container". Contiene più
-        di 100.000 immagini container provenienti da vendor di software commerciale, progetti open-source e singoli sviluppatori. Include immagini che sono state prodotte da Docker,
-        immagini certificate appartenenti al Docker Trusted Registry e molte migliaia di altre immagini. Tutti gli utenti di Docker Hub possono condividere a piacimento le loro
-        immagini. Possono anche scaricare immagini di base predefinite dal filesystem di Docker da utilizzare come punto di partenza per qualsiasi progetto di containerizzazione.
+        \item Docker Hub \\ Docker Hub è il repository pubblico di immagini Docker che si definisce "la più grande libreria e community al mondo di immagini container". Contiene più di 100.000 immagini container provenienti da vendor di software commerciale, progetti open-source e singoli sviluppatori. Include immagini che sono state prodotte da Docker, immagini certificate appartenenti al Docker Trusted Registry e molte migliaia di altre immagini. Tutti gli utenti di Docker Hub possono condividere a piacimento le loro immagini. Possono anche scaricare immagini di base predefinite dal filesystem di Docker da utilizzare come punto di partenza per qualsiasi progetto di containerizzazione.
 
-        \item Daemon Docker \\ Il daemon Docker è un servizio che viene eseguito sul proprio sistema operativo, (come Microsoft Windows, Apple MacOS o iOS) il quale crea e gestisce
-        le immagini Docker utilizzando i comandi dal client ed agendo come centro di controllo della implementazione di Docker.
+        \item Daemon Docker \\ Il daemon Docker è un servizio che viene eseguito sul proprio sistema operativo, (come Microsoft Windows, Apple MacOS o iOS) il quale crea e gestisce le immagini Docker utilizzando i comandi dal client ed agendo come centro di controllo della implementazione di Docker.
 
-        \item Registro Docker \\ Un registro Docker è un sistema di storage e distribuzione open-source scalabile per immagini Docker. Il registro consente di tracciare le versioni
-        delle immagini nelle repository, utilizzando l'assegnazione di tag per l'identificazione. Tale operazione viene eseguita utilizzando git, uno strumento di controllo delle
-        versioni.
+        \item Registro Docker \\ Un registro Docker è un sistema di storage e distribuzione open-source scalabile per immagini Docker. Il registro consente di tracciare le versioni delle immagini nelle repository, utilizzando l'assegnazione di tag per l'identificazione. Tale operazione viene eseguita utilizzando git, uno strumento di controllo delle versioni.
     \end{itemize}
