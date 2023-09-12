@@ -1,22 +1,12 @@
 
 \chapter{Machine Learning}\label{cha:introML}
-I nuovi trend del digitale, in particolar modo l'avvento dell'Industrial IoT, hanno rapidamente cambiato il volto delle industrie di ogni settore e dimensione a tal punto che per
-indicare questo cambiamento, si parla apertamente di Smart Manufacturing e Industria 4.0. L'aspetto fondamentale di una fabbrica intelligente è che i processi di produzione sono
-connessi alla Rete: macchine industriali, interfacce software e componenti comunicano tra loro costantemente, inviando dati digitali in tempo reale sul funzionamento dei propri
-parametri di riferimento. Questo crescente volume di dati può essere impiegato per ottimizzare il processo di produzione, ad esempio nell'ambito del controllo qualità dei prodotti,
-ma i dati che fuoriescono dalle macchine e apparecchiature industriali, per essere realmente utili, devono essere aggregati e codificati, per scoprire eventuali correlazioni tra
-loro e prendere le decisioni più opportune. Un compito decisamente pesante per l'occhio umano o anche per un'intera squadra di Data scientist, specialmente in un ambito come quello
-industriale, in cui la rapidità delle decisioni può fare la differenza. È qui che entra in gioco il machine learning che sta assumendo una crescente importanza in ambito industriale.
+L'avvento dell'Industrial IoT ha rapidamente cambiato il volto delle industrie di ogni settore e dimensione a tal punto che per indicare questo cambiamento, si parla apertamente di Smart Manufacturing e Industria 4.0. L'aspetto fondamentale di una fabbrica intelligente è che i processi di produzione siano
+connessi alla Rete, cioè macchine industriali, interfacce software e componenti comunicano costantemente tra loro, inviando dati digitali in tempo reale sul funzionamento. 
+
+Questo crescente volume di dati può essere impiegato per ottimizzare i processi di produzione, ad esempio nell'ambito del controllo qualità dei prodotti, solo nel momento in cui questa mole di dati viene aggregata e codificata per scoprire eventuali correlazioni tra loro, altrimenti risulterebbe poco utile al fine di fornire informazioni che permettono di prendere delle decisioni. Un compito decisamente pesante per l'occhio umano o anche per un'intera squadra di Data scientist, specialmente in un ambito come quello industriale, in cui la rapidità delle decisioni può fare la differenza. È qui, quindi che entra in gioco il machine learning che sta assumendo una sempre più crescente importanza in ambito industriale.
 
 \section{Che cos'è il machine learning?}
-Noto anche come apprendimento automatico e una parte dell'Intelligenza artificiale, il machine learning è un metodo di analisi dati che automatizza la costruzione di modelli analitici.
-Si basa sull'idea che i sistemi (le macchine) possano imparare dai dati a disposizione, così da identificare modelli autonomamente e prendere decisioni con un intervento umano
-ridotto al minimo. Dal momento che per “imparare” i software di machine learning hanno necessità di grandi quantità di dati, si tratta di una tecnologia che si sposa benissimo con
-lo Smart Manufacturing che è capace di produrre enormi volumi di bytes. In questo senso una soluzione di machine learning ad esempio è in grado di utilizzare i flussi di dati a
-disposizione per insegnare al proprio algoritmo che cosa aspettarsi dalle macchine di produzione che sta monitorando. In questo modo il software può prendere le decisioni più
-opportune in un dato momento e in base a determinate circostanze, senza bisogno di una nuova riscrittura fisica di codice da parte di un programmatore “umano”. Dal momento che si
-parla di machine learning, cioè di apprendimento, è bene chiarire che gli algoritmi vanno opportunamente “allenati” prima di operare in un reale contesto industriale, grazie
-all'utilizzo di appositi dati di addestramento.
+Il Machine Learnin, noto anche come apprendimento automatico e una parte dell'Intelligenza artificiale, è un metodo di analisi dati che automatizza la costruzione di modelli analitici. Si basa sull'idea che i sistemi (le macchine) possano imparare dai dati a disposizione, così da identificare modelli autonomamente e prendere decisioni con un intervento umano ridotto al minimo. Dal momento che per “imparare” i software di machine learning hanno necessità di grandi quantità di dati, si tratta di una tecnologia che si sposa benissimo con lo Smart Manufacturing che è capace di produrre enormi volumi di bytes. In questo senso una soluzione di machine learning ad esempio è in grado di utilizzare i flussi di dati a disposizione per insegnare al proprio algoritmo che cosa aspettarsi dalle macchine di produzione che sta monitorando. In questo modo il software può prendere le decisioni più opportune in un dato momento e in base a determinate circostanze, senza bisogno di una nuova riscrittura fisica di codice da parte di un programmatore “umano”. Dal momento che si parla di machine learning, cioè di apprendimento, è bene chiarire che gli algoritmi vanno opportunamente “allenati” prima di operare in un reale contesto industriale, grazie all'utilizzo di appositi dati di addestramento. \cite{internet4thingsML}
 
 \begin{figure}[ht]
     \centering
@@ -26,21 +16,15 @@ all'utilizzo di appositi dati di addestramento.
     \caption{principali approcci di apprendimento per una rete di macchine learning}\label{ML}
 \end{figure}
 
-Oggigiorno esistono due principali approcci per l'apprendimento, il machine learning supervisionato e quello non supervisionato. La differenza tra queste due classi viene definita
-dal modo in cui ciascun algoritmo apprende dai dati per fare previsioni.
-Nel machine learning supervisionato gli algoritmi vengono guidati da un data scientist che agisce ed insegna all'algoritmo i risultati da generare. Esattamente come un bambino
-impara a identificare i frutti memorizzandoli in un libro illustrato, nel machine learning supervisionato l'algoritmo apprende da un set di dati già etichettato e con un output
-predefinito. Gli algoritmi di regressione lineare e logistica, di classificazione multiclasse e le macchine a vettori di supporto sono alcuni esempi di machine learning supervisionato.
-Nel machine learning non supervisionato si utilizza un approccio più indipendente, in cui un computer impara a identificare processi e schemi complessi senza la guida attenta e
-costante di una persona. Questo approccio implica una formazione basata su dati privi di etichette e per i quali non è stato definito un output specifico. Riprendendo l'esempio
-precedente, l'utilizzo di questa tecnica è paragonabile ad un bambino che impara a identificare i frutti osservando i colori e gli schemi, anziché memorizzando i nomi con l'aiuto
-di un insegnante. Il bambino cercherà le somiglianze tra le immagini e le suddividerà in gruppi, assegnando a ciascun gruppo la nuova etichetta corrispondente. Gli algoritmi di
-clustering k-means, l'analisi di componenti principali e indipendenti e le regole di associazione sono esempi di machine learning non supervisionato.
+Oggigiorno esistono due principali approcci per l'apprendimento, il machine learning supervisionato e quello non supervisionato. La differenza tra queste due classi viene definita dal modo in cui ciascun algoritmo apprende dai dati per fare previsioni.
+Nel machine learning supervisionato gli algoritmi vengono guidati da un data scientist che agisce ed insegna all'algoritmo i risultati da generare. Esattamente come un bambino impara a identificare i frutti memorizzandoli in un libro illustrato, nel machine learning supervisionato l'algoritmo apprende da un set di dati già etichettato e con un output predefinito. Gli algoritmi di regressione lineare e logistica, di classificazione multiclasse e le macchine a vettori di supporto sono alcuni esempi di machine learning supervisionato. \cite{ibm_regressione} \cite{intelliartifitalia} \cite{maggioli} 
+Nel machine learning non supervisionato si utilizza un approccio più indipendente, in cui un computer impara a identificare processi e schemi complessi senza la guida attenta e costante di una persona. Questo approccio implica una formazione basata su dati privi di etichette e per i quali non è stato definito un output specifico. Riprendendo l'esempio precedente, l'utilizzo di questa tecnica è paragonabile ad un bambino che impara a identificare i frutti osservando i colori e gli schemi, anziché memorizzando i nomi con l'aiuto di un insegnante. Il bambino cercherà le somiglianze tra le immagini e le suddividerà in gruppi, assegnando a ciascun gruppo la nuova etichetta corrispondente. Gli algoritmi di
+clustering k-means, l'analisi di componenti principali e indipendenti e le regole di associazione sono esempi di machine learning non supervisionato. \cite{maggioliClutering} \cite{paolapozzolo}
 
 \section{Alcune applicazioni in ambito industriale}
 Una prima applicazione che in genere viene presentata per spiegare cos'è il machine learning è la manutenzione predittiva, che tramite l'impiego della sensoristica IoT, è possibile
 avere a disposizione dati grezzi sui diversi parametri di funzionamento delle macchine industriali (ad esempio temperatura, consumo di energia, oscillazioni, ecc). Questi dati
-grezzi sono poi analizzati dal software di machine learning che, grazie all'addestramento precedentemente ricevuto, è in grado di catturare le correlazioni esistenti tra i diversi
+grezzi vengono poi analizzati dal software di machine learning che, grazie all'addestramento precedentemente ricevuto, è in grado di catturare le correlazioni esistenti tra i diversi
 parametri, arrivando così a comprendere se una parte dell'apparecchiatura deve essere sostituita o la sua probabilità di guasto nel medio termine. All'aumentare della quantità di
 dati e dei casi esaminati, il software basato sul machine learning è in grado migliorare le sue prestazioni e fornire previsioni più accurate. Tutto questo, come si può intuire
 facilmente, cambia radicalmente il modo tradizionale di organizzare la manutenzione industriale, che tipicamente è stata organizzata a intervalli temporali regolari, senza avere
@@ -71,8 +55,8 @@ della catena produttiva reale.
 
 \begin{figure}[ht]
     \centering
-    \includegraphics[width=0.2\textwidth]{03_capitoli/Cap3/IMM/05_ML}
+    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap3/IMM/05_ML}
     \qquad\qquad
-    \includegraphics[width=0.2\textwidth]{03_capitoli/Cap3/IMM/06_ML}
+    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap3/IMM/06_ML}
     \caption{Esempi di applicazione del Machine Learning}\label{Esempi}
 \end{figure}
