@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  8 SEP 2023 11:35
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  12 SEP 2023 11:27
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -739,83 +739,109 @@ LaTeX Warning: Citation `bnova' on page 7 undefined on input line 14.
 <03_capitoli/Cap1/IMM/01/04_SM.jpeg, id=48, 59.22125pt x 55.20625pt>
 File: 03_capitoli/Cap1/IMM/01/04_SM.jpeg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/01/04_SM.jpeg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/04_SM.jpeg  used on input line 28.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/04_SM.jpeg  used on input line 34.
 (pdftex.def)             Requested size: 51.21808pt x 47.74683pt.
 <03_capitoli/Cap1/IMM/01/06_SC.jpeg, id=49, 444.15938pt x 444.15938pt>
 File: 03_capitoli/Cap1/IMM/01/06_SC.jpeg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/01/06_SC.jpeg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/06_SC.jpeg  used on input line 44.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/06_SC.jpeg  used on input line 50.
 (pdftex.def)             Requested size: 179.2555pt x 179.25327pt.
 <03_capitoli/Cap1/IMM/01/07_SB.jpg, id=50, 1003.1076pt x 676.929pt>
 File: 03_capitoli/Cap1/IMM/01/07_SB.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/01/07_SB.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/07_SB.jpg  used on input line 46.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/07_SB.jpg  used on input line 52.
 (pdftex.def)             Requested size: 230.46576pt x 155.52513pt.
  [8 <./03_capitoli/Cap1/IMM/01/04_SM.jpeg>]
 <03_capitoli/Cap1/IMM/01/08_SH.jpeg, id=54, 738.76pt x 542.025pt>
 File: 03_capitoli/Cap1/IMM/01/08_SH.jpeg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/01/08_SH.jpeg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/08_SH.jpeg  used on input line 63.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/08_SH.jpeg  used on input line 68.
 (pdftex.def)             Requested size: 153.64644pt x 112.7286pt.
 <03_capitoli/Cap1/IMM/01/10_SMo.jpg, id=55, 625.33624pt x 516.93124pt>
 File: 03_capitoli/Cap1/IMM/01/10_SMo.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/01/10_SMo.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/10_SMo.jpg  used on input line 65.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/10_SMo.jpg  used on input line 70.
 (pdftex.def)             Requested size: 153.64644pt x 127.00815pt.
  [9 <./03_capitoli/Cap1/IMM/01/06_SC.jpeg> <./03_capitoli/Cap1/IMM/01/07_SB.jpg> <./03_capitoli/Cap1/IMM/01/08_SH.jpeg> <./03_capitoli/Cap1/IMM/01/10_SMo.jpg>]
 <03_capitoli/Cap1/IMM/01/11_SA.jpeg, id=59, 3254.1575pt x 2039.62pt>
 File: 03_capitoli/Cap1/IMM/01/11_SA.jpeg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/01/11_SA.jpeg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/11_SA.jpeg  used on input line 75.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/11_SA.jpeg  used on input line 80.
 (pdftex.def)             Requested size: 204.85672pt x 128.37848pt.
 <03_capitoli/Cap1/IMM/01/12_SA.png, id=60, 782.925pt x 671.50874pt>
 File: 03_capitoli/Cap1/IMM/01/12_SA.png Graphic file (type png)
 <use 03_capitoli/Cap1/IMM/01/12_SA.png>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/12_SA.png  used on input line 77.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/01/12_SA.png  used on input line 82.
 (pdftex.def)             Requested size: 204.85672pt x 175.69476pt.
+
+
+LaTeX Warning: Citation `bnova' on page 10 undefined on input line 94.
+
 <03_capitoli/Cap1/IMM/02/01_RFID.jpeg, id=61, 318.18875pt x 159.59625pt>
 File: 03_capitoli/Cap1/IMM/02/01_RFID.jpeg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/02/01_RFID.jpeg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/01_RFID.jpeg  used on input line 102.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/01_RFID.jpeg  used on input line 98.
 (pdftex.def)             Requested size: 204.85672pt x 102.75005pt.
 <03_capitoli/Cap1/IMM/02/02_RFID.jpg, id=62, 702.625pt x 361.35pt>
 File: 03_capitoli/Cap1/IMM/02/02_RFID.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/02/02_RFID.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/02_RFID.jpg  used on input line 104.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/02_RFID.jpg  used on input line 100.
 (pdftex.def)             Requested size: 204.85672pt x 105.35674pt.
- [10 <./03_capitoli/Cap1/IMM/01/11_SA.jpeg> <./03_capitoli/Cap1/IMM/01/12_SA.png> <./03_capitoli/Cap1/IMM/02/01_RFID.jpeg> <./03_capitoli/Cap1/IMM/02/02_RFID.jpg>]
+[10 <./03_capitoli/Cap1/IMM/01/11_SA.jpeg> <./03_capitoli/Cap1/IMM/01/12_SA.png> <./03_capitoli/Cap1/IMM/02/01_RFID.jpeg> <./03_capitoli/Cap1/IMM/02/02_RFID.jpg>]
+
+LaTeX Warning: Citation `bnova' on page 11 undefined on input line 110.
+
 <03_capitoli/Cap1/IMM/02/03_Sensors.jpg, id=68, 566.115pt x 402.50375pt>
 File: 03_capitoli/Cap1/IMM/02/03_Sensors.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/02/03_Sensors.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/03_Sensors.jpg  used on input line 156.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/03_Sensors.jpg  used on input line 131.
 (pdftex.def)             Requested size: 204.85672pt x 145.65051pt.
 <03_capitoli/Cap1/IMM/02/05_Sensors.jpg, id=69, 423.83344pt x 249.93375pt>
 File: 03_capitoli/Cap1/IMM/02/05_Sensors.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/02/05_Sensors.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/05_Sensors.jpg  used on input line 160.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/05_Sensors.jpg  used on input line 135.
 (pdftex.def)             Requested size: 204.85672pt x 120.80203pt.
- [11 <./03_capitoli/Cap1/IMM/02/03_Sensors.jpg> <./03_capitoli/Cap1/IMM/02/05_Sensors.jpg>]
+[11 <./03_capitoli/Cap1/IMM/02/03_Sensors.jpg> <./03_capitoli/Cap1/IMM/02/05_Sensors.jpg>]
+
+LaTeX Warning: Citation `Fortinet' on page 12 undefined on input line 172.
+
 <03_capitoli/Cap1/IMM/02/07_Dispo.png, id=74, 1204.5pt x 767.86874pt>
 File: 03_capitoli/Cap1/IMM/02/07_Dispo.png Graphic file (type png)
 <use 03_capitoli/Cap1/IMM/02/07_Dispo.png>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/07_Dispo.png  used on input line 219.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/07_Dispo.png  used on input line 185.
 (pdftex.def)             Requested size: 358.50317pt x 228.54631pt.
- [12] [13 <./03_capitoli/Cap1/IMM/02/07_Dispo.png (PNG copy)>]
+[12] [13 <./03_capitoli/Cap1/IMM/02/07_Dispo.png (PNG copy)>]
 <03_capitoli/Cap1/IMM/02/09_CS.jpg, id=81, 1606.0pt x 1071.00125pt>
 File: 03_capitoli/Cap1/IMM/02/09_CS.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/02/09_CS.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/09_CS.jpg  used on input line 263.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/09_CS.jpg  used on input line 231.
 (pdftex.def)             Requested size: 204.85672pt x 136.60396pt.
+
+
+LaTeX Warning: Citation `ibm' on page 14 undefined on input line 235.
+
+
+LaTeX Warning: Citation `bnova' on page 14 undefined on input line 236.
+
 <03_capitoli/Cap1/IMM/02/10_BigData.jpg, id=82, 471.26062pt x 471.26062pt>
 File: 03_capitoli/Cap1/IMM/02/10_BigData.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap1/IMM/02/10_BigData.jpg>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/10_BigData.jpg  used on input line 290.
-(pdftex.def)             Requested size: 179.2555pt x 179.25348pt.
- [14 <./03_capitoli/Cap1/IMM/02/09_CS.jpg> <./03_capitoli/Cap1/IMM/02/10_BigData.jpg>]
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/10_BigData.jpg  used on input line 244.
+(pdftex.def)             Requested size: 128.0374pt x 128.03305pt.
+
+LaTeX Warning: Citation `oci' on page 14 undefined on input line 248.
+
+
+LaTeX Warning: Citation `tableau' on page 14 undefined on input line 248.
+
+
+LaTeX Warning: Citation `bnova' on page 14 undefined on input line 249.
+
+[14 <./03_capitoli/Cap1/IMM/02/09_CS.jpg> <./03_capitoli/Cap1/IMM/02/10_BigData.jpg>]
 <03_capitoli/Cap1/IMM/02/11_BigData.png, id=86, 469.2732pt x 281.853pt>
 File: 03_capitoli/Cap1/IMM/02/11_BigData.png Graphic file (type png)
 <use 03_capitoli/Cap1/IMM/02/11_BigData.png>
-Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/11_BigData.png  used on input line 306.
+Package pdftex.def Info: 03_capitoli/Cap1/IMM/02/11_BigData.png  used on input line 253.
 (pdftex.def)             Requested size: 409.72125pt x 246.09607pt.
 ) [15 <./03_capitoli/Cap1/IMM/02/11_BigData.png>] (03_capitoli/Cap2/capitolo2.tex
 Capitolo 2.
@@ -832,10 +858,24 @@ Package pdftex.def Info: 03_capitoli/Cap2/IMM/02_MQTT.png  used on input line 9.
 <03_capitoli/Cap2/IMM/03_Funz.png, id=94, 301.125pt x 168.63pt>
 File: 03_capitoli/Cap2/IMM/03_Funz.png Graphic file (type png)
 <use 03_capitoli/Cap2/IMM/03_Funz.png>
-Package pdftex.def Info: 03_capitoli/Cap2/IMM/03_Funz.png  used on input line 22.
+Package pdftex.def Info: 03_capitoli/Cap2/IMM/03_Funz.png  used on input line 23.
 (pdftex.def)             Requested size: 256.07481pt x 143.41592pt.
-[16 <./03_capitoli/Cap2/IMM/01_MQTT.jpg> <./03_capitoli/Cap2/IMM/02_MQTT.png>] [17 <./03_capitoli/Cap2/IMM/03_Funz.png>]) [18] (03_capitoli/Cap3/capitolo3.tex
+[16 <./03_capitoli/Cap2/IMM/01_MQTT.jpg> <./03_capitoli/Cap2/IMM/02_MQTT.png>]
+
+LaTeX Warning: Citation `cognex' on page 17 undefined on input line 35.
+
+
+LaTeX Warning: Citation `internet4thingsMQTT' on page 17 undefined on input line 37.
+
+[17 <./03_capitoli/Cap2/IMM/03_Funz.png>]
+
+LaTeX Warning: Citation `internet4thingsMQTT' on page 18 undefined on input line 50.
+
+) [18] (03_capitoli/Cap3/capitolo3.tex
 Capitolo 3.
+
+LaTeX Warning: Citation `internet4thingsML' on page 19 undefined on input line 9.
+
 <03_capitoli/Cap3/IMM/02_ML.png, id=107, 578.16pt x 337.26pt>
 File: 03_capitoli/Cap3/IMM/02_ML.png Graphic file (type png)
 <use 03_capitoli/Cap3/IMM/02_ML.png>
@@ -846,22 +886,37 @@ File: 03_capitoli/Cap3/IMM/03_ML.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap3/IMM/03_ML.jpg>
 Package pdftex.def Info: 03_capitoli/Cap3/IMM/03_ML.jpg  used on input line 15.
 (pdftex.def)             Requested size: 204.85672pt x 115.40118pt.
+
+LaTeX Warning: Citation `ibm_regressione' on page 19 undefined on input line 20.
+
+
+LaTeX Warning: Citation `intelliartifitalia' on page 19 undefined on input line 20.
+
+
+LaTeX Warning: Citation `maggioli' on page 19 undefined on input line 20.
+
+
+LaTeX Warning: Citation `maggioliClutering' on page 19 undefined on input line 22.
+
+
+LaTeX Warning: Citation `paolapozzolo' on page 19 undefined on input line 22.
+
 [19 <./03_capitoli/Cap3/IMM/02_ML.png> <./03_capitoli/Cap3/IMM/03_ML.jpg>]
 <03_capitoli/Cap3/IMM/04_Manu.png, id=113, 752.8125pt x 300.12125pt>
 File: 03_capitoli/Cap3/IMM/04_Manu.png Graphic file (type png)
 <use 03_capitoli/Cap3/IMM/04_Manu.png>
-Package pdftex.def Info: 03_capitoli/Cap3/IMM/04_Manu.png  used on input line 29.
+Package pdftex.def Info: 03_capitoli/Cap3/IMM/04_Manu.png  used on input line 36.
 (pdftex.def)             Requested size: 307.2929pt x 122.51012pt.
 <03_capitoli/Cap3/IMM/05_ML.jpg, id=114, 519.44063pt x 371.13657pt>
 File: 03_capitoli/Cap3/IMM/05_ML.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap3/IMM/05_ML.jpg>
-Package pdftex.def Info: 03_capitoli/Cap3/IMM/05_ML.jpg  used on input line 42.
-(pdftex.def)             Requested size: 102.42836pt x 73.18399pt.
+Package pdftex.def Info: 03_capitoli/Cap3/IMM/05_ML.jpg  used on input line 49.
+(pdftex.def)             Requested size: 204.85672pt x 146.36798pt.
 <03_capitoli/Cap3/IMM/06_ML.png, id=115, 1204.5pt x 677.53125pt>
 File: 03_capitoli/Cap3/IMM/06_ML.png Graphic file (type png)
 <use 03_capitoli/Cap3/IMM/06_ML.png>
-Package pdftex.def Info: 03_capitoli/Cap3/IMM/06_ML.png  used on input line 44.
-(pdftex.def)             Requested size: 102.42836pt x 57.61523pt.
+Package pdftex.def Info: 03_capitoli/Cap3/IMM/06_ML.png  used on input line 51.
+(pdftex.def)             Requested size: 204.85672pt x 115.23047pt.
 ) [20 <./03_capitoli/Cap3/IMM/04_Manu.png>] (03_capitoli/Cap4/capitolo4.tex
 Capitolo 4.
 <03_capitoli/Cap4/IMM/01_DockerLogo.png, id=120, 280.04625pt x 131.49126pt>
@@ -869,10 +924,7 @@ File: 03_capitoli/Cap4/IMM/01_DockerLogo.png Graphic file (type png)
 <use 03_capitoli/Cap4/IMM/01_DockerLogo.png>
 Package pdftex.def Info: 03_capitoli/Cap4/IMM/01_DockerLogo.png  used on input line 16.
 (pdftex.def)             Requested size: 153.64644pt x 72.14584pt.
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [21 <./03_capitoli/Cap3/IMM/05_ML.jpg> <./03_capitoli/Cap3/IMM/06_ML.png>]
+[21 <./03_capitoli/Cap3/IMM/05_ML.jpg> <./03_capitoli/Cap3/IMM/06_ML.png>]
 <03_capitoli/Cap4/IMM/02_VMvsDock.jpg, id=125, 1927.2pt x 975.645pt>
 File: 03_capitoli/Cap4/IMM/02_VMvsDock.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap4/IMM/02_VMvsDock.jpg>
@@ -1016,12 +1068,8 @@ Capitolo 7.
 No file Boninsegna_Luca_2223.bbl.
 (06_allegati/allegati.tex
 Appendice A.
-[34
+) [34
 
-
-]
-Appendice B.
-) [35
 
 ] (Boninsegna_Luca_2223.aux)
 
@@ -1035,11 +1083,11 @@ Here is how much of TeX's memory you used:
  26709 multiletter control sequences out of 15000+600000
  519700 words of font info for 56 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 72i,7n,76p,1579b,559s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 72i,7n,76p,1499b,559s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Luca Boninsegna\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1095.pk><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on Boninsegna_Luca_2223.pdf (37 pages, 6047985 bytes).
+Output written on Boninsegna_Luca_2223.pdf (36 pages, 6046899 bytes).
 PDF statistics:
- 231 PDF objects out of 1000 (max. 8388607)
+ 225 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
  231 words of extra memory for PDF output out of 10000 (max. 10000000)
 

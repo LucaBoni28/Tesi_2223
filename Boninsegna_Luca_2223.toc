@@ -40,6 +40,3 @@
 \contentsline {chapter}{\numberline {A}Titolo primo allegato}{34}{}%
 \contentsline {section}{\numberline {A.1}Titolo}{34}{}%
 \contentsline {subsection}{\numberline {A.1.1}Sottotitolo}{34}{}%
-\contentsline {chapter}{\numberline {B}Titolo secondo allegato}{35}{}%
-\contentsline {section}{\numberline {B.1}Titolo}{35}{}%
-\contentsline {subsection}{\numberline {B.1.1}Sottotitolo}{35}{}%
