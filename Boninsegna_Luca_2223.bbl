@@ -1,0 +1,82 @@
+\begin{thebibliography}{10}
+
+\bibitem{bnova}
+{\sc bnova}, {\em "cos'è e come funziona l'iot"}.
+\newblock https://www.bnova.it/analytics/iot-internet-of-things/, 01/12/2021.
+\newblock Ultimo accesso 24/08/2023.
+
+\bibitem{cognex}
+{\sc cognex}, {\em Che cos'è l'opc ua e perchè è essenziae per l'automazione
+  industriale}.
+\newblock
+  https://www.cognex.com/it-it/blogs/machine-vision/why-opc-ua-is-essential-for-factory-automation,
+  2023.
+
+\bibitem{ICG}
+{\sc L.~Foundation}, {\em Image caption generator}.
+\newblock https://ml-exchange.org/models/max-image-caption-generator/, 2021.
+
+\bibitem{OD}
+\leavevmode\vrule height 2pt depth -1.6pt width 23pt, {\em Object detector}.
+\newblock https://ml-exchange.org/models/max-object-detector/, 2021.
+
+\bibitem{ibm}
+{\sc IBM}, {\em What is machine learning?}
+\newblock https://www.ibm.com/topics/machine-learning, 06/2023.
+
+\bibitem{IBMdocker}
+\leavevmode\vrule height 2pt depth -1.6pt width 23pt, {\em Cos'è docker?}
+\newblock https://www.ibm.com/it-it/topics/docker, 2023.
+
+\bibitem{ibm_regressione}
+\leavevmode\vrule height 2pt depth -1.6pt width 23pt, {\em Cos'è la
+  regressione logistica?}
+\newblock https://www.ibm.com/it-it/topics/logistic-regression, 25/07/2023.
+
+\bibitem{intelliartifitalia}
+{\sc IntelligenzaArtificialeItalia}, {\em Classificazione multiclasse con
+  python e keras deep learning}.
+\newblock
+  https://www.intelligenzaartificialeitalia.net/post/classificazione-multiclasse-con-python-e-keras-deep-learning,
+  2023.
+
+\bibitem{maggioliClutering}
+{\sc MaggioliDevelopers}, {\em Apprendimento non supervisionato – clustering
+  k-means}.
+\newblock
+  https://www.developersmaggioli.it/blog/apprendimento-non-supervisionato-clustering-k-means/,
+  04/07/2019.
+
+\bibitem{maggioli}
+\leavevmode\vrule height 2pt depth -1.6pt width 23pt, {\em Support-vector
+  machine}.
+\newblock https://www.developersmaggioli.it/blog/support-vector-machine/,
+  28/06/2019.
+
+\bibitem{oci}
+{\sc OCI}, {\em Che cosa sono i business analytics?}
+\newblock
+  https://www.oracle.com/it/business-analytics/what-is-business-analytics/,
+  25/07/2023.
+
+\bibitem{tableau}
+{\sc tableau}, {\em Cos'è la business intelligence? la tua guida alla bi e al
+  perché è importante}.
+\newblock https://www.tableau.com/it-it/learn/articles/business-intelligence,
+  25/07/2023.
+
+\bibitem{internet4thingsML}
+{\sc G.~Torchiani}, {\em Machine learning: cos'è e come usarlo nell'industria
+  4.0}.
+\newblock
+  https://www.internet4things.it/iot-library/il-machine-learning-a-servizio-di-industria-4-0/,
+  17/02/2020.
+
+\bibitem{internet4thingsMQTT}
+\leavevmode\vrule height 2pt depth -1.6pt width 23pt, {\em Mqtt: cos'è il
+  protocollo e come riesce a far comunicare i dispositivi iot}.
+\newblock
+  https://www.internet4things.it/iot-library/mqtt-cose-e-come-funziona-il-protocollo-alla-base-delliot/,
+  2020.
+
+\end{thebibliography}
