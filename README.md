@@ -2,7 +2,7 @@
 
 - scrivere introduzione
 - scrivere le conclusioni
-- sistemare tutte le foto
+- sistemare il testo + immagini
 - aggiungere bibliografia
 - raccogliere gli allegati
 
