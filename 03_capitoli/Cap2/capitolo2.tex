@@ -1,26 +1,9 @@
-\newpage
 \chapter{MQTT}\label{cha:introMQTT}
 Negli ultimi anni, la diffusione della tecnologia IoT è diventata sempre più accesa, a tal punto che si parla di una delle più importanti rivoluzioni tecnologiche, in grado di portare dei benefici sia nel mondo delle imprese e sia in quello dei consumatori.
 
-Questa tecnologia ha la caratteristica principale di basare il suo funzionamento sulla connessione di dispositivi interconnessi tra di loro, capaci di trasmettere enormi quantità di dati in maniera rapida ed efficiente. Quindi un generico sistema IoT è costituito da apparati che catturano le grandezze d'interesse e successivamente inviano la mole di dati generata ai dispositivi dedicati all'elaborazione ed estrazione di informazioni. Alla luce di quanto detto quindi, una parte importante di un sistema di questo tipo è proprio la trasmissione dei dati, che non può avvenire casualmente, ma deve essere regolata tramite l'utilizzo di protocolli di comunicazione. Per spiegare meglio questa necessità è sufficiente pensare alla comunicazione umana, infatti anche noi essere umani siamo in grado di comprenderci reciprocamente solo se parliamo una stessa lingua e rispettiamo i tempi di comunicazione, ovvero evitiamo di parlarci uno sopra l'altro. Allo stesso modo
+Questa tecnologia ha la caratteristica principale di basare il suo funzionamento sulla connessione di dispositivi interconnessi tra di loro, capaci di trasmettere enormi quantità di dati in maniera rapida ed efficiente. Quindi un generico sistema IoT è costituito da apparati che catturano le grandezze d'interesse e successivamente inviano la mole di dati generata ai dispositivi dedicati all'elaborazione ed estrazione di informazioni. Alla luce di quanto detto quindi, una parte importante di un sistema di questo tipo è proprio la trasmissione dei dati, che non può avvenire casualmente, ma deve essere regolata tramite l'utilizzo di protocolli di comunicazione. Per spiegare meglio questa necessità è sufficiente pensare alla comunicazione umana, infatti anche noi essere umani siamo in grado di comprenderci reciprocamente solo se parliamo una stessa lingua e rispettiamo i tempi di comunicazione, ovvero evitiamo di parlarci uno sopra l'altro. Allo stesso modo per la trasmissione dei dati, i dispositivi hanno bisogno di conoscere il formato e l'ordine dei messaggi spediti e ricevuti e capire quando poter trasmette e quando dover ricevere, tutti questi sono parametri definiti da un protocollo di comunicazione. 
 
-
-
-in quale formato trasmettere i dati richiesti per poter comunicare tra di loro, 
-\\\\
-
-boom del fenomeno IoT
-
-trasmissione dei dati
-
-modello comunicazione real time many to one
-
-definizione di MQTT
-
-
-\textbf{In questi anni abbiamo assistito al boom del fenomeno IoT, la connettività applicata agli oggetti di uso comune, alle macchine industriali e quant'altro, è forse una delle maggiori rivoluzioni tecnologiche di questi tempi, capace di produrre numerosi benefici sia dal lato aziendale che dei consumatori, in termini di efficacia, efficienza, maggiore produttività.} Dietro la connessione degli oggetti, c'è però una quantità notevole di tecnologia, a partire dai sensori che rendono possibile la cattura delle grandezze elaborabili dai dispositivi arrivando fino alla trasmissione delle stesse. Per la trasmissione dei dati raccolti sono necessari dei protocolli, che definiscono formato e ordine dei messaggi spediti e ricevuti tra entità della rete, nonché le azioni da compiere in seguito alla ricezione e/o trasmissione dei messaggi o di altri eventi.
-
-
+Un protocollo che ormai è diventato quasi uno standard nel mondo IoT è l'MQTT. Acronimo di Message Queue Telemetry Transport l'MQTT è stato sviluppato nel 1999 con lo scopo di poter controllare la comunicazione tra macchine in maniera efficiente, infatti è un protocollo molto semplice e leggero che non richiede ingenti risorse ai dispositivi di gestione. Questa sua capacità di minimizzare le risorse richieste lo hanno reso un protocollo adatto all'IoT, andando anche a modificare quello che era il suo modello di comunicazione, ovvero sia di tipo one-to-one passando ad una modalità many-to-one. La scelta di un protocollo di questo tipo permette di scegliere dei dispositivi meno performanti, quindi più economici, mantenendo comunque un buon livello di affidabilità e garanzia di consegna del messaggio.
 
 \begin{figure}[htbp]
     \centering
@@ -28,12 +11,9 @@ definizione di MQTT
     \caption{MQTT}\label{MQTT}
 \end{figure}
 
-L'avvento dell'Internet of Things ha cambiato le modalità di trasmissione, infatti le caratteristiche dell'IoT impongono l'adozione di un modello di comunicazione in real-time, capace di inviare le informazioni in modalità many-to-one e di recepire un evento nel momento stesso in cui si verifica.
-Un protocollo che nel corso del tempo si è rivelato particolarmente adatto per la trasmissione dei dati prodotti dai dispositivi IoT è l'MQTT (Message Queue Telemetry Transport), nato circa 20 anni fa, per l'esattezza nel 1999, con l'obiettivo di gestire le connessioni machine to machine, ovvero per abilitare la comunicazione tra le macchine in maniera estremamente efficiente. La peculiarità principale di questo protocollo è quella di essere semplice e leggero per lo scambio di messaggi, nonché di minimizzare il traffico sulle reti, richiedendo poche risorse ai dispositivi per la sua gestione. Questo insieme di caratteristiche lo rendono estremamente adatto per tutti quegli ambienti dove le risorse disponibili e la larghezza di banda della rete sono limitate, oppure dove sono presenti dispositivi remoti dotati di poca memoria e scarsa capacità di calcolo, rendendo possibile un funzionamento ottimale anche quando si ha a che fare con reti non perfette in termini di stabilità della connessione. Questo protocollo è mirato a ridurre al minimo i requisiti delle risorse dei dispositivi tentando al contempo di garantire affidabilità e un certo livello di garanzia di consegna.
-
 \section{Il funzionamento tecnico del protocollo MQTT}
 Il protocollo MQTT funziona secondo i principi del modello “publish and subscribe”, ossia è di tipo asincrono. In una comunicazione di rete tradizionale, in genere client e server comunicano direttamente tra loro, questa operazione però nel protocollo MQTT è proibita, infatti esso prevede uno schema
-in cui la trasmissione e la precedente ricezione siano gestite da un terzo componente chiamato broker di messaggi. Il broker, non solo gestisce la ricezione e il successivo invio dei messaggi, ma controlla anche le autorizzazioni, cioè i mittenti e i destinatari devono accreditarsi presso il broker così che questi li riconosca nel momento in cui inviano un messaggio o si iscrivono a uno o più argomenti.
+in cui la trasmissione e la ricezione siano gestite da un terzo componente chiamato broker di messaggi. Il broker, non solo gestisce la ricezione e l'invio dei messaggi, ma controlla anche le autorizzazioni, cioè i mittenti e i destinatari devono accreditarsi presso il broker così che questi li riconosca nel momento in cui inviano un messaggio o si iscrivono a uno o più argomenti.
 In questo modo il broker comprende che un determinato client può ascoltare un argomento, ma non può, per esempio, scrivere nulla attraverso allo stesso.
 
 \begin{figure}[htbp]
@@ -42,11 +22,9 @@ In questo modo il broker comprende che un determinato client può ascoltare un a
     \caption{Schema rappresentativo di una semplice struttura MQTT}\label{SchemaMQTT}
 \end{figure}
 
-Quindi, un sistema che sfrutta l'impiego del MQTT è costituito da tre elementi principali: il client, il broker e la connessione.
-Il client MQTT è un qualsiasi dispositivo, che esegue una libreria MQTT ed è in grado di inviare e ricevere messaggi. In altri termini un qualsiasi dispositivo che comunichi utilizzando MQTT su una rete può essere definito un dispositivo client MQTT.
-Il broker può essere definito come un sistema backend che coordina i messaggi tra i diversi client. Inoltre, le responsabilità del broker comprendono la ricezione e il filtraggio dei messaggi, l'identificazione dei client sottoscritti a ciascun messaggio e l'invio dei messaggi a quest'ultimi.
+Quindi, un sistema che sfrutta l'impiego del protocollo MQTT è costituito da tre elementi principali: il client, il broker e la connessione. Il client può essere definito come un qualsiasi dispositivo, che è in grado di eseguire una libreria MQTT, la quale permette allo stesso dispositivo di inviare e ricevere messaggi, in altri termini il client è un qualsiasi strumento capace di comunicare utilizzando il protocollo MQTT su una rete. Il broker, invece può essere definito come un sistema backend che assume il ruolo di coordinatore dell'intero sistema, infatti alcuni compiti di cui si deve occupare sono la gestione della ricezione dei messaggi, il filtraggio degli stessi e l'identificazione dei client sottoscritti a ciascun messaggio.
 
-Un aspetto tecnologicamente significativo relativo alla connessione tra client e broker risiede nella possibilità di impostare un livello di qualità del servizio. Si parte dal primo riconosciuto come “At most once”, con il quale il messaggio viene inviato una sola volta senza conferma di ricezione, il successivo è “At least once”, dove il messaggio viene inviato più volte finché non si ottiene una conferma di ricezione, infine l'ultimo “Exactly once”, dove il messaggio viene inviato una e una sola volta con conferma di ricezione.
+Un aspetto tecnologicamente significativo relativo alla connessione tra client e broker risiede nella possibilità di impostare un livello di qualità del servizio, infatti come descritto nel paragrafo precedente questo protocollo è molto semplice e leggero, ma allo stesso tempo garantisce un buon livello di affidabilità e garanzia della consegna . Il primo livello che può essere utilizzato prende il nome di "At most once”, con il quale il messaggio viene inviato una sola volta senza conferma di ricezione, il successivo step è “At least once”, dove il messaggio viene inviato più volte finché non si ottiene una conferma di ricezione, infine l'ultimo livello è “Exactly once”, con il quale il messaggio viene inviato una e una sola volta con conferma di ricezione.
 
 \section{Pregi e difetti del protocollo MQTT}
 A partire dalla sua nascita nel 1999, il protocollo MQTT si è progressivamente diffuso, pur senza una particolare enfasi. La vera svolta è avvenuta a partire da una decina di anni fa, più o meno in concomitanza con la diffusione dell'IoT, anche se non è particolarmente chiaro come oggi l'MQTT è diventato lo standard di fatto per alcuni ambiti dell'IoT.
