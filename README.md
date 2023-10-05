@@ -2,8 +2,8 @@
 
 - scrivere introduzione
 - scrivere le conclusioni
-- sistemare il testo + immagini
-- aggiungere bibliografia
+- sistemato cap 2, 3, 4
+- sistemare la bibliografia
 - raccogliere gli allegati
 
 
@@ -14,6 +14,7 @@
     - Kevin Ashton
     - Neil Gershenfeld e il suo libro "When Things Start to Think"
     Carnegie Mellon University
+
 
 ### ELENCO ALLEGATI
 
