@@ -2,7 +2,6 @@
 
 - scrivere introduzione
 - scrivere le conclusioni
-- sistemato cap 2, 3, 4
 - sistemare la bibliografia
 - raccogliere gli allegati
 
