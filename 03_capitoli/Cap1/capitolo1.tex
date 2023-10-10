@@ -143,8 +143,8 @@ L'implementazione generale del processo può necessitare di competenze sui dati 
 
 
 
-\section{Cosa sono i dispositivi IoT}\label{sec:Dispositivi}
-I dispositivi IoT sono apparecchi informatici dotati di sensori, capacità computazione ed interfacce di connettività che li rendono degli strumenti capaci di acquisire, elaborare e trasmettere i dati raccolti dall'ambiente in cui i sensori stessi sono installati. \cite{bnova}
+\section{I dispositivi IoT}\label{sec:Dispositivi}
+I dispositivi IoT sono apparecchi informatici dotati di sensori, capacità computazione ed interfacce di connettività che li rendono degli strumenti capaci di acquisire, elaborare e trasmettere i dati raccolti dall'ambiente in cui sono installati. \cite{bnova}
 Nonostante questa definizione essenziale esistono miliardi di dispositivi IoT e il primo esempio a cui si può pensare è lo smartphone che tutti oggi possediamo, infatti grazie alla presenza dei sensori (una fotocamera, un contapassi, ecc...), di un'unità di controllo e di sistemi come Wi-Fi, NFC, bluetooth è in grado di trasmettere informazioni ad altri dispositivi tramite internet.
 
 Questi dispositivi non sono solo presenti nella nostra quotidianità, ma si trovano anche nel mondo industriale, per esempio come accade nel automotive in cui un'auto viene equipaggiata di connettività e sistemi smart che partono dal sistema di navigazione automatico fino ad arrivare al rilevamento del traffico. 
@@ -155,7 +155,7 @@ I dispositivi IoT hanno inondato la nostra vita e si possono impiegare in moltis
     \item Trasmettere i dati acquisiti verso altri dispositivi e sistemi informatici;
     \item Elaborare i dati a livello locale per effettuare in maniera automatica azioni secondo le istruzioni predisposte;
     \item Elaborare i dati a livello locale per selezionare e preparare i più utili ai successivi processi di analisi;
-    \item Gestire l'azione sui dati attraverso la comunicazione con altri dispositivi IoT connessi alla rete, sulla base delle indicazioni ricevute in tempo reale da una piattaforma IoT.
+    \item Gestire l'azione sui dati attraverso la comunicazione con altri dispositivi IoT connessi alla rete, sulla base delle indicazioni ricevute in tempo reale da una piattaforma IoT. \cite{bnova}
 \end{itemize}
 
 \begin{figure}[htbp]
@@ -168,7 +168,7 @@ I dispositivi IoT hanno inondato la nostra vita e si possono impiegare in moltis
 
 \section{I vantaggi dell'IoT per le aziende}\label{sec:vantaggi}
 Il principale benefico di cui godono le aziende che hanno integrato nei loro sistemi l'IoT è la spinta all'innovazione che però porta con se la necessità di cambiare l'approccio del business, che in termini concreti significa scegliere degli strumenti di data management più evoluti. 
-Attraverso l'elenco seguente si sono raccolti i principali vantaggi di carattere generale che si possono ottenere con l'implementazione dell'IoT.
+Attraverso l'elenco seguente si sono raccolti i principali vantaggi di carattere generale che si possono ottenere con l'implementazione dell'IoT:
     \begin{itemize}
 	    \item Elevata visibilità per tutti i processi che coinvolgono dispositivi interconnessi;
         \item Capacità di acquisire e pre-elaborare enormi quantità di dati grazie ai sistemi di sensoristica;
@@ -181,15 +181,15 @@ Attraverso l'elenco seguente si sono raccolti i principali vantaggi di carattere
         \item Maggior visibilità sulle operazioni delle varie linee di business, con conseguente miglioramento
             della comunicazione interna e delle sinergie attivabili tra le varie linee di business aziendali;
         \item Miglioramento della digital experience degli utenti;
-        \item Modernizzazione delle applicazioni gestionali dei processi aziendali
+        \item Modernizzazione delle applicazioni gestionali dei processi aziendali \cite{bnova}
     \end{itemize}
-       
-Non bisogna tuttavia minimizzare alcune possibili difficoltà che potrebbero presentarsi a livello di processi quando si implementano i sistemi IoT, sia per aver sottovalutato una serie di aspetti durante le attività di analisi, sia per una serie di criticità oggettive, tipiche della tecnologia. Di seguito ne vengono riportati alcuni esempi:
+
+Tuttavia nonostante i numerosi vantaggi che l'IoT riesce a portare nelle aziende, ci sono purtroppo anche degli aspetti critici oggettivi, tipici della tecnologia che non devono essere sottovalutati. Di seguito ne vengono riportati alcuni esempi:
     \begin{itemize}
         \item L'elevato numero di nodi ed endpoint presenti nella rete consente agli hacker una vasta superficie in cui individuare le vulnerabilità da sfruttare per i loro attacchi;
 	    \item Gestire migliaia di dispositivi connessi alla rete può risultare complesso, sia a livello di visibilità sia per quanto riguarda gli aspetti IT oggetto di manutenzione, come l'aggiornamento dei software di sistema e delle applicazioni installate sui dispositivi IoT
 	    \item Le tecnologie IoT disponibili sul mercato sono moltissime, ma non sono ancora stati definiti molti standard a livello internazionale, per questo motivo l'interoperabilità tra i dati delle varie applicazioni risulta più complessa. Questo aspetto è un limite da non trascurare per una tecnologia che ha tra i principali punti di forza la connettività tra numerose quantità di dispositivi;
-	    \textbf{\textit{\item Difficoltà di mantenere un'infrastruttura IT/OT \cite{ibmIT}, dove i sistemi di controllo degli impianti possono essere oggetto di una obsolescenza di supporto che precede nettamente l'obsolescenza funzionale.}} 
+	    \item Difficoltà di mantenere un'infrastruttura IT/OT \cite{ibmIT} \cite{tecnoOT}, dove i sistemi di controllo degli impianti possono essere oggetto di una obsolescenza di supporto che precede nettamente l'obsolescenza funzionale. 
     \end{itemize}
 
 \begin{figure}[htbp]
@@ -198,5 +198,4 @@ Non bisogna tuttavia minimizzare alcune possibili difficoltà che potrebbero pre
     \caption{Cybersicurezza}\label{CS}
 \end{figure}
 
-Tali criticità devono essere mitigate e superate soprattutto grazie ad un'architettura IT ben progettata, in grado di garantire la miglior visibilità possibile dello stato di efficienza di tutti i dispositivi connessi alla rete. I vari sistemi IoT presenti all'interno di un'infrastruttura aziendale, oltre a dover garantire un corretto funzionamento a livello operazionale, non devono diventare dei pericolosi cavalli di troia per le minacce provenienti dall'esterno o dall'interno del perimetro di sicurezza aziendale.
-La cybersicurezza costituisce un aspetto fondamentale per evitare la perdita di dati (data breach) e/o la compromissione degli stessi (attacchi ransomware) e mettere al sicuro il business da ingenti perdite economiche (richieste di riscatto), violazioni normative (GDPR, NIS) e danni reputazionali molto difficili da recuperare. Dal momento che il principale valore dell'IoT è costituito dai dati, è necessario fare ogni sforzo possibile per garantire la loro sicurezza e renderli inaccessibili ai cybercriminali. \cite{bnova}
+Una buona architettura IT permette di attenuare queste criticità, garantendo una miglior visibilità dello stato di efficienza di tutti i dispositivi intelligenti connessi, inoltre è importante che l'intero sistema aziendale sia sì funzionante, ma anche protetto da possibili minacce interne e esterne che possono minare la sicurezza dell'intera azienda. In questo senso la cybersicurezza assume un ruolo essenziale per evitare la perdita o la compromissione dei dati, mettendo al sicuro quindi il proprio business da perdite economiche, violazioni normative e danni reputazionali difficili da recuperare. Essendo i dati l'elemento principale del intero mondo IoT è doveroso prendere tutte le possibili precauzioni per scongiurare qualsiasi cyberattacco. \cite{bnova}

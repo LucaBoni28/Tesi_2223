@@ -1,24 +1,11 @@
-
 \chapter{Node-Red}
-Il software principale di gestione del intero sistema è appunto Node-red, esso infatti gestisce tutte le operazioni partendo dalla cattura dell'immagine fino ad arrivare al costante
-aggiornamento del database con le nuove immagini catturate e generate.
-Node-Red è un linguaggio di programmazione a blocchi, sviluppato per gestire agevolmente flussi di dati che viaggiano in ambiente IoT o generati da sensori attraverso la
-programmazione flow-based. Il programma mette a disposizione degli utenti un editor di flussi basato su browser, che grazie ad un'ampia galleria di nodi presenti nella palette della
-dashboard, semplifica il collegamento e la realizzazione dei flussi, che possono essere distribuiti in runtime con un semplice click. Le informazioni tra i nodi costituenti un flusso
-viaggiano sotto forma di messaggi (msg) alfa-numerici o di altro tipo (json), contenuti nei blocchi payload o msg.payload. Ciascun messaggio può essere inviato ad un nodo e
-successivamente trasmesso al quello successivo in modo tale che possa essere svolta l'operazione per cui il nodo stesso è stato programmato.
-È stato scelto di sviluppare l'intero progetto utilizzando Node-red perché il suo utilizzo appare molto semplice ed inoltre basandosi su il protocollo MQTT risulta la scelta migliore
-per l'obiettivo postosi, cioè la realizzazione di un'applicazione IoT. 
-Il runtime è basato su Node.js, un ambiente di compilazione che permette di eseguire codice Javascript come un qualsiasi linguaggio di programmazione, infatti quest'ultimo nasce come
-linguaggio web lato client quindi eseguibile solo in un browser. La grande rivoluzione di Node.js è stata poter sfruttare questo linguaggio, veloce da imparare e uno dei più
-conosciuti al mondo, per qualsiasi programma, da elaborazioni statistiche, scientifiche fino a interazioni con rete e database.
-Node.js nasce nel 2009 da V8, un motore sviluppato da Google per eseguire Javascript per il browser Chrome. Grazie alla capacità di lavorare in modalità stand-alone, ovvero come
-programma autonomo il motore V8 ha dato vita a tutte le potenzialità di Node.js. Ulteriori caratteristiche di questo ambiente sono la disponibilità del codice sorgente unita
-all'utilizzo multipiattaforma che lo rende utilizzabile su qualsiasi sistema operativo. Infine, Node.js si basa su un meccanismo di reazione agli eventi che permette di consumare
-poche risorse ed essere opportunamente reattivo quando richiesto.
-Terminata una generale panoramica su Node-Red, nei paragrafi successivi si vuole approfondire il funzionamento dei vari blocchi costituenti l'intero programma di gestione. Grazie
-ad unampia scelta di librerie preesistenti è stato possibile mettere a disposizione dell'utente i nodi necessari per lo sviluppo del software, di seguito verranno spiegati i
-principali. Come si può notare dall'immagine sottostante, si è diviso il diagramma complessivo in blocchi funzionali in modo tale da rendere più comprensibile la spiegazione.
+Il software principale di gestione del intero sistema è appunto Node-red, esso infatti gestisce tutte le operazioni partendo dalla cattura dell'immagine fino ad arrivare al costante aggiornamento del database con le nuove immagini catturate e generate.
+Node-Red è un linguaggio di programmazione a blocchi, sviluppato per gestire agevolmente flussi di dati che viaggiano in ambiente IoT o generati da sensori attraverso la programmazione flow-based. Il programma mette a disposizione degli utenti un editor di flussi basato su browser, che grazie ad un'ampia galleria di nodi presenti nella palette della dashboard, semplifica il collegamento e la realizzazione dei flussi, che possono essere distribuiti in runtime con un semplice click. Le informazioni tra i nodi costituenti un flusso viaggiano sotto forma di messaggi (msg) alfa-numerici o di altro tipo (json), contenuti nei blocchi payload o msg.payload. Ciascun messaggio può essere inviato ad un nodo e successivamente trasmesso al quello successivo in modo tale che possa essere svolta l'operazione per cui il nodo stesso è stato programmato.
+È stato scelto di sviluppare l'intero progetto utilizzando Node-red perché il suo utilizzo appare molto semplice ed inoltre basandosi su il protocollo MQTT risulta la scelta migliore per l'obiettivo postosi, cioè la realizzazione di un'applicazione IoT. Il runtime è basato su Node.js, un ambiente di compilazione che permette di eseguire codice Javascript come un qualsiasi linguaggio di programmazione, infatti quest'ultimo nasce come linguaggio web lato client quindi eseguibile solo in un browser. La grande rivoluzione di Node.js è stata poter sfruttare questo linguaggio, veloce da imparare e uno dei più conosciuti al mondo, per qualsiasi programma, da elaborazioni statistiche, scientifiche fino a interazioni con rete e database.
+Node.js nasce nel 2009 da V8, un motore sviluppato da Google per eseguire Javascript per il browser Chrome. Grazie alla capacità di lavorare in modalità stand-alone, ovvero come programma autonomo, il motore V8 ha dato vita a tutte le potenzialità di Node.js. Ulteriori caratteristiche di questo ambiente sono la disponibilità del codice sorgente unita all'utilizzo multipiattaforma che lo rende utilizzabile su qualsiasi sistema operativo. Infine, Node.js si basa su un meccanismo di reazione agli eventi che permette di consumare poche risorse ed essere opportunamente reattivo quando richiesto.
+
+Terminata una generale panoramica su Node-Red, nei paragrafi successivi si vuole approfondire il funzionamento dei vari blocchi costituenti l'intero programma di gestione. Grazie ad un'ampia scelta di librerie preesistenti è stato possibile mettere a disposizione dell'utente i nodi necessari per lo sviluppo del software, di seguito verranno spiegati i principali. Come si può notare dall'immagine sottostante, si è diviso il diagramma complessivo in blocchi funzionali in modo tale da rendere più comprensibile la spiegazione.
+
 Sono presenti tre gruppi:
     \begin{enumerate}
         \item Invio del comando e ricezione dell'immagine
@@ -33,10 +20,11 @@ Sono presenti tre gruppi:
         \item Decodifica del QR-code
     \end{enumerate}
 
+MANCA L'IMMAGINE DEL DIAGRAMMA NODE-RED CON EVIDENZIATO I 3 GRUPPI
+\\
+
 \section{Invio del comando e ricezione dell'immagine}
-In questa parte di diagramma il software si occupa di inviare, tramite MQTT il comando “?takepicture” che ESP32-CAM traduce nella sequenza di comandi necessari per la cattura di una
-foto. Siccome l'obiettivo è di creare un database che si aggiorni automaticamente, il comando per la cattura della foto è stato impostato in modo tale da essere inviato circa ogni
-7 secondi. Nella figura xxxx si possono osservare le impostazioni per la connessione MQTT: alla voce server è stato inserito il broker di gestione dell'università mentre nella
+In questa parte di diagramma il software si occupa di inviare, tramite MQTT il comando “?takepicture” che ESP32-CAM traduce nella sequenza di comandi necessari per la cattura di una foto. Siccome l'obiettivo è di creare un database che si aggiorni automaticamente, il comando per la cattura della foto è stato impostato in modo tale da essere inviato circa ogni 7 secondi. Nella figura xxxx si possono osservare le impostazioni per la connessione MQTT: alla voce server è stato inserito il broker di gestione dell'università mentre nella
 casella Topic si è inserito il canale di comunicazione di invio o di ricezione.
 Ogni volta che il sistema riceve una nuova foto, quest'ultima viene visualizzata a schermo tramite il nodo “image preview”.
 
@@ -49,8 +37,7 @@ Ogni volta che il sistema riceve una nuova foto, quest'ultima viene visualizzata
 \end{figure}
 
 \section{Elaborazione immagine}
-Questa parte è di fatto il cuore del diagramma e per questo motivo la parte più complessa dell'intero sistema di gestione, infatti si occupa di salvare l'immagine, creare la
-didascalia, generare e poi salvare l'immagine con la bouding box.
+Questa parte è di fatto il cuore del diagramma e per questo motivo la parte più complessa dell'intero sistema di gestione, infatti si occupa di salvare l'immagine, creare la didascalia, generare e poi salvare l'immagine con la bouding box.
 
 \begin{figure}[htp]
     \centering
@@ -58,16 +45,11 @@ didascalia, generare e poi salvare l'immagine con la bouding box.
     \caption{didascalia}\label{2}
 \end{figure}
 
-Per svolgere tutti questi tasks si è sfruttata la possibilità di creare dei subflow, ovvero delle sotto-funzioni che vengono e possono essere richiamate ogni qualvolta fosse
-necessario svolgere quella serie di azioni per cui sono state programmate. L'esigenza di mantenere un diagramma ordinato, quindi più leggibile ha reso ancor più importante l'utilizzo
-di questo strumento. Di seguito si andranno a spiegare i subflow seguendo l'ordine di collegamento nel diagramma.
+Per svolgere tutti questi tasks si è sfruttata la possibilità di creare dei subflow, ovvero delle sotto-funzioni che vengono e possono essere richiamate ogni qualvolta fosse necessario svolgere quella serie di azioni per cui sono state programmate. L'esigenza di mantenere un diagramma ordinato, quindi più leggibile ha reso ancor più importante l'utilizzo di questo strumento. Di seguito si andranno a spiegare i subflow seguendo l'ordine di collegamento nel diagramma.
 
-\subsection{Subflow SICT}
-Il primo nodo, denominato “write”, si occupa di salvare l'immagine ricevuta all'interno di una cartella precedentemente definita, ma lo scopo del progetto è di nominare ciascuna
-immagine con il proprio timestamp e collocarla all'interno della cartella avente come nome la data del giorno. Queste operazioni sono svolte dall'insieme di nodi raggruppati
-all'interno del primo subflow, SICT (“SalvaImmagineConTimestamp”) di cui si riporta lo schema.
-Una qualsiasi funzione definita in un generico linguaggio di programmazione è caratterizzata da ingressi ed uscite, questa stessa proprietà è di fatto valida anche per il
-subflow SICT, che ha come ingresso il timestamp e come uscite il nome e il percorso dell'immagine.
+\subsection{Subflow SICT (Salva Immagine Con Timestamp)}
+Il primo nodo, denominato “write”, si occupa di salvare l'immagine ricevuta all'interno di una cartella precedentemente definita, ma lo scopo del progetto è di nominare ciascuna immagine con il proprio timestamp e collocarla all'interno della cartella avente come nome la data del giorno. Queste operazioni sono svolte dall'insieme di nodi raggruppati all'interno del primo subflow, SICT (“SalvaImmagineConTimestamp”) di cui si riporta lo schema.
+Una qualsiasi funzione definita in un generico linguaggio di programmazione è caratterizzata da ingressi ed uscite, questa stessa proprietà è di fatto valida anche per il subflow SICT, che ha come ingresso il timestamp e come uscite il nome e il percorso dell'immagine.
 
 \begin{figure}[htp]
     \centering
@@ -75,13 +57,9 @@ subflow SICT, che ha come ingresso il timestamp e come uscite il nome e il perco
     \caption{didascalia}\label{3}
 \end{figure}
 
-Entrando più nel dettaglio, il nodo “Data” genera il timestamp nel formato “DDMMYYYY” ed attraverso il messaggio “msg.NomeCartella” lo passa al nodo “NuovaCartella” che si occupa
-di generare la cartella in un percorso predefinito del host. Nel caso in cui la cartella fosse stata precedentemente creata il sistema è in grado di riconoscere che l'operazione è
-già stata compiuta, quindi quest'ultima non viene ripetuta. La seconda parte del diagramma si occupa di spostare l'immagine appena catturata nella sottocartella del giorno corretto
-e contemporaneamente cambiare il nome impostando il timestamp nel formato %“DDMMYYYY_HHmmss”.
-Eseguendo il diagramma si è notato che l'immagine salvata nella cartella principale non
-viene eliminata, nonostante l'operazione di spostamento, quindi l'ultimo nodo del subflow si occupa di cancellarla in modo tale che possa essere catturata una nuova immagine senza
-perdere quella precedente. 
+Entrando più nel dettaglio, il nodo “Data” genera il timestamp nel formato “DDMMYYYY” ed attraverso il messaggio “msg.NomeCartella” lo passa al nodo “NuovaCartella” che si occupa di generare la cartella in un percorso predefinito del host. Nel caso in cui la cartella fosse stata precedentemente creata il sistema è in grado di riconoscere che l'operazione è già stata compiuta, quindi quest'ultima non viene ripetuta. La seconda parte del diagramma si occupa di spostare l'immagine appena catturata nella sottocartella del giorno corretto e contemporaneamente cambiare il nome impostando il timestamp nel formato desiderato.
+%DDMMYYYY_HHmmss”.
+Eseguendo il diagramma si è notato che l'immagine salvata nella cartella principale non viene eliminata, nonostante l'operazione di spostamento, quindi l'ultimo nodo del subflow si occupa di cancellarla in modo tale che possa essere catturata una nuova immagine senza perdere quella precedente. 
 In conclusione quindi il risultato di questa serie di operazioni permette di aver l'immagine salvata con il suo timestamp ed all'interno della sottocartella con nome la data relativa.
 
 \subsection{Subflow MAXModels}
@@ -95,18 +73,13 @@ modelli di machine learning che sono stati descritti nelle sezioni precedenti.
 \end{figure}
 
 
-Il diagramma risulta molto semplice grazie alla forte integrazione tra Node-red e MAX, infatti è stata sufficiente l'installazione della libreria “node-red-contrib-model-asset-exchange”
-per rendere accessibili i modelli richiesti attraverso un unico e semplice nodo.
-La parte più delicata per il funzionamento di questo subflow è stata mettere in comunicazione l'host, dove è presente il software di gestione Node-red e i containers dei modelli di
-machine learning, che essendo come già descritto in precedenza delle applicazioni isolate non possono di default comunicare con l'host nonostante docker sia installato sullo stesso.
-Data la necessità di questa comunicazione, cioè di dover scambiarsi le immagini per poterle elaborare e successivamente salvare, è stato necessario definire per ciascuno container
-un canale di comunicazione univoco. In particolar modo, i containers mettono a disposizione di default per un'eventuale comunicazione esterna la porta 5000, ma dovendo gestire più
-di un containers è stato necessario collegare una porta del host differente per ciascun modello di ML. \\
+Il diagramma risulta molto semplice grazie alla forte integrazione tra Node-red e MAX, infatti è stata sufficiente l'installazione della libreria “node-red-contrib-model-asset-exchange” per rendere accessibili i modelli richiesti attraverso un unico e semplice nodo. La parte più delicata per il funzionamento di questo subflow è stata mettere in comunicazione l'host, dove è presente il software di gestione Node-red, con i containers dei modelli di machine learning, che essendo come già descritto in precedenza delle applicazioni isolate non possono di default comunicare con l'host nonostante docker sia installato sullo stesso.
+Data la necessità di questa comunicazione, cioè di dover scambiarsi le immagini per poterle elaborare e successivamente salvare, è stato necessario definire per ciascuno container un canale di comunicazione univoco. In particolar modo, i containers mettono a disposizione di default per un'eventuale comunicazione esterna la porta 5000, ma dovendo gestire più di un containers è stato necessario collegare una porta del host differente per ciascun modello di ML. \\
 
 IMMAGINE CON L'ELENCO DEI CONTAINERS ATTIVI \\
 IMMAGINE IN CUI SI VEDE L'INDIRIZZO IP IDENTIFICATIVO DI CIASCUN MODELLO \\
 
-\subsection{Subflow SCI}
+\subsection{Subflow SCI (Salva Caption Image)}
 Questo subflow raggruppa l'insieme di nodi che permettono di salvare il file in cui è presente la didascalia generata, con il nome appropriato e nella sottocartella corretta.
 La criticità riscontrata, quindi il motivo per cui si è creato questo subflow è la necessità di cambiare ad ogni nuova immagine il nome e il percorso file da attribuire. Infatti, come accade anche per l'immagine, il file viene salvato in un primo momento nella cartella principale con il nome generico “caption.txt” e solo successivamente attraverso questo subflow viene spostato e rinominato.
 
@@ -127,7 +100,7 @@ Questo subflow è una copia di quello precedente, infatti anch'esso si occupa di
 \end{figure}
 
 
-\subsection{Subflow SBBI}
+\subsection{Subflow SBBI (Salva Bouding Box Image)}
 Anche il seguente subflow è uguale ai precedenti con la differenza che le operazioni vengono svolte sull'immagine con la bouding box, quindi l'immagine creata viene inizialmente salvata nella cartella principale con un nome generico e solo successivamente con l'esecuzione di questo subflow viene rinominata e spostata all'interno della sottocartella corretta.
  
 \begin{figure}[htp]
