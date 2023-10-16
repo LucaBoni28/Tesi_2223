@@ -47,3 +47,55 @@ Una forte integrazione del Machine Learning in questo campo, ha portato allo svi
     \includegraphics[width=0.4\textwidth]{03_capitoli/Cap3/IMM/06_ML}
     \caption{Esempi di applicazione del Machine Learning}\label{Esempi}
 \end{figure}
+
+
+\section{modelli MAX}
+IBM Developer è una comunità globale di programmatori, sviluppatori e mette a disposizione numerose risorse digitali per tutti coloro che vogliono imparare o condividere la propria esperienza. Il sito web IBM Developer ospita un'ampia gamma di risorse, strumenti e conversazioni con esperti in materia che aiutano gli sviluppatori a costruire e rafforzare le proprie competenze nell'ambito del open source, dell'intelligenza artificiale e in molti altri campi.
+
+Tra le varie risorse disponibili è presente il Machine Asset eXchange (MAX) un catalogo di modelli di deep learning gratuiti e all'avanguardia per domini applicativi comuni, come l'elaborazione di testi, immagini, audio e video. I modelli su MAX sono stati studiati, pre-addestrati, impacchettati e pubblicati come immagini di container Docker e sono pronti per essere distribuiti in ambienti locali o cloud utilizzando Kubernetes \cite{Kubernetes}. L'immagine Docker contiene il codice eseguibile con le istruzioni necessarie per poter creare un'applicazione in grado di eseguire i modelli di machine learning utili al progetto. In realtà attraverso Docker è possibile creare un qualsiasi tipo di applicazione, a partire da un semplice programma fino ad arrivare anche a veri e propri sistemi operativi, quali Ubuntu, Windows ecc… Per non dilungarsi troppo nella spiegazione e nel funzionamento di Docker si procede con la descrizione dei modelli utilizzati nel progetto finale, rimandando ad un breve approfondimento su Docker nella sezione successiva.
+
+Quindi, concentrandosi sul obiettivo del intero sistema, cioè quello di creare un database di immagini alle quali attribuire una didascalia e riconoscere ciò che è presente in essa, è importante descrivere i modelli scelti per raggiungere il risultati richiesti. Il primo modello che si vuole descrivere è relativo all'operazione più semplice, cioè alla generazione di una breve frase descrittiva dell'ambiente catturato dall'immagine. In particolare il modello è in grado di generare la frase attraverso una rete neurale convoluzionale, attingendo da un vocabolario fisso salvato in un dataset. \cite{ICG} Il secondo modello utilizzato, invece svolge un'operazione più complessa, infatti è in grado di riconoscere gli oggetti e le persone nella foto e creare una cornice (bouding box) per metterli in evidenza. \cite{OD}
+
+Riassumendo tutti i passaggi, il sistema cattura un'immagine, la trasmette ai due modelli sopra descritti e infine salva l'immagine originale, quella con la bouding box e un file di testo in cui è salvata la didascalia.
+
+\subsection{Docker}
+Come anticipato precedentemente, in questa sezione si vuole descrivere più in dettaglio il funzionamento di Docker che all'interno del sistema riveste un ruolo più marginale, seppur importante rispetto agli altri programmi presenti, infatti l'utilizzo di questo software è stato introdotto esclusivamente per poter utilizzare i modelli di machine learning descritti.
+
+Docker è una piattaforma di containerizzazione open source che consente agli sviluppatori di impacchettare le applicazioni in container, cioè componenti eseguibili standardizzati che combinano il codice sorgente delle applicazioni con le librerie e le dipendenze del sistema operativo (SO) necessarie per eseguire tale codice in qualsiasi ambiente.
+Docker è essenzialmente un toolkit che permette di creare, implementare, eseguire, aggiornare e arrestare i container utilizzando dei semplici comandi e un'automazione che consente di risparmiare lavoro tramite un'unica API (Application Programming Interface).
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.3\textwidth]{03_capitoli/Cap3/IMM/01_DockerLogo}
+    \caption{Logo di Docker}\label{LogoDocker}
+\end{figure}
+
+\subsection{Virtual Machine (VM) e Docker a confronto}
+Le funzionalità di virtualizzazione e isolamento dei processi, integrate nel kernel Linux, sono alla base del funzionamento dei container, infatti attraverso di esse le applicazioni possono condividere le risorse di una singola istanza del sistema operativo host. Questo comportamento è anche tipico di un hypervisor, ovverosia quell'applicazione che fornisce al programmatore tutte le funzionalità necessarie per la gestione delle Virtual Machine, che sono sempre più abbandonate e sostituite con Docker.
+
+Alla luce di quanto detto quindi, il punto di partenza per entrambe le tecnologie è lo stesso, cioè indipendentemente dalla scelta fatta, è sufficiente avere a disposizione un server hardware, le cui risorse, tra le quali CPU e memoria, possono essere condivise da più Virtual Machine o contanier grazie alle funzionalità che si citavano prima, ovvero la virtualizzazione e l'isolamento dei processi.
+
+Il crescente uso della piattaforma Docker rispetto alle Virtual Machine è incentivata dai numerosi vantaggi che la prima è in grado di offrire rispetto all'altro. Il primo vantaggio fra tutti è quello relativo ad peso più leggero in termini di utilizzo di memoria, infatti i container includono solo i processi e le dipendenze del sistema operativo essenziali per poter eseguire il codice e questa caratteristica fa si che le dimensioni tipiche di un container siano misurabili nel ordine dei megabyte e non dei gigabyte come accade invece per le Virtual Machine. Un ulteriore aspetto migliorativo dei container del punto di vista della memorie riguarda la miglior capacità di gestire l'hardware e quindi avere tempi di avvio molto più veloci. Un altro vantaggio che fornisce l'utilizzo dei container è la maggior efficienza nella gestione delle risorse, infatti attraverso Docker si possono eseguire un numero di copie di una stessa applicazione sullo stesso hardware senza alcun limite, se non ovviamente quello dello spazio di memoria. Infine l'ultima nota positiva di Docker riguarda l'aumento della produttività degli sviluppatori, i quali sono in grado di implementare in maniera più efficiente una singola applicazione.
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.6\textwidth]{03_capitoli/Cap3/IMM/02_VMvsDock}
+    \caption{Logo di Docker}\label{VMvsDocker}
+\end{figure}
+
+\subsection{Strumenti e termini di Docker}
+In questa sezione sono stati riportati, con l'ausilio delle definizioni trovate sul web, i principali strumenti e termini che sono stati necessari al fine di comprendere il funzionamento e l'utilizzo di Docker, infatti si vuole ricordare che lo studente prima di questa tesi non conosceva quest'applicazione. \cite{IBMdocker}
+    \begin{itemize}
+       \item \textbf{DockerFile:} Ogni container Docker inizia con un semplice file di testo contenente le istruzioni relative a come creare l'immagine container. Questo processo è reso automatico grazie proprio al DockerFile, che è costituito essenzialmente da un elenco di istruzioni CLI (Command-Line Interface) che vengono eseguite dal motore Docker per assemblare l'immagine.
+
+        \item \textbf{Immagini Docker:} Le immagini Docker contengono il codice sorgente dell'applicazione eseguibile, che comprende tutti gli strumenti, le librerie e le dipendenze di cui lo stesso codice ha bisogno per l'esecuzione. Una singola immagine può essere utilizzata come base per crearne delle altre, inoltre ogni qualvolta vengono apportate delle modifiche si va a definire un nuovo livello dell'immagine in modo tale da poter salvare così le diverse versioni ed in futuro avere a disposizioni anche quelle datate.
+        Questo processo di creazione di immagini iterativo consente una maggiore efficienza complessiva in quanto una singola immagine di base permette di eseguire più istanze container dal vivo, sfruttando uno stack comune.
+
+        \item \textbf{Container Docker:} Un container racchiude tutto il codice e le dipendenze di un'applicazione in un formato standard che ne consente l'esecuzione rapida e affidabile in tutti gli ambienti di elaborazione. È eseguibile, leggero e autonomo ed include il necessario per l'esecuzione di un'applicazione, comprese le librerie, gli strumenti di sistema, il codice e il runtime.
+
+        \item \textbf{Docker Hub:} Docker Hub è una cartella pubblica di immagini Docker che si definisce "la più grande libreria e community al mondo di immagini container". Contiene più di 100.000 immagini container provenienti da fornitori di software commerciale, progetti open-source e singoli sviluppatori. Tutti gli utenti di Docker Hub possono condividere a piacimento le loro immagini e possono anche scaricare immagini di base predefinite dal filesystem di Docker da utilizzare come punto di partenza per qualsiasi progetto di containerizzazione.
+
+        \item \textbf{Daemon Docker:} Il daemon Docker è un servizio che viene eseguito sul proprio sistema operativo, (come Microsoft Windows, Apple MacOS o iOS) il quale crea e gestisce le immagini Docker utilizzando i comandi dal client ed agendo come centro di controllo della implementazione di Docker.
+
+        \item \textbf{Registro Docker:} Un registro Docker è un sistema di storage e distribuzione open-source scalabile per immagini Docker, che consente di tracciare le versioni delle immagini nelle cartelle, utilizzando l'assegnazione di tag per l'identificazione. 
+    \end{itemize}
