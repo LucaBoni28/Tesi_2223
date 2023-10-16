@@ -1,0 +1,72 @@
+\chapter{ESP32-CAM Module}
+Nel prossimo capitolo si tratta della descrizione della parte hardware principale del intero sistema, la ESP32-CAM che è una scheda low-cost della A.I. Thinker. A bordo è presente una telecamera da 2 Megapixel (OV2640), insieme ad un modulo Wi-Fi 802.11, un Bluetooth dual-mode (classico e BLE), uno slot per una memoria mini SD fino a 4 GB e 9 pin per ingressi e uscite. Inoltre, è installato frontalmente un LED ad alta luminosità che può essere impiegato come flash oppure come illuminatore per la scena da riprendere.
+L'intera scheda è programmabile direttamente tramite l'IDE Arduino e può essere utilizzata in varie applicazioni IoT come in dispositivi domestici, controllo wireless industriale, monitoraggio wireless, identificazione QR code e molte altre applicazioni IoT. Per maggiori informazioni tecniche si trova il datasheet del dispositivo nell'elenco degli allegati.
+
+\section{Descrizione del programma}
+Nei paragrafi successivi si vuole illustrare in maggior dettaglio il programma caricato nella memoria della scheda, partendo dalle configurazioni iniziali fino ad arrivare alle funzioni che gestiscono la trasmissione delle immagini. È stato scelto, per comprendere al meglio il comportamento del software, di realizzare un flowchart che mettesse in evidenza il flusso principale, evitando di dover approfondire ogni singola funzione e rendendo così la spiegazione più leggera. \\
+
+IMMAGINE DEL FLOWCHART \\
+
+Prima di iniziare il vero e proprio approfondimento sul diagramma di flusso si vuole soffermarsi sulle righe di codice di configurazione poste all'inizio dell'intero programma.
+Nelle prime righe della figura xxxx sono presenti i comandi per includere le librerie necessarie per il funzionamento generale del programma, la configurazione della rete Wi-Fi e del protocollo MQTT.
+Nello specifico la libreria “WiFi.h” mette a disposizione i comandi per la gestione della connessione Wi-Fi alla quale la CAM si deve connettere, la libreria “PubSubClient.h” offre la possibilità di utilizzare l'insieme di comandi per la configurazione e il controllo del protocollo MQTT, infine la libreria “Base.h” permette la gestione dell'immagine, partendo dalla codifica fino alla trasmissione e ricezione.
+
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap4/IMM/01_Config}
+    \caption{Comandi preliminari di configurazione}\label{fig: preliminari}
+\end{figure}
+
+La configurazione MQTT risulta, come si può vedere dalla figura sopra riportata, leggermente più complessa, data la necessità di definire oltre al broker di gestione, i canali di comunicazione. Infatti, se per la connessione Wi-Fi è sufficiente definire il SSID e la password, per il protocollo MQTT, quest'ultimi vengono sostituiti dal nome del server e dalla porta, ma inoltre è fondamentale indicare anche i canali di trasmissione e ricezione attraverso i quali è possibile inviare le immagini. Nella configurazione MQTT sono stati introdotti anche un username e una password per poter essere identificati dal broker e non rendere accessibili a tutti le informazioni trasmesse lungo i canali di comunicazione.
+
+Proseguendo con il codice si può osservare la parte relativa alla configurazione vera e propria della telecamera, partendo dalla definizione dei pin, passando per l'impostazione del frame-size fino ad arrivare al settaggio dei parametri quali luminosità e saturazione.
+
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.35\textwidth]{03_capitoli/Cap4/IMM/03_PrimaInitCamera}
+    \qquad\qquad
+    \includegraphics[width=0.55\textwidth]{03_capitoli/Cap4/IMM/04_SecInitCamera}
+    \caption{Funzione per la configurazione della telecamera}\label{fig: configTele}
+\end{figure}
+  
+Per terminare la descrizione della fase di configurazione è doveroso aggiungere una piccola spiegazione sulla struttura delle funzioni che si occupano delle comunicazioni.
+La prima connessione fondamentale per il funzionamento del programma è la rete Wifi, infatti il software, una volta avviato richiama la funzione “initWifi” per procedere alla connessione internet. Per garantire che la connessione vada a buon fine, all'interno del codice è stato inserito il comando “while”, il quale ha come condizione di controllo proprio lo stato del Wifi, quindi grazie a questa particolarità si ha la certezza che la telecamera riesca a connettersi alla rete preimpostata.
+Per avere un più chiaro feedback durante la fase di connessione viene stampato a video il nome del WiFi al quale la telecamera sta provando a connettersi e una volta connessa restituisce l'indirizzo IP.
+
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap4/IMM/05_InitWiFi}
+    \qquad\qquad
+    \includegraphics[width=0.5\textwidth]{03_capitoli/Cap4/IMM/06_MQTTconnect}
+    \caption{Funzione per la configurazione delle connessioni Wifi e MQTT}\label{fig: configConnect}
+\end{figure}
+
+L'altra importante funzione che gestisce le comunicazioni è quella relativa al protocollo MQTT. Anche in questo caso il programma si blocca all'interno di un while fintanto che non è in grado di connettersi al broker preselezionato. Questo tipo di comportamento è stato appositamente pensato, perché il sistema può diventare operativo solo nel momento in cui c'è una connessione MQTT valida, altrimenti le immagini non possono essere inviate al software Node-Red e quindi non è possibile svolgere le operazioni di estrazione delle informazioni.
+Una particolarità del protocollo MQTT è legata al nome degli utenti che si connettono, infatti se si prova a richiedere l'accesso allo stesso broker con lo stesso ID più di una volta, è molto probabile che la richiesta venga rifiutata perché il broker ha già autorizzato un utente con quel determinato nome. Per ovviare a questo problema, all'interno della funzione, si genera un ID casuale che viene poi inserito all'interno del comando di connessione insieme all'username e alla password precedentemente definiti.
+
+A questo punto la telecamera è ben configurata ed operativa, quindi ora si può passare alla descrizione del funzionamento principale del programma. Il comando che da inizio alle operazioni è inviato dal software di gestione Node-red, il quale invia alla telecamera, tramite MQTT l'ordine di catturare un'immagine. Al fine di rendere l'intero sistema automatico, questo comando è stato programmato in modo tale che venga inviato all'incirca ogni sette secondi, così che Node-Red possa ripetere ciclicamente le operazioni programmate per ogni immagine raccolta. Una volta ricevuto il comando la prima procedura che mette in atto la telecamera è la decodifica dello stesso, infatti il codice prevede la possibilità di inviare diversi tipi di comandi quindi è necessario riconoscere la richiesta inviata. Si occupano di questa operazione le funzioni “callback” e “getcomand”, più precisamente la prima richiama la seconda che ha il compito di decifrare, carattere per carattere la stringa che rappresenta il comando, quindi la funzione “getcomand” viene eseguita un numero di volte pari alla lunghezza della stringa del comando.
+Al fine del funzionamento principale del sistema, la possibilità di inviare diversi comandi non è essenziale, ma è stato scelta questa opzione per eventuali modifiche in futuro. Per il momento sono state implementate, oltre al comando di cattura, altre procedure come il riavvio della telecamera, il reset della connessione Wifi.
+
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap4/IMM/07_callback}
+    \qquad\qquad
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap4/IMM/08_getCommand}
+    \caption{Codice delle funzioni Callback e GetCommand}\label{fig: FunzCallGet}
+\end{figure}
+
+Una volta riconosciuto il comando, la funzione “callback” richiama la procedura attraverso la funzione “executeComand”, che si occupa dell'esecuzione effettiva. La funzione seguente esegue una specifica porzione di codice, usando il contenuto della variabile “cmd” come selettore. Per esempio nel caso in cui il comando inviato sia quello relativo al reset della telecamera, il software eseguirà la sola parte di codice presente all'interno del “if” che soddisfa tale contenuto. Nel caso in cui la richiesta sia quella di cattura foto, allora la funzione “executeComand” andrà a richiamare la funzione “SendImage” che si occupa dell'invio effettivo della foto catturata. Di seguito è riportato il codice delle due funzioni.
+
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap4/IMM/09_PrimaexecuteCommand}
+    \caption{Codice della funzione ExecuteCommand}\label{fig: FunzExe}
+\end{figure}
+ 
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap4/IMM/12_PrimaSendImage}
+    \qquad\qquad
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap4/IMM/13_SecSendImage}
+    \caption{Codice della funzione SendImage}\label{fig: FunzSend}
+\end{figure}
