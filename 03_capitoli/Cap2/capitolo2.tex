@@ -7,7 +7,7 @@ Un protocollo che ormai è diventato quasi uno standard nel mondo IoT è l'MQTT.
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.35\textwidth]{03_capitoli/Cap2/IMM/01_MQTT}
+    \includegraphics[width=12cm]{03_capitoli/Cap2/IMM/01_MQTT}
     \caption{MQTT}\label{MQTT}
 \end{figure}
 
@@ -17,13 +17,15 @@ In questo modo il broker comprende che un determinato client può ascoltare un a
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.5\textwidth]{03_capitoli/Cap2/IMM/03_Funz}
+    \includegraphics[width=12cm]{03_capitoli/Cap2/IMM/3.1_Funz}
     \caption{Schema rappresentativo di una semplice struttura MQTT}\label{SchemaMQTT}
 \end{figure}
 
 Quindi, un sistema che sfrutta l'impiego del protocollo MQTT è costituito da tre elementi principali: il client, il broker e la connessione. Il client può essere definito come un qualsiasi dispositivo, che è in grado di eseguire una libreria MQTT, la quale permette allo stesso dispositivo di inviare e ricevere messaggi, in altri termini il client è un qualsiasi strumento capace di comunicare utilizzando il protocollo MQTT su una rete. Il broker, invece può essere definito come un sistema backend che assume il ruolo di coordinatore dell'intero sistema, infatti alcuni compiti di cui si deve occupare sono la gestione della ricezione dei messaggi, il filtraggio degli stessi e l'identificazione dei client sottoscritti a ciascun messaggio.
 
 Un aspetto tecnologicamente significativo relativo alla connessione tra client e broker risiede nella possibilità di impostare un livello di qualità del servizio, infatti come descritto nel paragrafo precedente questo protocollo è molto semplice e leggero, ma allo stesso tempo garantisce un buon livello di affidabilità e garanzia della consegna. Il primo livello che può essere utilizzato prende il nome di "At most once”, con il quale il messaggio viene inviato una sola volta senza conferma di ricezione, il successivo step è “At least once”, dove il messaggio viene inviato più volte finché non si ottiene una conferma di ricezione, infine l'ultimo livello è “Exactly once”, con il quale il messaggio viene inviato una e una sola volta con conferma di ricezione.
+
+\newpage
 
 \section{MQTT.cool: un gateway che potenzia il protocollo MQTT}
 Per comprendere al meglio il motivo per cui la Lightstreamer, società di Gruppo Par-Tec, abbiamo introdotto un particolare gateway per migliorare il protocollo MQTT è necessario conoscere almeno i principali limiti dello protocollo stesso. Il primo che si vuole sottolineare è relativo al fatto che l'MQTT nasce con l'esigenza di gestire una comunicazione machine-to-machine e non una comunicazione machine-to-human, come invece richiede, oggigiorno il mondo dell'Internet delle Cose. La Lightstreamer, con l'introduzione di questo nuovo strumento, ha fatto si che questo limite venisse superato, rendendo compatibile il protocollo MQTT con il mondo di internet e dando la possibilità di trasmettere i dati a qualsiasi client connesso al web pur mantenendo le capacità di real time e senza trascurare gli aspetti di sicurezza.

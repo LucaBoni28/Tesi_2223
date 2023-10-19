@@ -43,17 +43,24 @@ Un altro ambito in cui può essere applicato il Machine Learning è nel monitora
 Un'altra applicazione molto interessante del Machine Learning riguarda l'impiego di questa tecnologia nel mondo della logistica e delle supply chain, infatti una continua analisi dei movimenti dei mezzi di trasporto permette di realizzare un algoritmo in grado di ottimizzare i piani di trasporto merci, tenendo in considerazione aspetti come i costi, le distanze e la flessibilità dei tempi di vendita. Inoltre un'analisi più approfondita rende possibile migliorare la rapidità e l'accuratezza nel prendere decisioni, con la conseguenza positiva di poter soddisfare con maggior puntualità e a prezzi più convenienti la domanda dei clienti.
 Una forte integrazione del Machine Learning in questo campo, ha portato allo sviluppo di quelli che oggi sono definiti Digital Twins, ovvero modelli digitali che rappresentano in tutto e per tutto la realtà con i quali vengono svolte delle simulazioni con l'obiettivo di perfezionare i servizi offerti reali, conoscendo però in anticipo l'effetto di una determinata decisione.
 
-\begin{figure}[ht]
+\begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap3/IMM/05_ML}
-    \qquad\qquad
-    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap3/IMM/06_ML}
-    \caption{Esempi di applicazione del Machine Learning}\label{Esempi}
+    \begin{minipage}[c]{.4\textwidth}
+        \centering
+        \setlength{\captionmargin}{0pt}%
+        \includegraphics[width=\textwidth]{03_capitoli/Cap3/IMM/05_ML}
+        \caption{Esempio di applicazione del ML}
+    \end{minipage}%
+    \hspace{10mm}%
+    \begin{minipage}[c]{.4\textwidth}
+        \centering
+        \setlength{\captionmargin}{0pt}%
+        \includegraphics[width=\textwidth]{03_capitoli/Cap3/IMM/06_ML}
+        \caption{Esempio di Digital Twin}
+    \end{minipage}
 \end{figure}
 
-
-
-\section{modelli MAX}
+\section{Modelli MAX}
 IBM Developer è una comunità globale di programmatori, sviluppatori e mette a disposizione numerose risorse digitali per tutti coloro che vogliono imparare o condividere la propria esperienza. Il sito web IBM Developer ospita un'ampia gamma di risorse, strumenti e conversazioni con esperti in materia che aiutano gli sviluppatori a costruire e rafforzare le proprie competenze nell'ambito del open source, dell'intelligenza artificiale e in molti altri campi.
 
 Tra le varie risorse disponibili è presente il Machine Asset eXchange (MAX) un catalogo di modelli di deep learning gratuiti e all'avanguardia per domini applicativi comuni, come l'elaborazione di testi, immagini, audio e video. I modelli su MAX sono stati studiati, pre-addestrati, impacchettati e pubblicati come immagini di container Docker e sono pronti per essere distribuiti in ambienti locali o cloud utilizzando Kubernetes \cite{Kubernetes}. L'immagine Docker contiene il codice eseguibile con le istruzioni necessarie per poter creare un'applicazione in grado di eseguire i modelli di machine learning utili al progetto. In realtà attraverso Docker è possibile creare un qualsiasi tipo di applicazione, a partire da un semplice programma fino ad arrivare anche a veri e propri sistemi operativi, quali Ubuntu, Windows ecc… Per non dilungarsi troppo nella spiegazione e nel funzionamento di Docker si procede con la descrizione dei modelli utilizzati nel progetto finale, rimandando ad un breve approfondimento su Docker nella sezione successiva.
@@ -67,13 +74,20 @@ Riassumendo tutti i passaggi, il sistema cattura un'immagine, la trasmette ai du
 \subsection{Docker}
 Come anticipato precedentemente, in questa sezione si vuole descrivere più in dettaglio il funzionamento di Docker che all'interno del sistema riveste un ruolo più marginale, seppur importante rispetto agli altri programmi presenti, infatti l'utilizzo di questo software è stato introdotto esclusivamente per poter utilizzare i modelli di machine learning descritti.
 
-Docker è una piattaforma di containerizzazione open source che consente agli sviluppatori di impacchettare le applicazioni in container, cioè componenti eseguibili standardizzati che combinano il codice sorgente delle applicazioni con le librerie e le dipendenze del sistema operativo (SO) necessarie per eseguire tale codice in qualsiasi ambiente. Docker è essenzialmente un toolkit che permette di creare, implementare, eseguire, aggiornare e arrestare i container utilizzando dei semplici comandi e un'automazione che consente di risparmiare lavoro tramite un'unica API (Application Programming Interface).
+%\begin{wrapfigure}{r}{5cm}
+ %   \centering
+  %  \setlength{\columnsep}{1cm}
+   % \includegraphics[width=5cm]{03_capitoli/Cap3/IMM/01_DockerLogo}
+    %\caption{Logo di Docker}\label{LogoDocker} 
+%\end{wrapfigure}
 
-\begin{figure}[ht]
+\begin{floatingfigure}[r]{5cm}
     \centering
-    \includegraphics[width=0.3\textwidth]{03_capitoli/Cap3/IMM/01_DockerLogo}
-    \caption{Logo di Docker}\label{LogoDocker}
-\end{figure}
+    \includegraphics[width=5cm]{03_capitoli/Cap3/IMM/01_DockerLogo}
+    \caption{Logo di Docker}\label{LogoDocker} 
+\end{floatingfigure}
+
+Docker è una piattaforma di containerizzazione open source che consente agli sviluppatori di impacchettare le applicazioni in container, cioè componenti eseguibili standardizzati che combinano il codice sorgente delle applicazioni con le librerie e le dipendenze del sistema operativo (SO) necessarie per eseguire tale codice in qualsiasi ambiente. Docker è essenzialmente un toolkit che permette di creare, implementare, eseguire, aggiornare e arrestare i container utilizzando dei semplici comandi e un'automazione che consente di risparmiare lavoro tramite un'unica API (Application Programming Interface).
 
 
 
@@ -86,8 +100,8 @@ Il crescente uso della piattaforma Docker rispetto alle Virtual Machine è incen
 
 \begin{figure}[!ht]
     \centering
-    \includegraphics[width=0.6\textwidth]{03_capitoli/Cap3/IMM/02_VMvsDock}
-    \caption{Logo di Docker}\label{VMvsDocker}
+    \includegraphics[width=0.7\textwidth]{03_capitoli/Cap3/IMM/02_VMvsDock}
+    \caption{Architettura di Docker vs machine virtuali}\label{VMvsDocker}
 \end{figure}
 
 \subsection{Strumenti e termini di Docker}
