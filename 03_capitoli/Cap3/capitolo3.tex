@@ -13,10 +13,10 @@ La parte fondamentale del Machine Learning è proprio l'apprendimento e in merit
  
 \begin{figure}[ht]
     \centering
-    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap3/IMM/02_ML}
-    \qquad\qquad
-    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap3/IMM/03_ML}
-    \caption{principali approcci di apprendimento per una rete di macchine learning}\label{ML}
+    \includegraphics[width=0.5\textwidth]{03_capitoli/Cap3/IMM/02_ML}
+    %\qquad\qquad
+    %\includegraphics[width=0.5\textwidth]{03_capitoli/Cap3/IMM/03_ML}
+    \caption{Principali approcci di apprendimento per una rete di macchine learning}\label{ML}
 \end{figure}
 
 Oggigiorno esistono due principali approcci per l'apprendimento, il Machine Learning supervisionato e quello non supervisionato, che si differenziano per le modalità con cui ciascun algoritmo apprende dai dati di addestramento.
@@ -30,13 +30,16 @@ clustering k-means \cite{maggioliClutering}, l'analisi di componenti principali 
 \section{Alcune applicazioni in ambito industriale}
 Una prima applicazione che in genere viene presentata per introdurre al Machine Learning è la manutenzione predittiva, che è costituita da un algoritmo capace di stabilire il momento della sostituzione di un determinato componente oppure di quantificare la probabilità di rottura dello stesso componente nel medio periodo. La realizzazione di un modello di questo tipo segue i passaggi che sono stati descritti prima, cioè quindi la prima operazione che deve essere svolta è la raccolta di dati, che nel caso specifico possono essere la misura di grandezze come la temperatura, le vibrazioni, il consumo d'energia ecc.. e poi una volta realizzato un dataset sufficientemente corposo, inizia la fase di training, ovverosia d'allenamento. Anche in questo caso vale il discorso che maggiore è la quantità di dati e di casi esaminati, migliori saranno le prestazioni e le previsioni fornite dal software di Machine Learning.
 
-Infine per concludere la descrizione di questo esempio si può aggiungere che il vantaggio introdotto dall'utilizzo di un software di Machine Learning è oggettivo, infatti le aziende possono cambiare radicalmente il modo tradizionale di organizzare la manutenzione ordinaria, passando da una manutenzione a intervalli temporali regolari ad un intervento addirittura in anticipo rispetto alla rottura del componente, evitando così fermi produttivi a causa di guasti improvvisi.
-
-\begin{figure}[ht]
+\begin{figure}
     \centering
-    \includegraphics[width=0.6\textwidth]{03_capitoli/Cap3/IMM/04_Manu}
-    \caption{tempistiche di intervento su un motore a seconda del tipo di manutenzione}\label{Manu}
+    \begin{minipage}[c]{14cm}
+        \centering
+        \includegraphics[width=14cm]{03_capitoli/Cap3/IMM/04_Manu}
+    \end{minipage}
+    \caption{Tempistiche di intervento a seconda del tipo di manutenzione}\label{Manu}
 \end{figure}
+
+Infine per concludere la descrizione di questo esempio si può aggiungere che il vantaggio introdotto dall'utilizzo di un software di Machine Learning è oggettivo, infatti le aziende possono cambiare radicalmente il modo tradizionale di organizzare la manutenzione ordinaria, passando da una manutenzione a intervalli temporali regolari ad un intervento addirittura in anticipo rispetto alla rottura del componente, evitando così fermi produttivi a causa di guasti improvvisi.
 
 Un altro ambito in cui può essere applicato il Machine Learning è nel monitoraggio e controllo dei processi produttivi, infatti con l'impiego di sistemi ottici affiancati da un software di Machine Learning, i sistemi del controllo qualità sono in grado di riconoscere ed identificare i prodotti lungo la catena di montaggio, andando a evidenziare possibili difetti di produzione con un margine d'errore molto basso.
 
@@ -45,14 +48,7 @@ Una forte integrazione del Machine Learning in questo campo, ha portato allo svi
 
 \begin{figure}[htbp]
     \centering
-    \begin{minipage}[c]{.4\textwidth}
-        \centering
-        \setlength{\captionmargin}{0pt}%
-        \includegraphics[width=\textwidth]{03_capitoli/Cap3/IMM/05_ML}
-        \caption{Esempio di applicazione del ML}
-    \end{minipage}%
-    \hspace{10mm}%
-    \begin{minipage}[c]{.4\textwidth}
+    \begin{minipage}[c]{.45\textwidth}
         \centering
         \setlength{\captionmargin}{0pt}%
         \includegraphics[width=\textwidth]{03_capitoli/Cap3/IMM/06_ML}
@@ -100,8 +96,8 @@ Il crescente uso della piattaforma Docker rispetto alle Virtual Machine è incen
 
 \begin{figure}[!ht]
     \centering
-    \includegraphics[width=0.7\textwidth]{03_capitoli/Cap3/IMM/02_VMvsDock}
-    \caption{Architettura di Docker vs machine virtuali}\label{VMvsDocker}
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap3/IMM/02_VMvsDock}
+    \caption{Architettura di Docker e Machine Virtuali a confronto}\label{VMvsDocker}
 \end{figure}
 
 \subsection{Strumenti e termini di Docker}

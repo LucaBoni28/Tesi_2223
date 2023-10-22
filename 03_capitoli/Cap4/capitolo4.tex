@@ -7,15 +7,22 @@ Nei paragrafi successivi si vuole illustrare in maggior dettaglio il programma c
 
 IMMAGINE DEL FLOWCHART \\
 
+\begin{figure}
+    \centering
+    \begin{minipage}[c]{7cm}
+        \centering
+        \includegraphics[width=7cm]{03_capitoli/Cap4/IMM/01_Config}
+    \end{minipage}
+    \caption{Comandi preliminari di configurazione}\label{fig: preliminari}
+\end{figure}
+
 Prima di iniziare il vero e proprio approfondimento sul diagramma di flusso si vuole soffermarsi sulle righe di codice di configurazione poste all'inizio dell'intero programma.
 Nelle prime righe della figura xxxx sono presenti i comandi per includere le librerie necessarie per il funzionamento generale del programma, la configurazione della rete Wi-Fi e del protocollo MQTT.
 Nello specifico la libreria “WiFi.h” mette a disposizione i comandi per la gestione della connessione Wi-Fi alla quale la CAM si deve connettere, la libreria “PubSubClient.h” offre la possibilità di utilizzare l'insieme di comandi per la configurazione e il controllo del protocollo MQTT, infine la libreria “Base.h” permette la gestione dell'immagine, partendo dalla codifica fino alla trasmissione e ricezione.
 
-\begin{figure}[htp]
-    \centering
-    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap4/IMM/01_Config}
-    \caption{Comandi preliminari di configurazione}\label{fig: preliminari}
-\end{figure}
+% \begin{listings}
+%     \lstinputlisting[firstline=10, lastline=29]{03_capitoli/Cap4/v4_ESP32CAM_MQTT.ino}
+% \end{listings}
 
 La configurazione MQTT risulta, come si può vedere dalla figura sopra riportata, leggermente più complessa, data la necessità di definire oltre al broker di gestione, i canali di comunicazione. Infatti, se per la connessione Wi-Fi è sufficiente definire il SSID e la password, per il protocollo MQTT, quest'ultimi vengono sostituiti dal nome del server e dalla porta, ma inoltre è fondamentale indicare anche i canali di trasmissione e ricezione attraverso i quali è possibile inviare le immagini. Nella configurazione MQTT sono stati introdotti anche un username e una password per poter essere identificati dal broker e non rendere accessibili a tutti le informazioni trasmesse lungo i canali di comunicazione.
 
@@ -23,9 +30,12 @@ Proseguendo con il codice si può osservare la parte relativa alla configurazion
 
 \begin{figure}[htp]
     \centering
-    \includegraphics[width=0.35\textwidth]{03_capitoli/Cap4/IMM/03_PrimaInitCamera}
-    \qquad\qquad
-    \includegraphics[width=0.55\textwidth]{03_capitoli/Cap4/IMM/04_SecInitCamera}
+    \begin{minipage}[c]{6cm}
+        \includegraphics[width=5cm]{03_capitoli/Cap4/IMM/03_PrimaInitCamera}
+    \end{minipage}
+    \begin{minipage}[c]{10cm}
+        \includegraphics[width=10cm]{03_capitoli/Cap4/IMM/04_SecInitCamera}
+    \end{minipage}
     \caption{Funzione per la configurazione della telecamera}\label{fig: configTele}
 \end{figure}
   
@@ -35,38 +45,45 @@ Per avere un più chiaro feedback durante la fase di connessione viene stampato 
 
 \begin{figure}[htp]
     \centering
-    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap4/IMM/05_InitWiFi}
-    \qquad\qquad
-    \includegraphics[width=0.5\textwidth]{03_capitoli/Cap4/IMM/06_MQTTconnect}
+    \begin{minipage}[c]{7cm}
+        \includegraphics[width=7cm]{03_capitoli/Cap4/IMM/05_InitWiFi}
+    \end{minipage}
+    \begin{minipage}[c]{9cm}
+        \includegraphics[width=9cm]{03_capitoli/Cap4/IMM/06_MQTTconnect}
+    \end{minipage}
     \caption{Funzione per la configurazione delle connessioni Wifi e MQTT}\label{fig: configConnect}
 \end{figure}
 
 L'altra importante funzione che gestisce le comunicazioni è quella relativa al protocollo MQTT. Anche in questo caso il programma si blocca all'interno di un while fintanto che non è in grado di connettersi al broker preselezionato. Questo tipo di comportamento è stato appositamente pensato, perché il sistema può diventare operativo solo nel momento in cui c'è una connessione MQTT valida, altrimenti le immagini non possono essere inviate al software Node-Red e quindi non è possibile svolgere le operazioni di estrazione delle informazioni.
 Una particolarità del protocollo MQTT è legata al nome degli utenti che si connettono, infatti se si prova a richiedere l'accesso allo stesso broker con lo stesso ID più di una volta, è molto probabile che la richiesta venga rifiutata perché il broker ha già autorizzato un utente con quel determinato nome. Per ovviare a questo problema, all'interno della funzione, si genera un ID casuale che viene poi inserito all'interno del comando di connessione insieme all'username e alla password precedentemente definiti.
 
-A questo punto la telecamera è ben configurata ed operativa, quindi ora si può passare alla descrizione del funzionamento principale del programma. Il comando che da inizio alle operazioni è inviato dal software di gestione Node-red, il quale invia alla telecamera, tramite MQTT l'ordine di catturare un'immagine. Al fine di rendere l'intero sistema automatico, questo comando è stato programmato in modo tale che venga inviato all'incirca ogni sette secondi, così che Node-Red possa ripetere ciclicamente le operazioni programmate per ogni immagine raccolta. Una volta ricevuto il comando la prima procedura che mette in atto la telecamera è la decodifica dello stesso, infatti il codice prevede la possibilità di inviare diversi tipi di comandi quindi è necessario riconoscere la richiesta inviata. Si occupano di questa operazione le funzioni “callback” e “getcomand”, più precisamente la prima richiama la seconda che ha il compito di decifrare, carattere per carattere la stringa che rappresenta il comando, quindi la funzione “getcomand” viene eseguita un numero di volte pari alla lunghezza della stringa del comando.
-Al fine del funzionamento principale del sistema, la possibilità di inviare diversi comandi non è essenziale, ma è stato scelta questa opzione per eventuali modifiche in futuro. Per il momento sono state implementate, oltre al comando di cattura, altre procedure come il riavvio della telecamera, il reset della connessione Wifi.
+A questo punto la telecamera è ben configurata ed operativa, quindi ora si può passare alla descrizione del funzionamento principale del programma. Il comando che da inizio alle operazioni è inviato dal software di gestione Node-red, il quale invia alla telecamera, tramite MQTT l'ordine di catturare un'immagine. Al fine di rendere l'intero sistema automatico, questo comando è stato programmato in modo tale che venga inviato all'incirca ogni sette secondi, così che Node-Red possa ripetere ciclicamente le operazioni programmate per ogni immagine raccolta.
 
 \begin{figure}[htp]
     \centering
-    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap4/IMM/07_callback}
-    \qquad\qquad
-    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap4/IMM/08_getCommand}
+    \begin{minipage}[c]{8cm}
+        \includegraphics[width=8cm]{03_capitoli/Cap4/IMM/07_callback}
+    \end{minipage}
+    \begin{minipage}[c]{8cm}
+        \includegraphics[width=9cm]{03_capitoli/Cap4/IMM/08_getCommand}
+    \end{minipage}
     \caption{Codice delle funzioni Callback e GetCommand}\label{fig: FunzCallGet}
 \end{figure}
 
+Una volta ricevuto il comando la prima procedura che mette in atto la telecamera è la decodifica dello stesso, infatti il codice prevede la possibilità di inviare diversi tipi di comandi quindi è necessario riconoscere la richiesta inviata. Si occupano di questa operazione le funzioni “callback” e “getcomand”, più precisamente la prima richiama la seconda che ha il compito di decifrare, carattere per carattere la stringa che rappresenta il comando, quindi la funzione “getcomand” viene eseguita un numero di volte pari alla lunghezza della stringa del comando.
+Al fine del funzionamento principale del sistema, la possibilità di inviare diversi comandi non è essenziale, ma è stato scelta questa opzione per eventuali modifiche in futuro. Per il momento sono state implementate, oltre al comando di cattura, altre procedure come il riavvio della telecamera, il reset della connessione Wifi.
+
 Una volta riconosciuto il comando, la funzione “callback” richiama la procedura attraverso la funzione “executeComand”, che si occupa dell'esecuzione effettiva. La funzione seguente esegue una specifica porzione di codice, usando il contenuto della variabile “cmd” come selettore. Per esempio nel caso in cui il comando inviato sia quello relativo al reset della telecamera, il software eseguirà la sola parte di codice presente all'interno del “if” che soddisfa tale contenuto. Nel caso in cui la richiesta sia quella di cattura foto, allora la funzione “executeComand” andrà a richiamare la funzione “SendImage” che si occupa dell'invio effettivo della foto catturata. Di seguito è riportato il codice delle due funzioni.
 
-\begin{figure}[htp]
+\begin{figure}
     \centering
-    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap4/IMM/09_PrimaexecuteCommand}
-    \caption{Codice della funzione ExecuteCommand}\label{fig: FunzExe}
-\end{figure}
- 
-\begin{figure}[htp]
-    \centering
-    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap4/IMM/12_PrimaSendImage}
-    \qquad\qquad
-    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap4/IMM/13_SecSendImage}
-    \caption{Codice della funzione SendImage}\label{fig: FunzSend}
+    \begin{minipage}[c]{8cm}
+        \includegraphics[width=8cm]{03_capitoli/Cap4/IMM/09_PrimaexecuteCommand}
+    \end{minipage}
+    \begin{minipage}[c]{8cm}
+        \includegraphics[width=7cm]{03_capitoli/Cap4/IMM/12_PrimaSendImage}
+        \qquad\qquad
+        \includegraphics[width=9cm]{03_capitoli/Cap4/IMM/13_SecSendImage}
+    \end{minipage}
+    \caption{Codice delle funzioni ExecuteCommand e SendImage}\label{fig: FunzExeSend}
 \end{figure}
