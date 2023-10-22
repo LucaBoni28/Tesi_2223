@@ -1,72 +1,121 @@
-\chapter{ESP32-CAM Module}
-Nel prossimo capitolo si tratta della descrizione della parte hardware principale del intero sistema, la ESP32-CAM che è una scheda low-cost della A.I. Thinker. A bordo è presente una telecamera da 2 Megapixel (OV2640), insieme ad un modulo Wi-Fi 802.11, un Bluetooth dual-mode (classico e BLE), uno slot per una memoria mini SD fino a 4 GB e 9 pin per ingressi e uscite. Inoltre, è installato frontalmente un LED ad alta luminosità che può essere impiegato come flash oppure come illuminatore per la scena da riprendere.
-L'intera scheda è programmabile direttamente tramite l'IDE Arduino e può essere utilizzata in varie applicazioni IoT come in dispositivi domestici, controllo wireless industriale, monitoraggio wireless, identificazione QR code e molte altre applicazioni IoT. Per maggiori informazioni tecniche si trova il datasheet del dispositivo nell'elenco degli allegati.
+\chapter{Node-Red}
+Il software principale di gestione del intero sistema è appunto Node-red, esso infatti gestisce tutte le operazioni partendo dalla cattura dell'immagine fino ad arrivare al costante aggiornamento del database con le nuove immagini catturate e generate.
+Node-Red è un linguaggio di programmazione a blocchi, sviluppato per gestire agevolmente flussi di dati che viaggiano in ambiente IoT o generati da sensori attraverso la programmazione flow-based. Il programma mette a disposizione degli utenti un editor di flussi basato su browser, che grazie ad un'ampia galleria di nodi presenti nella palette della dashboard, semplifica il collegamento e la realizzazione dei flussi, che possono essere distribuiti in runtime con un semplice click. Le informazioni tra i nodi costituenti un flusso viaggiano sotto forma di messaggi (msg) alfa-numerici o di altro tipo (json), contenuti nei blocchi payload o msg.payload. Ciascun messaggio può essere inviato ad un nodo e successivamente trasmesso al quello successivo in modo tale che possa essere svolta l'operazione per cui il nodo stesso è stato programmato.
+È stato scelto di sviluppare l'intero progetto utilizzando Node-red perché il suo utilizzo appare molto semplice ed inoltre basandosi su il protocollo MQTT risulta la scelta migliore per l'obiettivo postosi, cioè la realizzazione di un'applicazione IoT. Il runtime è basato su Node.js, un ambiente di compilazione che permette di eseguire codice Javascript come un qualsiasi linguaggio di programmazione, infatti quest'ultimo nasce come linguaggio web lato client quindi eseguibile solo in un browser. La grande rivoluzione di Node.js è stata poter sfruttare questo linguaggio, veloce da imparare e uno dei più conosciuti al mondo, per qualsiasi programma, da elaborazioni statistiche, scientifiche fino a interazioni con rete e database.
+Node.js nasce nel 2009 da V8, un motore sviluppato da Google per eseguire Javascript per il browser Chrome. Grazie alla capacità di lavorare in modalità stand-alone, ovvero come programma autonomo, il motore V8 ha dato vita a tutte le potenzialità di Node.js. Ulteriori caratteristiche di questo ambiente sono la disponibilità del codice sorgente unita all'utilizzo multipiattaforma che lo rende utilizzabile su qualsiasi sistema operativo. Infine, Node.js si basa su un meccanismo di reazione agli eventi che permette di consumare poche risorse ed essere opportunamente reattivo quando richiesto.
 
-Nei paragrafi successivi si vuole illustrare in maggior dettaglio il programma caricato nella memoria della scheda, partendo dalle configurazioni iniziali fino ad arrivare alle funzioni che gestiscono la trasmissione delle immagini. È stato scelto, per comprendere al meglio il comportamento del software, di realizzare un flowchart che mettesse in evidenza il flusso principale, evitando di dover approfondire ogni singola funzione e rendendo così la spiegazione più leggera. \\
+Terminata una generale panoramica su Node-Red, nei paragrafi successivi si vuole approfondire il funzionamento dei vari blocchi costituenti l'intero programma di gestione. Grazie ad un'ampia scelta di librerie preesistenti è stato possibile mettere a disposizione dell'utente i nodi necessari per lo sviluppo del software, di seguito verranno spiegati i principali. Come si può notare dall'immagine sottostante, si è diviso il diagramma complessivo in blocchi funzionali in modo tale da rendere più comprensibile la spiegazione.
 
-IMMAGINE DEL FLOWCHART \\
+Sono presenti tre gruppi:
+    \begin{enumerate}
+        \item Invio del comando e ricezione dell'immagine
+        \item Elaborazione immagine costituita dai seguenti subflow
+                \begin{itemize}
+                    \item Subflow SICT
+                    \item Subflow MAXModels
+                    \item Subflow SCI
+                    \item Subflow SBBT
+                    \item Subflow SBBI
+                \end{itemize}
+        \item Decodifica del QR-code
+    \end{enumerate}
 
-Prima di iniziare il vero e proprio approfondimento sul diagramma di flusso si vuole soffermarsi sulle righe di codice di configurazione poste all'inizio dell'intero programma.
-Nelle prime righe della figura xxxx sono presenti i comandi per includere le librerie necessarie per il funzionamento generale del programma, la configurazione della rete Wi-Fi e del protocollo MQTT.
-Nello specifico la libreria “WiFi.h” mette a disposizione i comandi per la gestione della connessione Wi-Fi alla quale la CAM si deve connettere, la libreria “PubSubClient.h” offre la possibilità di utilizzare l'insieme di comandi per la configurazione e il controllo del protocollo MQTT, infine la libreria “Base.h” permette la gestione dell'immagine, partendo dalla codifica fino alla trasmissione e ricezione.
+MANCA L'IMMAGINE DEL DIAGRAMMA NODE-RED CON EVIDENZIATO I 3 GRUPPI
+\\
+
+\section{Invio del comando e ricezione dell'immagine}
+In questa parte di diagramma il software si occupa di inviare, tramite MQTT il comando “?takepicture” che ESP32-CAM traduce nella sequenza di comandi necessari per la cattura di una foto. Siccome l'obiettivo è di creare un database che si aggiorni automaticamente, il comando per la cattura della foto è stato impostato in modo tale da essere inviato circa ogni 7 secondi. Nella figura xxxx si possono osservare le impostazioni per la connessione MQTT: alla voce server è stato inserito il broker di gestione dell'università mentre nella
+casella Topic si è inserito il canale di comunicazione di invio o di ricezione.
+Ogni volta che il sistema riceve una nuova foto, quest'ultima viene visualizzata a schermo tramite il nodo “image preview”.
 
 \begin{figure}[htp]
     \centering
-    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap5/IMM/01_Config}
-    \caption{Comandi preliminari di configurazione}\label{fig: preliminari}
-\end{figure}
-
-La configurazione MQTT risulta, come si può vedere dalla figura sopra riportata, leggermente più complessa, data la necessità di definire oltre al broker di gestione, i canali di comunicazione. Infatti, se per la connessione Wi-Fi è sufficiente definire il SSID e la password, per il protocollo MQTT, quest'ultimi vengono sostituiti dal nome del server e dalla porta, ma inoltre è fondamentale indicare anche i canali di trasmissione e ricezione attraverso i quali è possibile inviare le immagini. Nella configurazione MQTT sono stati introdotti anche un username e una password per poter essere identificati dal broker e non rendere accessibili a tutti le informazioni trasmesse lungo i canali di comunicazione.
-
-Proseguendo con il codice si può osservare la parte relativa alla configurazione vera e propria della telecamera, partendo dalla definizione dei pin, passando per l'impostazione del frame-size fino ad arrivare al settaggio dei parametri quali luminosità e saturazione.
-
-\begin{figure}[htp]
-    \centering
-    \includegraphics[width=0.35\textwidth]{03_capitoli/Cap5/IMM/03_PrimaInitCamera}
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/01_InvioComando_RicezioneFoto}
     \qquad\qquad
-    \includegraphics[width=0.55\textwidth]{03_capitoli/Cap5/IMM/04_SecInitCamera}
-    \caption{Funzione per la configurazione della telecamera}\label{fig: configTele}
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/1.1_ImpoNodoCatturaFoto}
+    \caption{didascalia}\label{1}
 \end{figure}
-  
-Per terminare la descrizione della fase di configurazione è doveroso aggiungere una piccola spiegazione sulla struttura delle funzioni che si occupano delle comunicazioni.
-La prima connessione fondamentale per il funzionamento del programma è la rete Wifi, infatti il software, una volta avviato richiama la funzione “initWifi” per procedere alla connessione internet. Per garantire che la connessione vada a buon fine, all'interno del codice è stato inserito il comando “while”, il quale ha come condizione di controllo proprio lo stato del Wifi, quindi grazie a questa particolarità si ha la certezza che la telecamera riesca a connettersi alla rete preimpostata.
-Per avere un più chiaro feedback durante la fase di connessione viene stampato a video il nome del WiFi al quale la telecamera sta provando a connettersi e una volta connessa restituisce l'indirizzo IP.
+
+\section{Elaborazione immagine}
+Questa parte è di fatto il cuore del diagramma e per questo motivo la parte più complessa dell'intero sistema di gestione, infatti si occupa di salvare l'immagine, creare la didascalia, generare e poi salvare l'immagine con la bouding box.
 
 \begin{figure}[htp]
     \centering
-    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap5/IMM/05_InitWiFi}
-    \qquad\qquad
-    \includegraphics[width=0.5\textwidth]{03_capitoli/Cap5/IMM/06_MQTTconnect}
-    \caption{Funzione per la configurazione delle connessioni Wifi e MQTT}\label{fig: configConnect}
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap5/IMM/02_SalvaModelli}
+    \caption{didascalia}\label{2}
 \end{figure}
 
-L'altra importante funzione che gestisce le comunicazioni è quella relativa al protocollo MQTT. Anche in questo caso il programma si blocca all'interno di un while fintanto che non è in grado di connettersi al broker preselezionato. Questo tipo di comportamento è stato appositamente pensato, perché il sistema può diventare operativo solo nel momento in cui c'è una connessione MQTT valida, altrimenti le immagini non possono essere inviate al software Node-Red e quindi non è possibile svolgere le operazioni di estrazione delle informazioni.
-Una particolarità del protocollo MQTT è legata al nome degli utenti che si connettono, infatti se si prova a richiedere l'accesso allo stesso broker con lo stesso ID più di una volta, è molto probabile che la richiesta venga rifiutata perché il broker ha già autorizzato un utente con quel determinato nome. Per ovviare a questo problema, all'interno della funzione, si genera un ID casuale che viene poi inserito all'interno del comando di connessione insieme all'username e alla password precedentemente definiti.
+Per svolgere tutti questi tasks si è sfruttata la possibilità di creare dei subflow, ovvero delle sotto-funzioni che vengono e possono essere richiamate ogni qualvolta fosse necessario svolgere quella serie di azioni per cui sono state programmate. L'esigenza di mantenere un diagramma ordinato, quindi più leggibile ha reso ancor più importante l'utilizzo di questo strumento. Di seguito si andranno a spiegare i subflow seguendo l'ordine di collegamento nel diagramma.
 
-
-A questo punto la telecamera è ben configurata ed operativa, quindi ora si può passare alla descrizione del funzionamento principale del programma. Il comando che da inizio alle operazioni è inviato dal software di gestione Node-red, il quale invia alla telecamera, tramite MQTT l'ordine di catturare un'immagine. Al fine di rendere l'intero sistema automatico, questo comando è stato programmato in modo tale che venga inviato all'incirca ogni sette secondi, così che Node-Red possa ripetere ciclicamente le operazioni programmate per ogni immagine raccolta. Una volta ricevuto il comando la prima procedura che mette in atto la telecamera è la decodifica dello stesso, infatti il codice prevede la possibilità di inviare diversi tipi di comandi quindi è necessario riconoscere la richiesta inviata. Si occupano di questa operazione le funzioni “callback” e “getcomand”, più precisamente la prima richiama la seconda che ha il compito di decifrare, carattere per carattere la stringa che rappresenta il comando, quindi la funzione “getcomand” viene eseguita un numero di volte pari alla lunghezza della stringa del comando.
-Al fine del funzionamento principale del sistema, la possibilità di inviare diversi comandi non è essenziale, ma è stato scelta questa opzione per eventuali modifiche in futuro. Per il momento sono state implementate, oltre al comando di cattura, altre procedure come il riavvio della telecamera, il reset della connessione Wifi.
+\subsection{Subflow SICT (Salva Immagine Con Timestamp)}
+Il primo nodo, denominato “write”, si occupa di salvare l'immagine ricevuta all'interno di una cartella precedentemente definita, ma lo scopo del progetto è di nominare ciascuna immagine con il proprio timestamp e collocarla all'interno della cartella avente come nome la data del giorno. Queste operazioni sono svolte dall'insieme di nodi raggruppati all'interno del primo subflow, SICT (“SalvaImmagineConTimestamp”) di cui si riporta lo schema.
+Una qualsiasi funzione definita in un generico linguaggio di programmazione è caratterizzata da ingressi ed uscite, questa stessa proprietà è di fatto valida anche per il subflow SICT, che ha come ingresso il timestamp e come uscite il nome e il percorso dell'immagine.
 
 \begin{figure}[htp]
     \centering
-    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/07_callback}
-    \qquad\qquad
-    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/08_getCommand}
-    \caption{Codice delle funzioni Callback e GetCommand}\label{fig: FunzCallGet}
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap5/IMM/03_SICT}
+    \caption{didascalia}\label{3}
 \end{figure}
 
-Una volta riconosciuto il comando, la funzione “callback” richiama la procedura attraverso la funzione “executeComand”, che si occupa dell'esecuzione effettiva. La funzione seguente esegue una specifica porzione di codice, usando il contenuto della variabile “cmd” come selettore. Per esempio nel caso in cui il comando inviato sia quello relativo al reset della telecamera, il software eseguirà la sola parte di codice presente all'interno del “if” che soddisfa tale contenuto. Nel caso in cui la richiesta sia quella di cattura foto, allora la funzione “executeComand” andrà a richiamare la funzione “SendImage” che si occupa dell'invio effettivo della foto catturata. Di seguito è riportato il codice delle due funzioni.
+Entrando più nel dettaglio, il nodo “Data” genera il timestamp nel formato “DDMMYYYY” ed attraverso il messaggio “msg.NomeCartella” lo passa al nodo “NuovaCartella” che si occupa di generare la cartella in un percorso predefinito del host. Nel caso in cui la cartella fosse stata precedentemente creata il sistema è in grado di riconoscere che l'operazione è già stata compiuta, quindi quest'ultima non viene ripetuta. La seconda parte del diagramma si occupa di spostare l'immagine appena catturata nella sottocartella del giorno corretto e contemporaneamente cambiare il nome impostando il timestamp nel formato desiderato.
+%DDMMYYYY_HHmmss”.
+Eseguendo il diagramma si è notato che l'immagine salvata nella cartella principale non viene eliminata, nonostante l'operazione di spostamento, quindi l'ultimo nodo del subflow si occupa di cancellarla in modo tale che possa essere catturata una nuova immagine senza perdere quella precedente. 
+In conclusione quindi il risultato di questa serie di operazioni permette di aver l'immagine salvata con il suo timestamp ed all'interno della sottocartella con nome la data relativa.
+
+\subsection{Subflow MAXModels}
+Il successivo subflow che si incontra seguendo il diagramma è quello chiamato “MAXModels”. È costituito dall'insieme di nodi che elaborano l'immagine attraverso l'utilizzo dei
+modelli di machine learning che sono stati descritti nelle sezioni precedenti.
 
 \begin{figure}[htp]
     \centering
-    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/09_PrimaexecuteCommand}
-    \caption{Codice della funzione ExecuteCommand}\label{fig: FunzExe}
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap5/IMM/04_MAXModels}
+    \caption{didascalia}\label{4}
 \end{figure}
+
+
+Il diagramma risulta molto semplice grazie alla forte integrazione tra Node-red e MAX, infatti è stata sufficiente l'installazione della libreria “node-red-contrib-model-asset-exchange” per rendere accessibili i modelli richiesti attraverso un unico e semplice nodo. La parte più delicata per il funzionamento di questo subflow è stata mettere in comunicazione l'host, dove è presente il software di gestione Node-red, con i containers dei modelli di machine learning, che essendo come già descritto in precedenza delle applicazioni isolate non possono di default comunicare con l'host nonostante docker sia installato sullo stesso.
+Data la necessità di questa comunicazione, cioè di dover scambiarsi le immagini per poterle elaborare e successivamente salvare, è stato necessario definire per ciascuno container un canale di comunicazione univoco. In particolar modo, i containers mettono a disposizione di default per un'eventuale comunicazione esterna la porta 5000, ma dovendo gestire più di un containers è stato necessario collegare una porta del host differente per ciascun modello di ML. \\
+
+IMMAGINE CON L'ELENCO DEI CONTAINERS ATTIVI \\
+IMMAGINE IN CUI SI VEDE L'INDIRIZZO IP IDENTIFICATIVO DI CIASCUN MODELLO \\
+
+\subsection{Subflow SCI (Salva Caption Image)}
+Questo subflow raggruppa l'insieme di nodi che permettono di salvare il file in cui è presente la didascalia generata, con il nome appropriato e nella sottocartella corretta.
+La criticità riscontrata, quindi il motivo per cui si è creato questo subflow è la necessità di cambiare ad ogni nuova immagine il nome e il percorso file da attribuire. Infatti, come accade anche per l'immagine, il file viene salvato in un primo momento nella cartella principale con il nome generico “caption.txt” e solo successivamente attraverso questo subflow viene spostato e rinominato.
+
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap5/IMM/03_SICT}
+    \caption{didascalia}\label{5}
+\end{figure}
+
+
+\subsection{Subflow SBBT (Salva Bouding Box Text)}    
+Questo subflow è una copia di quello precedente, infatti anch'esso si occupa di spostare e rinominare un file che però questa volta contiene il buffer rappresentativo della bouding box.
+
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap5/IMM/06_SBBT}
+    \caption{didascalia}\label{6}
+\end{figure}
+
+
+\subsection{Subflow SBBI (Salva Bouding Box Image)}
+Anche il seguente subflow è uguale ai precedenti con la differenza che le operazioni vengono svolte sull'immagine con la bouding box, quindi l'immagine creata viene inizialmente salvata nella cartella principale con un nome generico e solo successivamente con l'esecuzione di questo subflow viene rinominata e spostata all'interno della sottocartella corretta.
  
 \begin{figure}[htp]
     \centering
-    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/12_PrimaSendImage}
-    \qquad\qquad
-    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/13_SecSendImage}
-    \caption{Codice della funzione SendImage}\label{fig: FunzSend}
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap5/IMM/07_SBBI}
+    \caption{didascalia}\label{7}
 \end{figure}
+
+\section{Decodifica del QR-code}
+Il terzo ed ultimo blocco funzionale è relativo alla parte di diagramma che permette di decodificare un QR-code. Nello specifico, il diagramma stampa, nella finestra di debug l'elenco delle immagini salvate nella sottocartella del giorno precedente, solo nel caso in cui il QR-code decodificato rappresenti la Student eCard di uno studente dell'università di Trento.
+Questa porzione di codice è una funzione aggiuntiva che è stata inserita nel progetto per poter dare più spazio allo studente nel ipotizzare un'eventuale applicazione più complessa che non si limita alla semplice elaborazione di immagini. Nella sezione successiva si approfondirà questa tematica, aggiungendo altre possibili funzionalità ed ipotizzando un utilizzo più elaborato del programma per la gestione di un problema reale.
+
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap5/IMM/08_LetturaQR}
+    \caption{didascalia}\label{8}
+\end{figure}
+

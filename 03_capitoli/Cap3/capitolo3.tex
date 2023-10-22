@@ -3,19 +3,20 @@ Si è parlato nel capitolo \ref{cha:introIoT} di Industrial Internet of Things (
 
 E' molto difficile sostenere l'idea che una persona o un gruppo di Data Scientist sia in grado di elaborare, utilizzando anche le tecniche più avanzate le enormi quantità di dati che un sistema IoT è in grado di generare, quindi è logico e sicuramente più efficacie lasciare il compito ad un computer o calcolatore. Riassumendo, quindi attraverso il Machine Learning si vuole estrarre delle informazioni utili relative ad un determinato sistema, con l'obiettivo di poter prendere delle decisioni su basi oggettive, cercando di migliorare il sistema, per esempio ottimizzando i tempi di produzione oppure adottando delle procedure di manutenzione più intelligenti per ridurre i tempi di riparazione.
 
+
+
 \section{Che cos'è il machine learning?}
 Il Machine Learnig (ML) è una branca dell'Intelligenza Artificiale e della Computer Science che si focalizza sull'uso di dati e algoritmi, con l'intento di imitare il modo in cui gli esseri umani imparano e gradualmente migliorare l'accuratezza della scelta. \cite{ibmML} Questa tecnologia è anche nota come apprendimento automatico che ha come risultato un modello analitico, il quale permette ad una macchina di prendere decisioni autonomamente senza l'ausilio o l'intervento del uomo. E' importante anche sottolineare l'aspetto dell'accuratezza perché il modello risultante viene generato utilizzando le grandi quantità di dati prodotte nel mondo della Smart Manufacturing, quindi più questa quantità è elevata migliore sarà l'accuratezza del modello ottenuto e di conseguenza è facile anche intuire che i modelli più "vecchi" tendenzialmente avrà una precisione peggiore rispetto a un qualsiasi altro modello più "giovane". \cite{internet4thingsML}
 Un esempio che forse può stupire i meno esperti è il fatto che una soluzione di Machine Learning è in grado di utilizzare i flussi di dati a disposizione per insegnare al proprio algoritmo che cosa aspettarsi dalle macchine di produzione che sta monitorando e quindi poter prendere le decisioni più opportune in un dato momento e in base a determinate circostanze, senza bisogno di una nuova riscrittura fisica del codice da parte di un programmatore “umano”.
 
 La parte fondamentale del Machine Learning è proprio l'apprendimento e in merito a questo è giusto specificare che gli algoritmi ottenuti da un processo di apprendimento automatico vengono opportunamente "allenati" prima di essere usati in un contesto industriale reale attraverso quelli che sono definiti dati di addestramento. \cite{oracleML}
  
-
 \begin{figure}[ht]
     \centering
-    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap3/IMM/02_ML}
-    \qquad\qquad
-    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap3/IMM/03_ML}
-    \caption{principali approcci di apprendimento per una rete di macchine learning}\label{ML}
+    \includegraphics[width=0.5\textwidth]{03_capitoli/Cap3/IMM/02_ML}
+    %\qquad\qquad
+    %\includegraphics[width=0.5\textwidth]{03_capitoli/Cap3/IMM/03_ML}
+    \caption{Principali approcci di apprendimento per una rete di macchine learning}\label{ML}
 \end{figure}
 
 Oggigiorno esistono due principali approcci per l'apprendimento, il Machine Learning supervisionato e quello non supervisionato, che si differenziano per le modalità con cui ciascun algoritmo apprende dai dati di addestramento.
@@ -24,26 +25,94 @@ Nel Machine Learning supervisionato gli algoritmi vengono guidati da un data sci
 Nel Machine Learning non supervisionato si utilizza, invece un approccio più indipendente, in cui un computer impara a identificare processi e schemi complessi senza la guida attenta e costante di una persona. Questo approccio implica una formazione basata su dati privi di etichette e per i quali non è stato definito un output specifico. Riprendendo l'esempio precedente, l'utilizzo di questa tecnica è paragonabile ad un bambino che impara a identificare i frutti osservando i colori e gli schemi, anziché memorizzando i nomi con l'aiuto di un insegnante. Il bambino cercherà le somiglianze tra le immagini e le suddividerà in gruppi, assegnando a ciascun gruppo la nuova etichetta corrispondente. Gli algoritmi di
 clustering k-means \cite{maggioliClutering}, l'analisi di componenti principali e indipendenti \cite{paolaPozzoloAnalisiCompoPrincipali} e le regole di associazione sono esempi di Machine Learning non supervisionato.  
 
+
+
 \section{Alcune applicazioni in ambito industriale}
 Una prima applicazione che in genere viene presentata per introdurre al Machine Learning è la manutenzione predittiva, che è costituita da un algoritmo capace di stabilire il momento della sostituzione di un determinato componente oppure di quantificare la probabilità di rottura dello stesso componente nel medio periodo. La realizzazione di un modello di questo tipo segue i passaggi che sono stati descritti prima, cioè quindi la prima operazione che deve essere svolta è la raccolta di dati, che nel caso specifico possono essere la misura di grandezze come la temperatura, le vibrazioni, il consumo d'energia ecc.. e poi una volta realizzato un dataset sufficientemente corposo, inizia la fase di training, ovverosia d'allenamento. Anche in questo caso vale il discorso che maggiore è la quantità di dati e di casi esaminati, migliori saranno le prestazioni e le previsioni fornite dal software di Machine Learning.
 
-Infine per concludere la descrizione di questo esempio si può aggiungere che il vantaggio introdotto dall'utilizzo di un software di Machine Learning è oggettivo, infatti le aziende possono cambiare radicalmente il modo tradizionale di organizzare la manutenzione ordinaria, passando da una manutenzione a intervalli temporali regolari ad un intervento addirittura in anticipo rispetto alla rottura del componente, evitando così fermi produttivi a causa di guasti improvvisi.
-
-\begin{figure}[ht]
+\begin{figure}
     \centering
-    \includegraphics[width=0.6\textwidth]{03_capitoli/Cap3/IMM/04_Manu}
-    \caption{tempistiche di intervento su un motore a seconda del tipo di manutenzione}\label{Manu}
+    \begin{minipage}[c]{14cm}
+        \centering
+        \includegraphics[width=14cm]{03_capitoli/Cap3/IMM/04_Manu}
+    \end{minipage}
+    \caption{Tempistiche di intervento a seconda del tipo di manutenzione}\label{Manu}
 \end{figure}
+
+Infine per concludere la descrizione di questo esempio si può aggiungere che il vantaggio introdotto dall'utilizzo di un software di Machine Learning è oggettivo, infatti le aziende possono cambiare radicalmente il modo tradizionale di organizzare la manutenzione ordinaria, passando da una manutenzione a intervalli temporali regolari ad un intervento addirittura in anticipo rispetto alla rottura del componente, evitando così fermi produttivi a causa di guasti improvvisi.
 
 Un altro ambito in cui può essere applicato il Machine Learning è nel monitoraggio e controllo dei processi produttivi, infatti con l'impiego di sistemi ottici affiancati da un software di Machine Learning, i sistemi del controllo qualità sono in grado di riconoscere ed identificare i prodotti lungo la catena di montaggio, andando a evidenziare possibili difetti di produzione con un margine d'errore molto basso.
 
 Un'altra applicazione molto interessante del Machine Learning riguarda l'impiego di questa tecnologia nel mondo della logistica e delle supply chain, infatti una continua analisi dei movimenti dei mezzi di trasporto permette di realizzare un algoritmo in grado di ottimizzare i piani di trasporto merci, tenendo in considerazione aspetti come i costi, le distanze e la flessibilità dei tempi di vendita. Inoltre un'analisi più approfondita rende possibile migliorare la rapidità e l'accuratezza nel prendere decisioni, con la conseguenza positiva di poter soddisfare con maggior puntualità e a prezzi più convenienti la domanda dei clienti.
 Una forte integrazione del Machine Learning in questo campo, ha portato allo sviluppo di quelli che oggi sono definiti Digital Twins, ovvero modelli digitali che rappresentano in tutto e per tutto la realtà con i quali vengono svolte delle simulazioni con l'obiettivo di perfezionare i servizi offerti reali, conoscendo però in anticipo l'effetto di una determinata decisione.
 
-\begin{figure}[ht]
+\begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap3/IMM/05_ML}
-    \qquad\qquad
-    \includegraphics[width=0.4\textwidth]{03_capitoli/Cap3/IMM/06_ML}
-    \caption{Esempi di applicazione del Machine Learning}\label{Esempi}
+    \begin{minipage}[c]{.45\textwidth}
+        \centering
+        \setlength{\captionmargin}{0pt}%
+        \includegraphics[width=\textwidth]{03_capitoli/Cap3/IMM/06_ML}
+        \caption{Esempio di Digital Twin}
+    \end{minipage}
 \end{figure}
+
+\section{Modelli MAX}
+IBM Developer è una comunità globale di programmatori, sviluppatori e mette a disposizione numerose risorse digitali per tutti coloro che vogliono imparare o condividere la propria esperienza. Il sito web IBM Developer ospita un'ampia gamma di risorse, strumenti e conversazioni con esperti in materia che aiutano gli sviluppatori a costruire e rafforzare le proprie competenze nell'ambito del open source, dell'intelligenza artificiale e in molti altri campi.
+
+Tra le varie risorse disponibili è presente il Machine Asset eXchange (MAX) un catalogo di modelli di deep learning gratuiti e all'avanguardia per domini applicativi comuni, come l'elaborazione di testi, immagini, audio e video. I modelli su MAX sono stati studiati, pre-addestrati, impacchettati e pubblicati come immagini di container Docker e sono pronti per essere distribuiti in ambienti locali o cloud utilizzando Kubernetes \cite{Kubernetes}. L'immagine Docker contiene il codice eseguibile con le istruzioni necessarie per poter creare un'applicazione in grado di eseguire i modelli di machine learning utili al progetto. In realtà attraverso Docker è possibile creare un qualsiasi tipo di applicazione, a partire da un semplice programma fino ad arrivare anche a veri e propri sistemi operativi, quali Ubuntu, Windows ecc… Per non dilungarsi troppo nella spiegazione e nel funzionamento di Docker si procede con la descrizione dei modelli utilizzati nel progetto finale, rimandando ad un breve approfondimento su Docker nella sezione successiva.
+
+Quindi, concentrandosi sul obiettivo del intero sistema, cioè quello di creare un database di immagini alle quali attribuire una didascalia e riconoscere ciò che è presente in essa, è importante descrivere i modelli scelti per raggiungere il risultati richiesti. Il primo modello che si vuole descrivere è relativo all'operazione più semplice, cioè alla generazione di una breve frase descrittiva dell'ambiente catturato dall'immagine. In particolare il modello è in grado di generare la frase attraverso una rete neurale convoluzionale, attingendo da un vocabolario fisso salvato in un dataset. \cite{ICG} Il secondo modello utilizzato, invece svolge un'operazione più complessa, infatti è in grado di riconoscere gli oggetti e le persone nella foto e creare una cornice (bouding box) per metterli in evidenza. \cite{OD}
+
+Riassumendo tutti i passaggi, il sistema cattura un'immagine, la trasmette ai due modelli sopra descritti e infine salva l'immagine originale, quella con la bouding box e un file di testo in cui è salvata la didascalia.
+
+
+
+\subsection{Docker}
+Come anticipato precedentemente, in questa sezione si vuole descrivere più in dettaglio il funzionamento di Docker che all'interno del sistema riveste un ruolo più marginale, seppur importante rispetto agli altri programmi presenti, infatti l'utilizzo di questo software è stato introdotto esclusivamente per poter utilizzare i modelli di machine learning descritti.
+
+%\begin{wrapfigure}{r}{5cm}
+ %   \centering
+  %  \setlength{\columnsep}{1cm}
+   % \includegraphics[width=5cm]{03_capitoli/Cap3/IMM/01_DockerLogo}
+    %\caption{Logo di Docker}\label{LogoDocker} 
+%\end{wrapfigure}
+
+\begin{floatingfigure}[r]{5cm}
+    \centering
+    \includegraphics[width=5cm]{03_capitoli/Cap3/IMM/01_DockerLogo}
+    \caption{Logo di Docker}\label{LogoDocker} 
+\end{floatingfigure}
+
+Docker è una piattaforma di containerizzazione open source che consente agli sviluppatori di impacchettare le applicazioni in container, cioè componenti eseguibili standardizzati che combinano il codice sorgente delle applicazioni con le librerie e le dipendenze del sistema operativo (SO) necessarie per eseguire tale codice in qualsiasi ambiente. Docker è essenzialmente un toolkit che permette di creare, implementare, eseguire, aggiornare e arrestare i container utilizzando dei semplici comandi e un'automazione che consente di risparmiare lavoro tramite un'unica API (Application Programming Interface).
+
+
+
+\subsection{Virtual Machine (VM) e Docker a confronto}
+Le funzionalità di virtualizzazione e isolamento dei processi, integrate nel kernel Linux, sono alla base del funzionamento dei container, infatti attraverso di esse le applicazioni possono condividere le risorse di una singola istanza del sistema operativo host. Questo comportamento è anche tipico di un hypervisor, ovverosia quell'applicazione che fornisce al programmatore tutte le funzionalità necessarie per la gestione delle Virtual Machine, che sono sempre più abbandonate e sostituite con Docker.
+
+Alla luce di quanto detto quindi, il punto di partenza per entrambe le tecnologie è lo stesso, cioè indipendentemente dalla scelta fatta, è sufficiente avere a disposizione un server hardware, le cui risorse, tra le quali CPU e memoria, possono essere condivise da più Virtual Machine o contanier grazie alle funzionalità che si citavano prima, ovvero la virtualizzazione e l'isolamento dei processi.
+
+Il crescente uso della piattaforma Docker rispetto alle Virtual Machine è incentivata dai numerosi vantaggi che la prima è in grado di offrire rispetto all'altro. Il primo vantaggio fra tutti è quello relativo ad peso più leggero in termini di utilizzo di memoria, infatti i container includono solo i processi e le dipendenze del sistema operativo essenziali per poter eseguire il codice e questa caratteristica fa si che le dimensioni tipiche di un container siano misurabili nel ordine dei megabyte e non dei gigabyte come accade invece per le Virtual Machine. Un ulteriore aspetto migliorativo dei container del punto di vista della memorie riguarda la miglior capacità di gestire l'hardware e quindi avere tempi di avvio molto più veloci. Un altro vantaggio che fornisce l'utilizzo dei container è la maggior efficienza nella gestione delle risorse, infatti attraverso Docker si possono eseguire un numero di copie di una stessa applicazione sullo stesso hardware senza alcun limite, se non ovviamente quello dello spazio di memoria. Infine l'ultima nota positiva di Docker riguarda l'aumento della produttività degli sviluppatori, i quali sono in grado di implementare in maniera più efficiente una singola applicazione.
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap3/IMM/02_VMvsDock}
+    \caption{Architettura di Docker e Machine Virtuali a confronto}\label{VMvsDocker}
+\end{figure}
+
+\subsection{Strumenti e termini di Docker}
+In questa sezione sono stati riportati, con l'ausilio delle definizioni trovate sul web, i principali strumenti e termini che sono stati necessari al fine di comprendere il funzionamento e l'utilizzo di Docker, infatti si vuole ricordare che lo studente prima di questa tesi non conosceva quest'applicazione. \cite{IBMdocker}
+    \begin{itemize}
+       \item \textbf{DockerFile:} Ogni container Docker inizia con un semplice file di testo contenente le istruzioni relative a come creare l'immagine container. Questo processo è reso automatico grazie proprio al DockerFile, che è costituito essenzialmente da un elenco di istruzioni CLI (Command-Line Interface) che vengono eseguite dal motore Docker per assemblare l'immagine.
+
+        \item \textbf{Immagini Docker:} Le immagini Docker contengono il codice sorgente dell'applicazione eseguibile, che comprende tutti gli strumenti, le librerie e le dipendenze di cui lo stesso codice ha bisogno per l'esecuzione. Una singola immagine può essere utilizzata come base per crearne delle altre, inoltre ogni qualvolta vengono apportate delle modifiche si va a definire un nuovo livello dell'immagine in modo tale da poter salvare così le diverse versioni ed in futuro avere a disposizioni anche quelle datate.
+        Questo processo di creazione di immagini iterativo consente una maggiore efficienza complessiva in quanto una singola immagine di base permette di eseguire più istanze container dal vivo, sfruttando uno stack comune.
+
+        \item \textbf{Container Docker:} Un container racchiude tutto il codice e le dipendenze di un'applicazione in un formato standard che ne consente l'esecuzione rapida e affidabile in tutti gli ambienti di elaborazione. È eseguibile, leggero e autonomo ed include il necessario per l'esecuzione di un'applicazione, comprese le librerie, gli strumenti di sistema, il codice e il runtime.
+
+        \item \textbf{Docker Hub:} Docker Hub è una cartella pubblica di immagini Docker che si definisce "la più grande libreria e community al mondo di immagini container". Contiene più di 100.000 immagini container provenienti da fornitori di software commerciale, progetti open-source e singoli sviluppatori. Tutti gli utenti di Docker Hub possono condividere a piacimento le loro immagini e possono anche scaricare immagini di base predefinite dal filesystem di Docker da utilizzare come punto di partenza per qualsiasi progetto di containerizzazione.
+
+        \item \textbf{Daemon Docker:} Il daemon Docker è un servizio che viene eseguito sul proprio sistema operativo, (come Microsoft Windows, Apple MacOS o iOS) il quale crea e gestisce le immagini Docker utilizzando i comandi dal client ed agendo come centro di controllo della implementazione di Docker.
+
+        \item \textbf{Registro Docker:} Un registro Docker è un sistema di storage e distribuzione open-source scalabile per immagini Docker, che consente di tracciare le versioni delle immagini nelle cartelle, utilizzando l'assegnazione di tag per l'identificazione. 
+    \end{itemize}

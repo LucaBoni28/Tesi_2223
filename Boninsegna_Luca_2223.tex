@@ -7,16 +7,19 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 % formato FRONTE RETRO
-\documentclass[a4paper,11pt,titlepage,twoside,openany]{book}
+\documentclass[a4paper,12pt,titlepage,twoside,openany]{book}
 \usepackage{epsfig}
 \usepackage{plain}
 \usepackage{setspace}
-\usepackage[paperheight=29.7cm,paperwidth=21cm,outer=1.5cm,
-            inner=2.5cm,top=2cm,bottom=2cm,margin=1.5cm,nohead]{geometry} % per definizione layout delle pagine
+\usepackage[paperheight=29.7cm,paperwidth=21cm,outer=2cm,
+            inner=2cm,top=2.5cm,bottom=2cm,margin=2cm,nohead]{geometry} % per definizione layout delle pagine
 \usepackage{titlesec} % per formato custom dei titoli dei capitoli
 \usepackage{caption}
 \usepackage{graphicx}
 \usepackage[dvipsnames]{xcolor}
+\usepackage{floatflt}
+\usepackage{wrapfig}
+%\usepackage{listings}
 
 % supporto lettere accentate
 %\usepackage[latin1]{inputenc} % per Windows;
@@ -28,36 +31,36 @@
 
 \begin{document}
 
-  % nessuna numerazione
-  \pagenumbering{gobble} 
-  \input{00_pagina_iniziale/pagina_iniziale}
-
-  \clearpage
- 
-  % inizio numerazione pagine in numeri arabi
-  \mainmatter%
-
-  %% Si ricorda che il numero massimo di facciate e' 30.
-  %% Nel conteggio delle facciate sono incluse 
-  %%   indice
-  %%   introduzione
-  %%   capitoli
-  %% Dal conteggio delle facciate sono escluse
-  %%   frontespizio
-  %%   ringraziamenti
-  %%   allegati    
+    % nessuna numerazione
+    \pagenumbering{gobble} 
+    \input{00_pagina_iniziale/pagina_iniziale}
     
-  % indice
-  \tableofcontents
-  \clearpage
-  
-  % gruppo per definizone di successione capitoli senza interruzione di pagina
-  \begingroup
+    \clearpage
+    
+    % inizio numerazione pagine in numeri arabi
+    \mainmatter%
+    
+    %% Si ricorda che il numero massimo di facciate e' 30.
+    %% Nel conteggio delle facciate sono incluse 
+    %%   indice
+    %%   introduzione
+    %%   capitoli
+    %% Dal conteggio delle facciate sono escluse
+    %%   frontespizio
+    %%   ringraziamenti
+    %%   allegati    
+    
+    % indice
+    \tableofcontents
+    \clearpage
+    
+    % gruppo per definizone di successione capitoli senza interruzione di pagina
+    \begingroup
     % nessuna interruzione di pagina tra capitoli
     % ridefinizione dei comandi di clear page
     \renewcommand{\cleardoublepage}{} 
     \renewcommand{\clearpage}{} 
-
+    
     % redefinizione del formato del titolo del capitolo
     % da formato
     %   Capitolo X
@@ -74,7 +77,7 @@
     \input{01_ringrazimenti/ringraziamenti}
     \pagebreak
     \pagestyle{plain} % nessuna intestazione e pie pagina con numero al centro
-
+    
     % introduzione
     \input{02_introduzione/introduzioni}
     \clearpage
@@ -88,8 +91,8 @@
     %%   breve riassunto del problema affrontato
     %%   tecniche utilizzate e/o sviluppate
     %%   risultati raggiunti, sottolineando il contributo personale del laureando/a 
-  
-
+    
+    
     % lista dei capitoli
     % \input oppure \include
     \newpage
@@ -103,46 +106,44 @@
     \newpage
     \input{03_capitoli/Cap5/capitolo5}git 
     \newpage
-    \input{03_capitoli/Cap6/capitolo6}
-    \newpage
     \input{04_conclusioni/conclusioni}
-  \endgroup
-
-  \clearpage
-
-  % bibliografia in formato bibtex
-  % aggiunta del capitolo nell'indice
-  \addcontentsline{toc}{chapter}{Bibliografia}
-  % stile con ordinamento alfabetico in funzione degli autori
-  \bibliographystyle{siam}
-  \bibliography{05_bibliografia/biblio}
-
-  %% Nella bibliografia devono essere riportati tutte le fonti consultate 
-  %% per lo svolgimento della tesi. La bibliografia deve essere redatta 
-  %% in ordine alfabetico sul cognome del primo autore. 
-  %% 
-  %% La forma della citazione bibliografica va inserita secondo la fonte utilizzata:
-  %% 
-  %% LIBRI
-  %% Cognome e iniziale del nome autore/autori, la data di edizione, titolo, casa editrice, eventuale numero dell’edizione. 
-  %% 
-  %% ARTICOLI DI RIVISTA
-  %% Cognome e iniziale del nome autore/autori, titolo articolo, titolo rivista, volume, numero, numero di pagine.
-  %% 
-  %% ARTICOLI DI CONFERENZA
-  %% Cognome e iniziale del nome autore/autori (anno), titolo articolo, titolo conferenza, luogo della conferenza (città e paese), date della conferenza, numero di pagine. 
-  %% 
-  %% SITOGRAFIA
-  %% La sitografia contiene un elenco di indirizzi Web consultati e disposti in ordine alfabetico. 
-  %% E’ necessario:
-  %%   Copiare la URL (l’indirizzo web) specifica della pagina consultata
-  %%   Se disponibile, indicare il cognome e nome dell’autore, il titolo ed eventuale sottotitolo del testo
-  %%   Se disponibile, inserire la data di ultima consultazione della risorsa (gg/mm/aaaa).    
-  
-  \titleformat{\chapter}
+    \endgroup
+    
+    \clearpage
+    
+    % bibliografia in formato bibtex
+    % aggiunta del capitolo nell'indice
+    \addcontentsline{toc}{chapter}{Bibliografia}
+    % stile con ordinamento alfabetico in funzione degli autori
+    \bibliographystyle{siam}
+    \bibliography{05_bibliografia/biblio}
+    
+    %% Nella bibliografia devono essere riportati tutte le fonti consultate 
+    %% per lo svolgimento della tesi. La bibliografia deve essere redatta 
+    %% in ordine alfabetico sul cognome del primo autore. 
+    %% 
+    %% La forma della citazione bibliografica va inserita secondo la fonte utilizzata:
+    %% 
+    %% LIBRI
+    %% Cognome e iniziale del nome autore/autori, la data di edizione, titolo, casa editrice, eventuale numero dell’edizione. 
+    %% 
+    %% ARTICOLI DI RIVISTA
+    %% Cognome e iniziale del nome autore/autori, titolo articolo, titolo rivista, volume, numero, numero di pagine.
+    %% 
+    %% ARTICOLI DI CONFERENZA
+    %% Cognome e iniziale del nome autore/autori (anno), titolo articolo, titolo conferenza, luogo della conferenza (città e paese), date della conferenza, numero di pagine. 
+    %% 
+    %% SITOGRAFIA
+    %% La sitografia contiene un elenco di indirizzi Web consultati e disposti in ordine alfabetico. 
+    %% E’ necessario:
+    %%   Copiare la URL (l’indirizzo web) specifica della pagina consultata
+    %%   Se disponibile, indicare il cognome e nome dell’autore, il titolo ed eventuale sottotitolo del testo
+    %%   Se disponibile, inserire la data di ultima consultazione della risorsa (gg/mm/aaaa).    
+    
+    \titleformat{\chapter}
       {\normalfont\Huge\bfseries}{Allegato \thechapter}{1em}{}
-  % sezione Allegati - opzionale
-  \appendix
-  \input{06_allegati/allegati}
+    % sezione Allegati - opzionale
+    \appendix
+    \input{06_allegati/allegati}
 
 \end{document}

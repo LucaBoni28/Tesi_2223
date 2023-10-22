@@ -1,50 +1,89 @@
-\chapter{MAX MODELS}
-IBM Developer è una comunità globale di programmatori, sviluppatori e mette a disposizione numerose risorse digitali per tutti coloro che vogliono imparare o condividere la propria esperienza. Il sito web IBM Developer ospita un'ampia gamma di risorse, strumenti e conversazioni con esperti in materia che aiutano gli sviluppatori a costruire e rafforzare le proprie competenze nell'ambito del open source, dell'intelligenza artificiale e in molti altri campi.
+\chapter{ESP32-CAM Module}
+Nel prossimo capitolo si tratta della descrizione della parte hardware principale del intero sistema, la ESP32-CAM che è una scheda low-cost della A.I. Thinker. A bordo è presente una telecamera da 2 Megapixel (OV2640), insieme ad un modulo Wi-Fi 802.11, un Bluetooth dual-mode (classico e BLE), uno slot per una memoria mini SD fino a 4 GB e 9 pin per ingressi e uscite. Inoltre, è installato frontalmente un LED ad alta luminosità che può essere impiegato come flash oppure come illuminatore per la scena da riprendere.
+L'intera scheda è programmabile direttamente tramite l'IDE Arduino e può essere utilizzata in varie applicazioni IoT come in dispositivi domestici, controllo wireless industriale, monitoraggio wireless, identificazione QR code e molte altre applicazioni IoT. Per maggiori informazioni tecniche si trova il datasheet del dispositivo nell'elenco degli allegati.
 
-Tra le varie risorse disponibili è presente il Machine Asset eXchange (MAX) un catalogo di modelli di deep learning gratuiti e all'avanguardia per domini applicativi comuni, come l'elaborazione di testi, immagini, audio e video. I modelli su MAX sono stati studiati, pre-addestrati, impacchettati e pubblicati come immagini di container Docker e sono pronti per essere distribuiti in ambienti locali o cloud utilizzando Kubernetes \cite{Kubernetes}. L'immagine Docker contiene il codice eseguibile con le istruzioni necessarie per poter creare un'applicazione in grado di eseguire i modelli di machine learning utili al progetto. In realtà attraverso Docker è possibile creare un qualsiasi tipo di applicazione, a partire da un semplice programma fino ad arrivare anche a veri e propri sistemi operativi, quali Ubuntu, Windows ecc… Per non dilungarsi troppo nella spiegazione e nel funzionamento di Docker si procede con la descrizione dei modelli utilizzati nel progetto finale, rimandando ad un breve approfondimento su Docker nella sezione successiva.
+\section{Descrizione del programma}
+Nei paragrafi successivi si vuole illustrare in maggior dettaglio il programma caricato nella memoria della scheda, partendo dalle configurazioni iniziali fino ad arrivare alle funzioni che gestiscono la trasmissione delle immagini. È stato scelto, per comprendere al meglio il comportamento del software, di realizzare un flowchart che mettesse in evidenza il flusso principale, evitando di dover approfondire ogni singola funzione e rendendo così la spiegazione più leggera. \\
 
-Quindi, concentrandosi sul obiettivo del intero sistema, cioè quello di creare un database di immagini alle quali attribuire una didascalia e riconoscere ciò che è presente in essa, è importante descrivere i modelli scelti per raggiungere il risultati richiesti. Il primo modello che si vuole descrivere è relativo all'operazione più semplice, cioè alla generazione di una breve frase descrittiva dell'ambiente catturato dall'immagine. In particolare il modello è in grado di generare la frase attraverso una rete neurale convoluzionale, attingendo da un vocabolario fisso salvato in un dataset. \cite{ICG} Il secondo modello utilizzato, invece svolge un'operazione più complessa, infatti è in grado di riconoscere gli oggetti e le persone nella foto e creare una cornice (bouding box) per metterli in evidenza. \cite{OD}
+IMMAGINE DEL FLOWCHART \\
 
-Riassumendo tutti i passaggi, il sistema cattura un'immagine, la trasmette ai due modelli sopra descritti e infine salva l'immagine originale, quella con la bouding box e un file di testo in cui è salvata la didascalia.
-
-\section{Docker}
-Come anticipato precedentemente, in questa sezione si vuole descrivere più in dettaglio il funzionamento di Docker che all'interno del sistema riveste un ruolo più marginale, seppur importante rispetto agli altri programmi presenti, infatti l'utilizzo di questo software è stato introdotto esclusivamente per poter utilizzare i modelli di machine learning descritti.
-
-Docker è una piattaforma di containerizzazione open source che consente agli sviluppatori di impacchettare le applicazioni in container, cioè componenti eseguibili standardizzati che combinano il codice sorgente delle applicazioni con le librerie e le dipendenze del sistema operativo (SO) necessarie per eseguire tale codice in qualsiasi ambiente.
-Docker è essenzialmente un toolkit che permette di creare, implementare, eseguire, aggiornare e arrestare i container utilizzando dei semplici comandi e un'automazione che consente di risparmiare lavoro tramite un'unica API (Application Programming Interface).
-
-\begin{figure}[ht]
+\begin{figure}
     \centering
-    \includegraphics[width=0.3\textwidth]{03_capitoli/Cap4/IMM/01_DockerLogo}
-    \caption{Logo di Docker}\label{LogoDocker}
+    \begin{minipage}[c]{7cm}
+        \centering
+        \includegraphics[width=7cm]{03_capitoli/Cap4/IMM/01_Config}
+    \end{minipage}
+    \caption{Comandi preliminari di configurazione}\label{fig: preliminari}
 \end{figure}
 
-\section{Virtual Machine (VM) e Docker a confronto}
-Le funzionalità di virtualizzazione e isolamento dei processi, integrate nel kernel Linux, sono alla base del funzionamento dei container, infatti attraverso di esse le applicazioni possono condividere le risorse di una singola istanza del sistema operativo host. Questo comportamento è anche tipico di un hypervisor, ovverosia quell'applicazione che fornisce al programmatore tutte le funzionalità necessarie per la gestione delle Virtual Machine, che sono sempre più abbandonate e sostituite con Docker.
+Prima di iniziare il vero e proprio approfondimento sul diagramma di flusso si vuole soffermarsi sulle righe di codice di configurazione poste all'inizio dell'intero programma.
+Nelle prime righe della figura xxxx sono presenti i comandi per includere le librerie necessarie per il funzionamento generale del programma, la configurazione della rete Wi-Fi e del protocollo MQTT.
+Nello specifico la libreria “WiFi.h” mette a disposizione i comandi per la gestione della connessione Wi-Fi alla quale la CAM si deve connettere, la libreria “PubSubClient.h” offre la possibilità di utilizzare l'insieme di comandi per la configurazione e il controllo del protocollo MQTT, infine la libreria “Base.h” permette la gestione dell'immagine, partendo dalla codifica fino alla trasmissione e ricezione.
 
-Alla luce di quanto detto quindi, il punto di partenza per entrambe le tecnologie è lo stesso, cioè indipendentemente dalla scelta fatta, è sufficiente avere a disposizione un server hardware, le cui risorse, tra le quali CPU e memoria, possono essere condivise da più Virtual Machine o contanier grazie alle funzionalità che si citavano prima, ovvero la virtualizzazione e l'isolamento dei processi.
+% \begin{listings}
+%     \lstinputlisting[firstline=10, lastline=29]{03_capitoli/Cap4/v4_ESP32CAM_MQTT.ino}
+% \end{listings}
 
-Il crescente uso della piattaforma Docker rispetto alle Virtual Machine è incentivata dai numerosi vantaggi che la prima è in grado di offrire rispetto all'altro. Il primo vantaggio fra tutti è quello relativo ad peso più leggero in termini di utilizzo di memoria, infatti i container includono solo i processi e le dipendenze del sistema operativo essenziali per poter eseguire il codice e questa caratteristica fa si che le dimensioni tipiche di un container siano misurabili nel ordine dei megabyte e non dei gigabyte come accade invece per le Virtual Machine. Un ulteriore aspetto migliorativo dei container del punto di vista della memorie riguarda la miglior capacità di gestire l'hardware e quindi avere tempi di avvio molto più veloci. Un altro vantaggio che fornisce l'utilizzo dei container è la maggior efficienza nella gestione delle risorse, infatti attraverso Docker si possono eseguire un numero di copie di una stessa applicazione sullo stesso hardware senza alcun limite, se non ovviamente quello dello spazio di memoria. Infine l'ultima nota positiva di Docker riguarda l'aumento della produttività degli sviluppatori, i quali sono in grado di implementare in maniera più efficiente una singola applicazione.
+La configurazione MQTT risulta, come si può vedere dalla figura sopra riportata, leggermente più complessa, data la necessità di definire oltre al broker di gestione, i canali di comunicazione. Infatti, se per la connessione Wi-Fi è sufficiente definire il SSID e la password, per il protocollo MQTT, quest'ultimi vengono sostituiti dal nome del server e dalla porta, ma inoltre è fondamentale indicare anche i canali di trasmissione e ricezione attraverso i quali è possibile inviare le immagini. Nella configurazione MQTT sono stati introdotti anche un username e una password per poter essere identificati dal broker e non rendere accessibili a tutti le informazioni trasmesse lungo i canali di comunicazione.
 
-\begin{figure}[!ht]
+Proseguendo con il codice si può osservare la parte relativa alla configurazione vera e propria della telecamera, partendo dalla definizione dei pin, passando per l'impostazione del frame-size fino ad arrivare al settaggio dei parametri quali luminosità e saturazione.
+
+\begin{figure}[htp]
     \centering
-    \includegraphics[width=0.6\textwidth]{03_capitoli/Cap4/IMM/02_VMvsDock}
-    \caption{Logo di Docker}\label{VMvsDocker}
+    \begin{minipage}[c]{6cm}
+        \includegraphics[width=5cm]{03_capitoli/Cap4/IMM/03_PrimaInitCamera}
+    \end{minipage}
+    \begin{minipage}[c]{10cm}
+        \includegraphics[width=10cm]{03_capitoli/Cap4/IMM/04_SecInitCamera}
+    \end{minipage}
+    \caption{Funzione per la configurazione della telecamera}\label{fig: configTele}
+\end{figure}
+  
+Per terminare la descrizione della fase di configurazione è doveroso aggiungere una piccola spiegazione sulla struttura delle funzioni che si occupano delle comunicazioni.
+La prima connessione fondamentale per il funzionamento del programma è la rete Wifi, infatti il software, una volta avviato richiama la funzione “initWifi” per procedere alla connessione internet. Per garantire che la connessione vada a buon fine, all'interno del codice è stato inserito il comando “while”, il quale ha come condizione di controllo proprio lo stato del Wifi, quindi grazie a questa particolarità si ha la certezza che la telecamera riesca a connettersi alla rete preimpostata.
+Per avere un più chiaro feedback durante la fase di connessione viene stampato a video il nome del WiFi al quale la telecamera sta provando a connettersi e una volta connessa restituisce l'indirizzo IP.
+
+\begin{figure}[htp]
+    \centering
+    \begin{minipage}[c]{7cm}
+        \includegraphics[width=7cm]{03_capitoli/Cap4/IMM/05_InitWiFi}
+    \end{minipage}
+    \begin{minipage}[c]{9cm}
+        \includegraphics[width=9cm]{03_capitoli/Cap4/IMM/06_MQTTconnect}
+    \end{minipage}
+    \caption{Funzione per la configurazione delle connessioni Wifi e MQTT}\label{fig: configConnect}
 \end{figure}
 
-\section{Strumenti e termini di Docker}
-In questa sezione sono stati riportati, con l'ausilio delle definizioni trovate sul web, i principali strumenti e termini che sono stati necessari al fine di comprendere il funzionamento e l'utilizzo di Docker, infatti si vuole ricordare che lo studente prima di questa tesi non conosceva quest'applicazione. \cite{IBMdocker}
-    \begin{itemize}
-       \item \textbf{DockerFile:} Ogni container Docker inizia con un semplice file di testo contenente le istruzioni relative a come creare l'immagine container. Questo processo è reso automatico grazie proprio al DockerFile, che è costituito essenzialmente da un elenco di istruzioni CLI (Command-Line Interface) che vengono eseguite dal motore Docker per assemblare l'immagine.
+L'altra importante funzione che gestisce le comunicazioni è quella relativa al protocollo MQTT. Anche in questo caso il programma si blocca all'interno di un while fintanto che non è in grado di connettersi al broker preselezionato. Questo tipo di comportamento è stato appositamente pensato, perché il sistema può diventare operativo solo nel momento in cui c'è una connessione MQTT valida, altrimenti le immagini non possono essere inviate al software Node-Red e quindi non è possibile svolgere le operazioni di estrazione delle informazioni.
+Una particolarità del protocollo MQTT è legata al nome degli utenti che si connettono, infatti se si prova a richiedere l'accesso allo stesso broker con lo stesso ID più di una volta, è molto probabile che la richiesta venga rifiutata perché il broker ha già autorizzato un utente con quel determinato nome. Per ovviare a questo problema, all'interno della funzione, si genera un ID casuale che viene poi inserito all'interno del comando di connessione insieme all'username e alla password precedentemente definiti.
 
-        \item \textbf{Immagini Docker:} Le immagini Docker contengono il codice sorgente dell'applicazione eseguibile, che comprende tutti gli strumenti, le librerie e le dipendenze di cui lo stesso codice ha bisogno per l'esecuzione. Una singola immagine può essere utilizzata come base per crearne delle altre, inoltre ogni qualvolta vengono apportate delle modifiche si va a definire un nuovo livello dell'immagine in modo tale da poter salvare così le diverse versioni ed in futuro avere a disposizioni anche quelle datate.
-        Questo processo di creazione di immagini iterativo consente una maggiore efficienza complessiva in quanto una singola immagine di base permette di eseguire più istanze container dal vivo, sfruttando uno stack comune.
+A questo punto la telecamera è ben configurata ed operativa, quindi ora si può passare alla descrizione del funzionamento principale del programma. Il comando che da inizio alle operazioni è inviato dal software di gestione Node-red, il quale invia alla telecamera, tramite MQTT l'ordine di catturare un'immagine. Al fine di rendere l'intero sistema automatico, questo comando è stato programmato in modo tale che venga inviato all'incirca ogni sette secondi, così che Node-Red possa ripetere ciclicamente le operazioni programmate per ogni immagine raccolta.
 
-        \item \textbf{Container Docker:} Un container racchiude tutto il codice e le dipendenze di un'applicazione in un formato standard che ne consente l'esecuzione rapida e affidabile in tutti gli ambienti di elaborazione. È eseguibile, leggero e autonomo ed include il necessario per l'esecuzione di un'applicazione, comprese le librerie, gli strumenti di sistema, il codice e il runtime.
+\begin{figure}[htp]
+    \centering
+    \begin{minipage}[c]{8cm}
+        \includegraphics[width=8cm]{03_capitoli/Cap4/IMM/07_callback}
+    \end{minipage}
+    \begin{minipage}[c]{8cm}
+        \includegraphics[width=9cm]{03_capitoli/Cap4/IMM/08_getCommand}
+    \end{minipage}
+    \caption{Codice delle funzioni Callback e GetCommand}\label{fig: FunzCallGet}
+\end{figure}
 
-        \item \textbf{Docker Hub:} Docker Hub è una cartella pubblica di immagini Docker che si definisce "la più grande libreria e community al mondo di immagini container". Contiene più di 100.000 immagini container provenienti da fornitori di software commerciale, progetti open-source e singoli sviluppatori. Tutti gli utenti di Docker Hub possono condividere a piacimento le loro immagini e possono anche scaricare immagini di base predefinite dal filesystem di Docker da utilizzare come punto di partenza per qualsiasi progetto di containerizzazione.
+Una volta ricevuto il comando la prima procedura che mette in atto la telecamera è la decodifica dello stesso, infatti il codice prevede la possibilità di inviare diversi tipi di comandi quindi è necessario riconoscere la richiesta inviata. Si occupano di questa operazione le funzioni “callback” e “getcomand”, più precisamente la prima richiama la seconda che ha il compito di decifrare, carattere per carattere la stringa che rappresenta il comando, quindi la funzione “getcomand” viene eseguita un numero di volte pari alla lunghezza della stringa del comando.
+Al fine del funzionamento principale del sistema, la possibilità di inviare diversi comandi non è essenziale, ma è stato scelta questa opzione per eventuali modifiche in futuro. Per il momento sono state implementate, oltre al comando di cattura, altre procedure come il riavvio della telecamera, il reset della connessione Wifi.
 
-        \item \textbf{Daemon Docker:} Il daemon Docker è un servizio che viene eseguito sul proprio sistema operativo, (come Microsoft Windows, Apple MacOS o iOS) il quale crea e gestisce le immagini Docker utilizzando i comandi dal client ed agendo come centro di controllo della implementazione di Docker.
+Una volta riconosciuto il comando, la funzione “callback” richiama la procedura attraverso la funzione “executeComand”, che si occupa dell'esecuzione effettiva. La funzione seguente esegue una specifica porzione di codice, usando il contenuto della variabile “cmd” come selettore. Per esempio nel caso in cui il comando inviato sia quello relativo al reset della telecamera, il software eseguirà la sola parte di codice presente all'interno del “if” che soddisfa tale contenuto. Nel caso in cui la richiesta sia quella di cattura foto, allora la funzione “executeComand” andrà a richiamare la funzione “SendImage” che si occupa dell'invio effettivo della foto catturata. Di seguito è riportato il codice delle due funzioni.
 
-        \item \textbf{Registro Docker:} Un registro Docker è un sistema di storage e distribuzione open-source scalabile per immagini Docker, che consente di tracciare le versioni delle immagini nelle cartelle, utilizzando l'assegnazione di tag per l'identificazione. 
-    \end{itemize}
+\begin{figure}
+    \centering
+    \begin{minipage}[c]{8cm}
+        \includegraphics[width=8cm]{03_capitoli/Cap4/IMM/09_PrimaexecuteCommand}
+    \end{minipage}
+    \begin{minipage}[c]{8cm}
+        \includegraphics[width=7cm]{03_capitoli/Cap4/IMM/12_PrimaSendImage}
+        \qquad\qquad
+        \includegraphics[width=9cm]{03_capitoli/Cap4/IMM/13_SecSendImage}
+    \end{minipage}
+    \caption{Codice delle funzioni ExecuteCommand e SendImage}\label{fig: FunzExeSend}
+\end{figure}
