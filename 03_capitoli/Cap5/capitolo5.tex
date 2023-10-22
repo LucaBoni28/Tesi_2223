@@ -28,16 +28,22 @@ Sono presenti tre gruppi:
 \end{figure}
 
 \section{Invio del comando e ricezione dell'immagine}
-In questa parte di diagramma il software si occupa di inviare, tramite MQTT il comando “?takepicture” che ESP32-CAM traduce nella sequenza di comandi necessari per la cattura di una foto. Siccome l'obiettivo è di creare un database che si aggiorni automaticamente, il comando per la cattura della foto è stato impostato in modo tale da essere inviato circa ogni 7 secondi. Nella figura xxxx si possono osservare le impostazioni per la connessione MQTT: alla voce server è stato inserito il broker di gestione dell'università mentre nella
-casella Topic si è inserito il canale di comunicazione di invio o di ricezione.
+In questa parte di diagramma il software si occupa di inviare, tramite MQTT il comando “?takepicture” che ESP32-CAM traduce nella sequenza di comandi necessari per la cattura di una foto. Siccome l'obiettivo è di creare un database che si aggiorni automaticamente, il comando per la cattura della foto è stato impostato in modo tale da essere inviato circa ogni 7 secondi. Nella figura \ref{Fig: impostaMQTT} si possono osservare le impostazioni per la connessione MQTT: alla voce server è stato inserito il broker di gestione dell'università mentre nella casella Topic si è inserito il canale di comunicazione di invio o di ricezione.
 Ogni volta che il sistema riceve una nuova foto, quest'ultima viene visualizzata a schermo tramite il nodo “image preview”.
 
-\begin{figure}[htp]
+\begin{figure}[!htp]
     \centering
-    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/01_InvioComando_RicezioneFoto}
-    \qquad\qquad
-    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/1.1_ImpoNodoCatturaFoto}
-    \caption{didascalia}\label{1}
+    \begin{minipage}[c]{10cm}
+        \centering
+        \includegraphics[width=7cm]{03_capitoli/Cap5/IMM/01_InvioComando_RicezioneFoto}
+    \end{minipage}
+    \caption{Parte di diagramma relativo alla parte di invio e ricezione}
+    \vspace{0.4cm}
+    \begin{minipage}[c]{10cm}
+        \centering
+        \includegraphics[width=7cm]{03_capitoli/Cap5/IMM/1.1_ImpoNodoCatturaFoto}
+    \end{minipage}
+    \caption{Impostazione del canale di comunicazione per l'MQTT}\label{Fig: impostaMQTT}
 \end{figure}
 
 \section{Elaborazione immagine}
@@ -46,7 +52,7 @@ Questa parte è di fatto il cuore del diagramma e per questo motivo la parte pi�
 \begin{figure}[htp]
     \centering
     \includegraphics[width=0.8\textwidth]{03_capitoli/Cap5/IMM/02_SalvaModelli}
-    \caption{didascalia}\label{2}
+    \caption{Diagramma completo della parte di elaborazione dell'immagine}
 \end{figure}
 
 Per svolgere tutti questi tasks si è sfruttata la possibilità di creare dei subflow, ovvero delle sotto-funzioni che vengono e possono essere richiamate ogni qualvolta fosse necessario svolgere quella serie di azioni per cui sono state programmate. L'esigenza di mantenere un diagramma ordinato, quindi più leggibile ha reso ancor più importante l'utilizzo di questo strumento. Di seguito si andranno a spiegare i subflow seguendo l'ordine di collegamento nel diagramma.
@@ -58,7 +64,7 @@ Una qualsiasi funzione definita in un generico linguaggio di programmazione è c
 \begin{figure}[htp]
     \centering
     \includegraphics[width=0.8\textwidth]{03_capitoli/Cap5/IMM/03_SICT}
-    \caption{didascalia}\label{3}
+    \caption{Diagramma del subflow SICT (Salva Immagine Con Timestamp)}
 \end{figure}
 
 Entrando più nel dettaglio, il nodo “Data” genera il timestamp nel formato “DDMMYYYY” ed attraverso il messaggio “msg.NomeCartella” lo passa al nodo “NuovaCartella” che si occupa di generare la cartella in un percorso predefinito del host. Nel caso in cui la cartella fosse stata precedentemente creata il sistema è in grado di riconoscere che l'operazione è già stata compiuta, quindi quest'ultima non viene ripetuta. La seconda parte del diagramma si occupa di spostare l'immagine appena catturata nella sottocartella del giorno corretto e contemporaneamente cambiare il nome impostando il timestamp nel formato desiderato.
@@ -73,39 +79,45 @@ modelli di machine learning che sono stati descritti nelle sezioni precedenti.
 \begin{figure}[htp]
     \centering
     \includegraphics[width=0.8\textwidth]{03_capitoli/Cap5/IMM/04_MAXModels}
-    \caption{didascalia}\label{4}
+    \caption{Diagramma del subflow MAXModels}
 \end{figure}
-
 
 Il diagramma risulta molto semplice grazie alla forte integrazione tra Node-red e MAX, infatti è stata sufficiente l'installazione della libreria “node-red-contrib-model-asset-exchange” per rendere accessibili i modelli richiesti attraverso un unico e semplice nodo. La parte più delicata per il funzionamento di questo subflow è stata mettere in comunicazione l'host, dove è presente il software di gestione Node-red, con i containers dei modelli di machine learning, che essendo come già descritto in precedenza delle applicazioni isolate non possono di default comunicare con l'host nonostante docker sia installato sullo stesso.
 Data la necessità di questa comunicazione, cioè di dover scambiarsi le immagini per poterle elaborare e successivamente salvare, è stato necessario definire per ciascuno container un canale di comunicazione univoco. In particolar modo, i containers mettono a disposizione di default per un'eventuale comunicazione esterna la porta 5000, ma dovendo gestire più di un containers è stato necessario collegare una porta del host differente per ciascun modello di ML.
 
-\begin{figure}[htp]
+\begin{figure}[!htbp]
     \centering
-    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/01_InvioComando_RicezioneFoto}
-    \qquad\qquad
-    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/1.1_ImpoNodoCatturaFoto}
-    \caption{didascalia}\label{1}
+    \begin{minipage}[c]{8cm}
+        \includegraphics[width=8cm]{03_capitoli/Cap5/IMM/11_ContainerAttivi}
+    \end{minipage}
+    \caption{Elenco dei container in esecuzione su Docker Desktop}
+    \begin{minipage}[c]{8cm}
+        \includegraphics[width=7cm]{03_capitoli/Cap5/IMM/12_IndirizzoIPContainer}
+    \end{minipage}
+    \caption{Impostazione dell'indirizzo IP del modello ObjectDetector in Node-Red}\label{fig: Container}
 \end{figure}
 
 \subsection{Subflow SCI (Salva Caption Image)}
 Questo subflow raggruppa l'insieme di nodi che permettono di salvare il file in cui è presente la didascalia generata, con il nome appropriato e nella sottocartella corretta.
 La criticità riscontrata, quindi il motivo per cui si è creato questo subflow è la necessità di cambiare ad ogni nuova immagine il nome e il percorso file da attribuire. Infatti, come accade anche per l'immagine, il file viene salvato in un primo momento nella cartella principale con il nome generico “caption.txt” e solo successivamente attraverso questo subflow viene spostato e rinominato.
 
-\begin{figure}[htp]
+\begin{figure}[!htp]
     \centering
-    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap5/IMM/03_SICT}
-    \caption{didascalia}\label{5}
+    \begin{minipage}[c]{0.9\textwidth}
+        \centering
+        \includegraphics[width=0.9\textwidth]{03_capitoli/Cap5/IMM/03_SICT}
+    \end{minipage}
+    \caption{Diagramma del subflow SCI (Salva Caption Image)}
 \end{figure}
 
 
 \subsection{Subflow SBBT (Salva Bouding Box Text)}    
 Questo subflow è una copia di quello precedente, infatti anch'esso si occupa di spostare e rinominare un file che però questa volta contiene il buffer rappresentativo della bouding box.
 
-\begin{figure}[htp]
+\begin{figure}[!htp]
     \centering
-    \includegraphics[width=0.8\textwidth]{03_capitoli/Cap5/IMM/06_SBBT}
-    \caption{didascalia}\label{6}
+    \includegraphics[width=0.6\textwidth]{03_capitoli/Cap5/IMM/06_SBBT}
+    \caption{Diagramma del subflow SBBT (Salva Bouding Box Text)}
 \end{figure}
 
 
@@ -115,7 +127,7 @@ Anche il seguente subflow è uguale ai precedenti con la differenza che le opera
 \begin{figure}[htp]
     \centering
     \includegraphics[width=0.8\textwidth]{03_capitoli/Cap5/IMM/07_SBBI}
-    \caption{didascalia}\label{7}
+    \caption{Diagramma del subflow SBBI (Salva Bouding Box Image)}
 \end{figure}
 
 \section{Decodifica del QR-code}
@@ -125,6 +137,6 @@ Questa porzione di codice è una funzione aggiuntiva che è stata inserita nel p
 \begin{figure}[htp]
     \centering
     \includegraphics[width=0.8\textwidth]{03_capitoli/Cap5/IMM/08_LetturaQR}
-    \caption{didascalia}\label{8}
+    \caption{Diagramma completo della parte di decodifica del QR code}
 \end{figure}
 
