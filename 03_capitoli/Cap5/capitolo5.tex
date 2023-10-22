@@ -20,8 +20,12 @@ Sono presenti tre gruppi:
         \item Decodifica del QR-code
     \end{enumerate}
 
-MANCA L'IMMAGINE DEL DIAGRAMMA NODE-RED CON EVIDENZIATO I 3 GRUPPI
-\\
+\begin{figure}
+    \centering
+    \includegraphics[width=18cm]{03_capitoli/Cap5/IMM/10_DiagraCompletoNodeRedDivisiGruppi.jpg}
+    \caption{Diagramma completo del programma sviluppato in Node-Red}
+    \label{fig:enter-label}
+\end{figure}
 
 \section{Invio del comando e ricezione dell'immagine}
 In questa parte di diagramma il software si occupa di inviare, tramite MQTT il comando “?takepicture” che ESP32-CAM traduce nella sequenza di comandi necessari per la cattura di una foto. Siccome l'obiettivo è di creare un database che si aggiorni automaticamente, il comando per la cattura della foto è stato impostato in modo tale da essere inviato circa ogni 7 secondi. Nella figura xxxx si possono osservare le impostazioni per la connessione MQTT: alla voce server è stato inserito il broker di gestione dell'università mentre nella
@@ -74,10 +78,15 @@ modelli di machine learning che sono stati descritti nelle sezioni precedenti.
 
 
 Il diagramma risulta molto semplice grazie alla forte integrazione tra Node-red e MAX, infatti è stata sufficiente l'installazione della libreria “node-red-contrib-model-asset-exchange” per rendere accessibili i modelli richiesti attraverso un unico e semplice nodo. La parte più delicata per il funzionamento di questo subflow è stata mettere in comunicazione l'host, dove è presente il software di gestione Node-red, con i containers dei modelli di machine learning, che essendo come già descritto in precedenza delle applicazioni isolate non possono di default comunicare con l'host nonostante docker sia installato sullo stesso.
-Data la necessità di questa comunicazione, cioè di dover scambiarsi le immagini per poterle elaborare e successivamente salvare, è stato necessario definire per ciascuno container un canale di comunicazione univoco. In particolar modo, i containers mettono a disposizione di default per un'eventuale comunicazione esterna la porta 5000, ma dovendo gestire più di un containers è stato necessario collegare una porta del host differente per ciascun modello di ML. \\
+Data la necessità di questa comunicazione, cioè di dover scambiarsi le immagini per poterle elaborare e successivamente salvare, è stato necessario definire per ciascuno container un canale di comunicazione univoco. In particolar modo, i containers mettono a disposizione di default per un'eventuale comunicazione esterna la porta 5000, ma dovendo gestire più di un containers è stato necessario collegare una porta del host differente per ciascun modello di ML.
 
-IMMAGINE CON L'ELENCO DEI CONTAINERS ATTIVI \\
-IMMAGINE IN CUI SI VEDE L'INDIRIZZO IP IDENTIFICATIVO DI CIASCUN MODELLO \\
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/01_InvioComando_RicezioneFoto}
+    \qquad\qquad
+    \includegraphics[width=0.45\textwidth]{03_capitoli/Cap5/IMM/1.1_ImpoNodoCatturaFoto}
+    \caption{didascalia}\label{1}
+\end{figure}
 
 \subsection{Subflow SCI (Salva Caption Image)}
 Questo subflow raggruppa l'insieme di nodi che permettono di salvare il file in cui è presente la didascalia generata, con il nome appropriato e nella sottocartella corretta.
