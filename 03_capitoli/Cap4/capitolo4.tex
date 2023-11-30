@@ -47,8 +47,8 @@ Proseguendo con il codice si può osservare la parte relativa alla configurazion
 \end{figure}
   
 Per terminare la descrizione della fase di configurazione è doveroso aggiungere una piccola spiegazione sulla struttura delle funzioni che si occupano delle comunicazioni.
-La prima connessione fondamentale per il funzionamento del programma è la rete Wifi, infatti il software, una volta avviato richiama la funzione “initWifi” per procedere alla connessione internet. Per garantire che la connessione vada a buon fine, all'interno del codice è stato inserito il comando “while”, il quale ha come condizione di controllo proprio lo stato del Wifi, quindi grazie a questa particolarità si ha la certezza che la telecamera riesca a connettersi alla rete preimpostata.
-Per avere un più chiaro feedback durante la fase di connessione viene stampato a video il nome del WiFi al quale la telecamera sta provando a connettersi e una volta connessa restituisce l'indirizzo IP.
+La prima connessione fondamentale per il funzionamento del programma è la rete Wi-Fi, infatti il software, una volta avviato richiama la funzione “initWifi” per procedere alla connessione internet. Per garantire che la connessione vada a buon fine, all'interno del codice è stato inserito il comando “while”, il quale ha come condizione di controllo proprio lo stato del Wi-Fi, quindi grazie a questa particolarità si ha la certezza che la telecamera riesca a connettersi alla rete preimpostata.
+Per avere un più chiaro feedback durante la fase di connessione viene stampato a video il nome del Wi-Fi al quale la telecamera sta provando a connettersi e una volta connessa restituisce l'indirizzo IP.
 
 \begin{figure}[htp]
     \centering
@@ -58,10 +58,10 @@ Per avere un più chiaro feedback durante la fase di connessione viene stampato 
     \begin{minipage}[c]{9cm}
         \includegraphics[width=9cm]{03_capitoli/Cap4/IMM/06_MQTTconnect}
     \end{minipage}
-    \caption{Funzione per la configurazione delle connessioni Wifi e MQTT}\label{fig: configConnect}
+    \caption{Funzione per la configurazione delle connessioni Wi-Fi e MQTT}\label{fig: configConnect}
 \end{figure}
 
-L'altra importante funzione che gestisce le comunicazioni è quella relativa al protocollo MQTT. Anche in questo caso il programma si blocca all'interno di un while fintanto che non è in grado di connettersi al broker preselezionato. Questo tipo di comportamento è stato appositamente pensato, perché il sistema può diventare operativo solo nel momento in cui c'è una connessione MQTT valida, altrimenti le immagini non possono essere inviate al software Node-Red e quindi non è possibile svolgere le operazioni di estrazione delle informazioni.
+L'altra importante funzione che gestisce le comunicazioni è quella relativa al protocollo MQTT. Anche in questo caso il programma si blocca all'interno di un "while" fintanto che non è in grado di connettersi al broker preselezionato. Questo tipo di comportamento è stato appositamente pensato, perché il sistema può diventare operativo solo nel momento in cui c'è una connessione MQTT valida, altrimenti le immagini non possono essere inviate al software Node-Red e quindi non è possibile svolgere le operazioni di estrazione delle informazioni.
 Una particolarità del protocollo MQTT è legata al nome degli utenti che si connettono, infatti se si prova a richiedere l'accesso allo stesso broker con lo stesso ID più di una volta, è molto probabile che la richiesta venga rifiutata perché il broker ha già autorizzato un utente con quel determinato nome. Per ovviare a questo problema, all'interno della funzione, si genera un ID casuale che viene poi inserito all'interno del comando di connessione insieme all'username e alla password precedentemente definiti.
 
 A questo punto la telecamera è ben configurata ed operativa, quindi ora si può passare alla descrizione del funzionamento principale del programma. Il comando che da inizio alle operazioni è inviato dal software di gestione Node-red, il quale invia alla telecamera, tramite MQTT l'ordine di catturare un'immagine. Al fine di rendere l'intero sistema automatico, questo comando è stato programmato in modo tale che venga inviato all'incirca ogni sette secondi, così che Node-Red possa ripetere ciclicamente le operazioni programmate per ogni immagine raccolta.
@@ -78,7 +78,7 @@ A questo punto la telecamera è ben configurata ed operativa, quindi ora si può
 \end{figure}
 
 Una volta ricevuto il comando la prima procedura che mette in atto la telecamera è la decodifica dello stesso, infatti il codice prevede la possibilità di inviare diversi tipi di comandi quindi è necessario riconoscere la richiesta inviata. Si occupano di questa operazione le funzioni “callback” e “getcomand”, più precisamente la prima richiama la seconda che ha il compito di decifrare, carattere per carattere la stringa che rappresenta il comando, quindi la funzione “getcomand” viene eseguita un numero di volte pari alla lunghezza della stringa del comando.
-Al fine del funzionamento principale del sistema, la possibilità di inviare diversi comandi non è essenziale, ma è stato scelta questa opzione per eventuali modifiche in futuro. Per il momento sono state implementate, oltre al comando di cattura, altre procedure come il riavvio della telecamera, il reset della connessione Wifi.
+Al fine del funzionamento principale del sistema, la possibilità di inviare diversi comandi non è essenziale, ma è stato scelta questa opzione per eventuali modifiche in futuro. Per il momento sono state implementate, oltre al comando di cattura, altre procedure come il riavvio della telecamera, il reset della connessione Wi-Fi.
 
 Una volta riconosciuto il comando, la funzione “callback” richiama la procedura attraverso la funzione “executeComand”, che si occupa dell'esecuzione effettiva. La funzione seguente esegue una specifica porzione di codice, usando il contenuto della variabile “cmd” come selettore. Per esempio nel caso in cui il comando inviato sia quello relativo al reset della telecamera, il software eseguirà la sola parte di codice presente all'interno del “if” che soddisfa tale contenuto. Nel caso in cui la richiesta sia quella di cattura foto, allora la funzione “executeComand” andrà a richiamare la funzione “SendImage” che si occupa dell'invio effettivo della foto catturata. Di seguito è riportato il codice delle due funzioni.
 
