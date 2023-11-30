@@ -59,7 +59,7 @@ Per svolgere tutti questi tasks si è sfruttata la possibilità di creare dei su
 
 \subsection{Subflow SICT (Salva Immagine Con Timestamp)}
 Il primo nodo, denominato “write”, si occupa di salvare l'immagine ricevuta all'interno di una cartella precedentemente definita, ma lo scopo del progetto è di nominare ciascuna immagine con il proprio timestamp e collocarla all'interno della cartella avente come nome la data del giorno. Queste operazioni sono svolte dall'insieme di nodi raggruppati all'interno del primo subflow, SICT (“SalvaImmagineConTimestamp”) di cui si riporta lo schema.
-Una qualsiasi funzione definita in un generico linguaggio di programmazione è caratterizzata da ingressi ed uscite, questa stessa proprietà è di fatto valida anche per il subflow SICT, che ha come ingresso il timestamp e come uscite il nome e il percorso dell'immagine.
+Una qualsiasi funzione definita in un generico linguaggio di programmazione è caratterizzata da ingressi e uscite, questa stessa proprietà è di fatto valida anche per il subflow SICT, che ha come ingresso il timestamp e come uscite il nome e il percorso dell'immagine.
 
 \begin{figure}[htp]
     \centering
@@ -82,8 +82,8 @@ modelli di machine learning che sono stati descritti nelle sezioni precedenti.
     \caption{Diagramma del subflow MAXModels}
 \end{figure}
 
-Il diagramma risulta molto semplice grazie alla forte integrazione tra Node-red e MAX, infatti è stata sufficiente l'installazione della libreria “node-red-contrib-model-asset-exchange” per rendere accessibili i modelli richiesti attraverso un unico e semplice nodo. La parte più delicata per il funzionamento di questo subflow è stata mettere in comunicazione l'host, dove è presente il software di gestione Node-red, con i containers dei modelli di machine learning, che essendo come già descritto in precedenza delle applicazioni isolate non possono di default comunicare con l'host nonostante docker sia installato sullo stesso.
-Data la necessità di questa comunicazione, cioè di dover scambiarsi le immagini per poterle elaborare e successivamente salvare, è stato necessario definire per ciascuno container un canale di comunicazione univoco. In particolar modo, i containers mettono a disposizione di default per un'eventuale comunicazione esterna la porta 5000, ma dovendo gestire più di un containers è stato necessario collegare una porta del host differente per ciascun modello di ML.
+Il diagramma risulta molto semplice grazie alla forte integrazione tra Node-red e MAX, infatti è stata sufficiente l'installazione della libreria “node-red-contrib-model-asset-exchange” per rendere accessibili i modelli richiesti attraverso un unico e semplice nodo. La parte più delicata per il funzionamento di questo subflow è stata mettere in comunicazione l'host, dove è presente il software di gestione Node-red, con i containers dei modelli di machine learning, che essendo come già descritto in precedenza delle applicazioni isolate non possono di default comunicare con l'host nonostante Docker sia installato sullo stesso.
+Data la necessità di questa comunicazione, cioè di dover scambiarsi le immagini per poterle elaborare e successivamente salvare, è stato necessario definire per ciascuno container un canale di comunicazione univoco. In particolar modo, i containers mettono a disposizione di default per un'eventuale comunicazione esterna la porta 5000, ma dovendo gestire più di un container è stato necessario collegare una porta del host differente per ciascun modello di ML.
 
 \begin{figure}[!htbp]
     \centering
