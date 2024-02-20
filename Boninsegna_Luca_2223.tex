@@ -108,7 +108,9 @@
     \newpage
     \input{04_conclusioni/conclusioni}
     \endgroup
-    
+
+    % Inserire nel elenco biblio anche i riferimenti non citati nel documento
+    \nocite{APIDocumentation, ESP32_CAM_MQTT, YouTubeVideo, PortMapping, ManualeDocker, contrib-moment, SaveURLFolder, ArancinoNodeRed, MakerAdvisor, RandomNerdTutorials}
     
     % bibliografia in formato bibtex
     % aggiunta del capitolo nell'indice
@@ -142,7 +144,7 @@
     \titleformat{\chapter}
       {\normalfont\Huge\bfseries}{Allegato \thechapter}{1em}{}
     % sezione Allegati - opzionale
-    \appendix
+    %\appendix
     %\input{06_allegati/allegati}
 
 \end{document}
