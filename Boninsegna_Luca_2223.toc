@@ -35,4 +35,3 @@
 \contentsline {section}{\numberline {5.3}Decodifica del QR-code}{34}{}%
 \contentsline {chapter}{\numberline {6}Conclusioni}{35}{}%
 \contentsline {chapter}{Bibliografia}{36}{}%
-\contentsline {chapter}{\numberline {A}Titolo primo allegato}{38}{}%

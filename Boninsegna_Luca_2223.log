@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  5 FEB 2024 22:30
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 23.1) (preloaded format=pdflatex 2023.4.14)  20 FEB 2024 09:50
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -884,6 +884,9 @@ Package pdftex.def Info: 03_capitoli/Cap3/IMM/02_VMvsDock.jpg  used on input lin
 (pdftex.def)             Requested size: 386.95897pt x 195.88478pt.
  [23 <./03_capitoli/Cap3/IMM/02_VMvsDock.jpg>]) [24] (03_capitoli/Cap4/capitolo4.tex
 Capitolo 4.
+
+LaTeX Warning: Citation `Github_ESP32-CAM_MQTT' on page 25 undefined on input line 6.
+
 <03_capitoli/Cap4/IMM/17_DiagrammaFlussoESP32.png, id=121, 554.07pt x 594.22pt>
 File: 03_capitoli/Cap4/IMM/17_DiagrammaFlussoESP32.png Graphic file (type png)
 <use 03_capitoli/Cap4/IMM/17_DiagrammaFlussoESP32.png>
@@ -905,23 +908,23 @@ File: 03_capitoli/Cap4/IMM/04_SecInitCamera.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap4/IMM/04_SecInitCamera.jpg>
 Package pdftex.def Info: 03_capitoli/Cap4/IMM/04_SecInitCamera.jpg  used on input line 44.
 (pdftex.def)             Requested size: 284.52756pt x 235.33742pt.
- [26 <./03_capitoli/Cap4/IMM/01_Config.jpg> <./03_capitoli/Cap4/IMM/03_PrimaInitCamera.jpg> <./03_capitoli/Cap4/IMM/04_SecInitCamera.jpg>]
-<03_capitoli/Cap4/IMM/05_InitWiFi.jpg, id=132, 280.04625pt x 246.9225pt>
+<03_capitoli/Cap4/IMM/05_InitWiFi.jpg, id=129, 280.04625pt x 246.9225pt>
 File: 03_capitoli/Cap4/IMM/05_InitWiFi.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap4/IMM/05_InitWiFi.jpg>
 Package pdftex.def Info: 03_capitoli/Cap4/IMM/05_InitWiFi.jpg  used on input line 56.
 (pdftex.def)             Requested size: 199.16928pt x 175.6176pt.
-<03_capitoli/Cap4/IMM/06_MQTTconnect.jpg, id=133, 409.53pt x 349.305pt>
+<03_capitoli/Cap4/IMM/06_MQTTconnect.jpg, id=130, 409.53pt x 349.305pt>
 File: 03_capitoli/Cap4/IMM/06_MQTTconnect.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap4/IMM/06_MQTTconnect.jpg>
 Package pdftex.def Info: 03_capitoli/Cap4/IMM/06_MQTTconnect.jpg  used on input line 59.
 (pdftex.def)             Requested size: 256.0748pt x 218.427pt.
-<03_capitoli/Cap4/IMM/07_callback.jpg, id=134, 378.66469pt x 282.30469pt>
+ [26 <./03_capitoli/Cap4/IMM/01_Config.jpg>] [27 <./03_capitoli/Cap4/IMM/03_PrimaInitCamera.jpg> <./03_capitoli/Cap4/IMM/04_SecInitCamera.jpg> <./03_capitoli/Cap4/IMM/05_InitWiFi.jpg> <./03_capitoli/Cap4/IMM/06_MQTTconnect.jpg>]
+<03_capitoli/Cap4/IMM/07_callback.jpg, id=137, 378.66469pt x 282.30469pt>
 File: 03_capitoli/Cap4/IMM/07_callback.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap4/IMM/07_callback.jpg>
 Package pdftex.def Info: 03_capitoli/Cap4/IMM/07_callback.jpg  used on input line 72.
 (pdftex.def)             Requested size: 227.62204pt x 169.69856pt.
-<03_capitoli/Cap4/IMM/08_getCommand.jpg, id=135, 478.03593pt x 303.38344pt>
+<03_capitoli/Cap4/IMM/08_getCommand.jpg, id=138, 478.03593pt x 303.38344pt>
 File: 03_capitoli/Cap4/IMM/08_getCommand.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap4/IMM/08_getCommand.jpg>
 Package pdftex.def Info: 03_capitoli/Cap4/IMM/08_getCommand.jpg  used on input line 75.
@@ -931,7 +934,6 @@ Overfull \hbox (28.45276pt too wide) in paragraph at lines 75--76
 [][] 
  []
 
-[27 <./03_capitoli/Cap4/IMM/05_InitWiFi.jpg> <./03_capitoli/Cap4/IMM/06_MQTTconnect.jpg>]
 <03_capitoli/Cap4/IMM/09_PrimaexecuteCommand.jpg, id=139, 355.3275pt x 588.69937pt>
 File: 03_capitoli/Cap4/IMM/09_PrimaexecuteCommand.jpg Graphic file (type jpg)
 <use 03_capitoli/Cap4/IMM/09_PrimaexecuteCommand.jpg>
@@ -1069,29 +1071,28 @@ Underfull \hbox (badness 3942) in paragraph at lines 76--81
 []|\OT1/cmr/m/n/12 , \OT1/cmr/m/it/12 Mqtt: cos'^^Re il pro-to-col-lo e co-me rie-sce a far co-mu-ni-ca-re i di-spo-si-ti-vi
  []
 
-) (06_allegati/allegati.tex [37
-
-]
-Appendice A.
-) [38
+) [37
 
 ] (Boninsegna_Luca_2223.aux)
 
 LaTeX Warning: There were undefined references.
 
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
  ) 
 Here is how much of TeX's memory you used:
- 6578 strings out of 476326
- 126500 string characters out of 5782966
+ 6570 strings out of 476326
+ 126200 string characters out of 5782966
  1863660 words of memory out of 5000000
- 26837 multiletter control sequences out of 15000+600000
+ 26834 multiletter control sequences out of 15000+600000
  520878 words of font info for 60 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  72i,8n,76p,1933b,620s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Luca Boninsegna\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/Luca Boninsegna/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on Boninsegna_Luca_2223.pdf (40 pages, 5112483 bytes).
+Output written on Boninsegna_Luca_2223.pdf (39 pages, 5111663 bytes).
 PDF statistics:
- 218 PDF objects out of 1000 (max. 8388607)
+ 215 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
  196 words of extra memory for PDF output out of 10000 (max. 10000000)
 
