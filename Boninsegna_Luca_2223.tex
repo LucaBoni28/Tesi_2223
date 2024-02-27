@@ -2,7 +2,7 @@
 %
 % Template per Elaborato di Laurea
 % DII - Dipartimento di Ingegneria Industriale
-% update 25-08-2023
+% update 27-02-2024
 %%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -72,12 +72,7 @@
     \titlespacing*{\chapter}{0pt}{0.40in}{0.02in}
     \titlespacing*{\section}{0pt}{0.20in}{0.02in}
     \titlespacing*{\subsection}{0pt}{0.10in}{0.02in}
-    
-    %% Sezione Ringraziamenti opzionale        
-    \input{01_ringrazimenti/ringraziamenti}
-    \pagebreak
-    \pagestyle{plain} % nessuna intestazione e pie pagina con numero al centro
-    
+        
     % introduzione
     \input{02_introduzione/introduzioni}
     \clearpage
@@ -108,6 +103,11 @@
     \newpage
     \input{04_conclusioni/conclusioni}
     \endgroup
+
+    %% Sezione Ringraziamenti opzionale        
+    \pagebreak
+    \input{01_ringrazimenti/ringraziamenti}
+    \pagestyle{plain} % nessuna intestazione e pie pagina con numero al centro
 
     % Inserire nel elenco biblio anche i riferimenti non citati nel documento
     \nocite{APIDocumentation, ESP32_CAM_MQTT, YouTubeVideo, PortMapping, ManualeDocker, contrib-moment, SaveURLFolder, ArancinoNodeRed, MakerAdvisor, RandomNerdTutorials}
